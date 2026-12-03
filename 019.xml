@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1252"?>
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" CreationDateTime="2026-11-25T15:49:57.1155938Z" ModificationDateTime="2026-11-25T15:49:57.1312196Z" Modification="new" FileName="NaPTAN019.xml" RevisionNumber="3" SchemaVersion="2.1" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" CreationDateTime="2026-12-02T15:18:14.0697121Z" ModificationDateTime="2026-12-02T15:18:14.0697121Z" Modification="new" FileName="NaPTAN019.xml" RevisionNumber="3" SchemaVersion="2.1" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
 	<StopPoints>
 		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2026-08-19T14:22:08" Modification="delete" RevisionNumber="118" Status="inactive">
 			<AtcoCode>0190NSZ01231</AtcoCode>
@@ -36,7 +36,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="delete" Status="inactive" CreationDateTime="2026-11-25T15:50:08.4281197Z" ModificationDateTime="2026-11-25T15:50:08.4281197Z">019G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.2572688Z" ModificationDateTime="2026-12-02T15:18:25.2572688Z">019G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -75,7 +75,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.4281197Z" ModificationDateTime="2026-11-25T15:50:08.4281197Z">019G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.2728903Z" ModificationDateTime="2026-12-02T15:18:25.2728903Z">019G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -114,7 +114,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.4437528Z" ModificationDateTime="2026-11-25T15:50:08.4437528Z">019G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.2728903Z" ModificationDateTime="2026-12-02T15:18:25.2728903Z">019G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -153,17 +153,57 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.4437528Z" ModificationDateTime="2026-11-25T15:50:08.4437528Z">019G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.2728903Z" ModificationDateTime="2026-12-02T15:18:25.2728903Z">019G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2005-11-09T00:00:00" ModificationDateTime="2025-12-11T10:39:03" Modification="new" RevisionNumber="63" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-12-01T14:09:52" Modification="new" RevisionNumber="137" Status="active">
+			<AtcoCode>0190NSC30786</AtcoCode>
+			<NaptanCode>wsmdtdt</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Clevedon Triangle</CommonName>
+				<Street xml:lang="en">Old Street</Street>
+				<Indicator xml:lang="en">Stand A</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0053567</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>340856</Easting>
+						<Northing>171150</Northing>
+						<Longitude>-2.85225</Longitude>
+						<Latitude>51.43625</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>E</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<StopAreas>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.288515Z" ModificationDateTime="2026-12-02T15:18:25.288515Z">019G0002</StopAreaRef>
+			</StopAreas>
+			<AdministrativeAreaRef>038</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2005-11-09T00:00:00" ModificationDateTime="2026-12-01T14:10:04" Modification="new" RevisionNumber="115" Status="active">
 			<AtcoCode>0190NSC30785</AtcoCode>
 			<NaptanCode>wsmdtap</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Triangle</CommonName>
+				<CommonName xml:lang="en">Clevedon Triangle</CommonName>
 				<Street xml:lang="en">Kenn Road</Street>
-				<Indicator xml:lang="en">Stop Q</Indicator>
+				<Indicator xml:lang="en">Stop C</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>E0053567</NptgLocalityRef>
@@ -193,15 +233,15 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.4593769Z" ModificationDateTime="2026-11-25T15:50:08.4593769Z">019G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.30414Z" ModificationDateTime="2026-12-02T15:18:25.30414Z">019G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-11-16T14:44:27" Modification="new" RevisionNumber="95" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-12-01T14:10:17" Modification="new" RevisionNumber="121" Status="active">
 			<AtcoCode>0190NSC30784</AtcoCode>
 			<NaptanCode>wsmdtda</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Triangle</CommonName>
+				<CommonName xml:lang="en">Clevedon Triangle</CommonName>
 				<Street xml:lang="en">Kenn Road</Street>
 				<Indicator xml:lang="en">Stand B</Indicator>
 			</Descriptor>
@@ -233,7 +273,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.4593769Z" ModificationDateTime="2026-11-25T15:50:08.4593769Z">019G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.30414Z" ModificationDateTime="2026-12-02T15:18:25.30414Z">019G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -265,7 +305,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.490619Z" ModificationDateTime="2026-11-25T15:50:08.490619Z">910GNAILSEA</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3197675Z" ModificationDateTime="2026-12-02T15:18:25.3197675Z">910GNAILSEA</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -297,7 +337,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.490619Z" ModificationDateTime="2026-11-25T15:50:08.490619Z">910GNAILSEA</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3353966Z" ModificationDateTime="2026-12-02T15:18:25.3353966Z">910GNAILSEA</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -329,7 +369,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.490619Z" ModificationDateTime="2026-11-25T15:50:08.490619Z">910GNAILSEA</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3353966Z" ModificationDateTime="2026-12-02T15:18:25.3353966Z">910GNAILSEA</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -361,7 +401,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5218723Z" ModificationDateTime="2026-11-25T15:50:08.5218723Z">910GWMILTON</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3510186Z" ModificationDateTime="2026-12-02T15:18:25.3510186Z">910GWMILTON</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -393,7 +433,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5218723Z" ModificationDateTime="2026-11-25T15:50:08.5218723Z">910GWMILTON</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3510186Z" ModificationDateTime="2026-12-02T15:18:25.3510186Z">910GWMILTON</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -425,7 +465,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5374912Z" ModificationDateTime="2026-11-25T15:50:08.5374912Z">910GWORLE</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3666462Z" ModificationDateTime="2026-12-02T15:18:25.3666462Z">910GWORLE</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -457,7 +497,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5374912Z" ModificationDateTime="2026-11-25T15:50:08.5374912Z">910GWORLE</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3666462Z" ModificationDateTime="2026-12-02T15:18:25.3666462Z">910GWORLE</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -489,7 +529,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5531204Z" ModificationDateTime="2026-11-25T15:50:08.5531204Z">910GWSMARE</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3822672Z" ModificationDateTime="2026-12-02T15:18:25.3822672Z">910GWSMARE</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -521,7 +561,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5531204Z" ModificationDateTime="2026-11-25T15:50:08.5531204Z">910GWSMARE</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3822672Z" ModificationDateTime="2026-12-02T15:18:25.3822672Z">910GWSMARE</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -553,7 +593,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5687449Z" ModificationDateTime="2026-11-25T15:50:08.5687449Z">910GYATTON</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3978947Z" ModificationDateTime="2026-12-02T15:18:25.3978947Z">910GYATTON</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -585,7 +625,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5687449Z" ModificationDateTime="2026-11-25T15:50:08.5687449Z">910GYATTON</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.3978947Z" ModificationDateTime="2026-12-02T15:18:25.3978947Z">910GYATTON</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -617,7 +657,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5843698Z" ModificationDateTime="2026-11-25T15:50:08.5843698Z">920GBRS1</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.4135186Z" ModificationDateTime="2026-12-02T15:18:25.4135186Z">920GBRS1</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -649,7 +689,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.5999953Z" ModificationDateTime="2026-11-25T15:50:08.5999953Z">930GCLV</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.4291433Z" ModificationDateTime="2026-12-02T15:18:25.4291433Z">930GCLV</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -681,7 +721,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.6156201Z" ModificationDateTime="2026-11-25T15:50:08.6156201Z">930GPTD</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.4447685Z" ModificationDateTime="2026-12-02T15:18:25.4447685Z">930GPTD</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -713,7 +753,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-25T15:50:08.6312447Z" ModificationDateTime="2026-11-25T15:50:08.6312447Z">930GWSM</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-02T15:18:25.4603902Z" ModificationDateTime="2026-12-02T15:18:25.4603902Z">930GWSM</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
@@ -4585,7 +4625,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2008-09-04T00:00:00" ModificationDateTime="2016-10-31T14:04:17" Modification="new" RevisionNumber="28" Status="active">
+		<StopPoint CreationDateTime="2008-09-04T00:00:00" ModificationDateTime="2016-10-31T14:04:17" Modification="revise" RevisionNumber="28" Status="active">
 			<AtcoCode>0190NSA01284</AtcoCode>
 			<NaptanCode>wsmjtdp</NaptanCode>
 			<Descriptor>
@@ -4622,7 +4662,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2008-09-04T00:00:00" ModificationDateTime="2016-10-31T14:04:17" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2008-09-04T00:00:00" ModificationDateTime="2026-11-26T10:57:36" Modification="delete" RevisionNumber="44" Status="inactive">
 			<AtcoCode>0190NSA01282</AtcoCode>
 			<NaptanCode>wsmjtdj</NaptanCode>
 			<Descriptor>
@@ -5872,13 +5912,13 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2005-09-14T00:00:00" ModificationDateTime="2025-12-10T12:03:48" Modification="new" RevisionNumber="47" Status="active">
+		<StopPoint CreationDateTime="2005-09-14T00:00:00" ModificationDateTime="2026-11-26T12:54:30" Modification="new" RevisionNumber="75" Status="active">
 			<AtcoCode>0190NSC16192</AtcoCode>
 			<NaptanCode>wsmjmpt</NaptanCode>
 			<Descriptor>
 				<CommonName xml:lang="en">Dipland Grove</CommonName>
 				<Street xml:lang="en">Bath Road</Street>
-				<Indicator xml:lang="en">E-bound</Indicator>
+				<Indicator xml:lang="en">SE-bound</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>E0053559</NptgLocalityRef>
@@ -5901,7 +5941,7 @@
 						<TimingStatus>OTH</TimingStatus>
 						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>E</CompassPoint>
+								<CompassPoint>SE</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
@@ -5909,13 +5949,13 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2007-02-09T00:00:00" ModificationDateTime="2025-12-10T12:04:18" Modification="new" RevisionNumber="47" Status="active">
+		<StopPoint CreationDateTime="2007-02-09T00:00:00" ModificationDateTime="2026-11-26T12:54:50" Modification="new" RevisionNumber="77" Status="active">
 			<AtcoCode>0190NSC16208</AtcoCode>
 			<NaptanCode>wsmjmwt</NaptanCode>
 			<Descriptor>
 				<CommonName xml:lang="en">Dipland Grove</CommonName>
 				<Street xml:lang="en">Bath Road</Street>
-				<Indicator xml:lang="en">W-bound</Indicator>
+				<Indicator xml:lang="en">NW-bound</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>E0053559</NptgLocalityRef>
@@ -5934,13 +5974,13 @@
 				<StopType>BCT</StopType>
 				<OnStreet>
 					<Bus>
-						<BusStopType>CUS</BusStopType>
+						<BusStopType>MKD</BusStopType>
 						<TimingStatus>OTH</TimingStatus>
-						<UnmarkedPoint>
+						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>W</CompassPoint>
+								<CompassPoint>NW</CompassPoint>
 							</Bearing>
-						</UnmarkedPoint>
+						</MarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
@@ -7017,11 +7057,11 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2006-04-18T00:00:00" ModificationDateTime="2026-09-28T10:21:30" Modification="new" RevisionNumber="39" Status="active">
+		<StopPoint CreationDateTime="2006-04-18T00:00:00" ModificationDateTime="2026-12-02T10:30:15" Modification="new" RevisionNumber="65" Status="active">
 			<AtcoCode>0190NSC01241</AtcoCode>
 			<NaptanCode>wsmjpjp</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Jubilee Way</CommonName>
+				<CommonName xml:lang="en">St Georges School</CommonName>
 				<Street xml:lang="en">Pastures Avenue</Street>
 				<Indicator xml:lang="en">N-bound</Indicator>
 			</Descriptor>
@@ -7054,11 +7094,11 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2006-04-21T00:00:00" ModificationDateTime="2026-09-28T10:24:05" Modification="new" RevisionNumber="41" Status="active">
+		<StopPoint CreationDateTime="2006-04-21T00:00:00" ModificationDateTime="2026-12-02T10:30:27" Modification="new" RevisionNumber="67" Status="active">
 			<AtcoCode>0190NSC01242</AtcoCode>
 			<NaptanCode>wsmjpjt</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Jubilee Way</CommonName>
+				<CommonName xml:lang="en">St Georges School</CommonName>
 				<Street xml:lang="en">Pastures Avenue</Street>
 				<Indicator xml:lang="en">S-bound</Indicator>
 			</Descriptor>
@@ -14934,12 +14974,12 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2006-01-25T00:00:00" ModificationDateTime="2017-03-21T09:15:30" Modification="new" RevisionNumber="11" Status="active">
+		<StopPoint CreationDateTime="2006-01-25T00:00:00" ModificationDateTime="2026-11-30T10:50:58" Modification="new" RevisionNumber="58" Status="active">
 			<AtcoCode>0190NSC30234</AtcoCode>
 			<NaptanCode>wsmawgt</NaptanCode>
 			<Descriptor>
 				<CommonName xml:lang="en">Powis Close</CommonName>
-				<Indicator xml:lang="en">E-bound</Indicator>
+				<Indicator xml:lang="en">SE-bound</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>E0040110</NptgLocalityRef>
@@ -14947,10 +14987,10 @@
 				<Location>
 					<Translation>
 						<GridType>UKOS</GridType>
-						<Easting>334395</Easting>
-						<Northing>162773</Northing>
-						<Longitude>-2.94363</Longitude>
-						<Latitude>51.36022</Latitude>
+						<Easting>334348</Easting>
+						<Northing>162755</Northing>
+						<Longitude>-2.9443</Longitude>
+						<Latitude>51.36005</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -14962,7 +15002,7 @@
 						<TimingStatus>OTH</TimingStatus>
 						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>E</CompassPoint>
+								<CompassPoint>SE</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
@@ -14970,7 +15010,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2016-10-31T14:16:00" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-11-30T10:49:18" Modification="new" RevisionNumber="39" Status="active">
 			<AtcoCode>0190NSC30235</AtcoCode>
 			<NaptanCode>wsmawja</NaptanCode>
 			<Descriptor>
@@ -14984,10 +15024,10 @@
 				<Location>
 					<Translation>
 						<GridType>UKOS</GridType>
-						<Easting>334397</Easting>
-						<Northing>162755</Northing>
-						<Longitude>-2.9436</Longitude>
-						<Latitude>51.36006</Latitude>
+						<Easting>334412</Easting>
+						<Northing>162763</Northing>
+						<Longitude>-2.94339</Longitude>
+						<Latitude>51.36013</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -19419,43 +19459,6 @@
 						<MarkedPoint>
 							<Bearing>
 								<CompassPoint>W</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>038</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2025-12-11T10:34:58" Modification="new" RevisionNumber="41" Status="active">
-			<AtcoCode>0190NSC30786</AtcoCode>
-			<NaptanCode>wsmdtdt</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Old Street</CommonName>
-				<Street xml:lang="en">Old Street</Street>
-				<Indicator xml:lang="en">Stop T</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0053567</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>340942</Easting>
-						<Northing>171189</Northing>
-						<Longitude>-2.85102</Longitude>
-						<Latitude>51.43661</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>E</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
@@ -31905,7 +31908,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2019-08-01T11:29:55" Modification="new" RevisionNumber="8" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-11-26T14:23:32" Modification="new" RevisionNumber="41" Status="active">
 			<AtcoCode>0190SOC31526</AtcoCode>
 			<NaptanCode>wsmamtm</NaptanCode>
 			<Descriptor>
@@ -31920,9 +31923,9 @@
 					<Translation>
 						<GridType>UKOS</GridType>
 						<Easting>333113</Easting>
-						<Northing>157149</Northing>
-						<Longitude>-2.96098</Longitude>
-						<Latitude>51.30951</Latitude>
+						<Northing>157162</Northing>
+						<Longitude>-2.96099</Longitude>
+						<Latitude>51.30963</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -31930,13 +31933,13 @@
 				<StopType>BCT</StopType>
 				<OnStreet>
 					<Bus>
-						<BusStopType>MKD</BusStopType>
+						<BusStopType>CUS</BusStopType>
 						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
+						<UnmarkedPoint>
 							<Bearing>
 								<CompassPoint>NW</CompassPoint>
 							</Bearing>
-						</MarkedPoint>
+						</UnmarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
@@ -33825,7 +33828,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2021-06-21T11:12:18" Modification="new" RevisionNumber="14" Status="active">
+		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2026-11-26T09:45:26" Modification="new" RevisionNumber="53" Status="active">
 			<AtcoCode>0190NSC31093</AtcoCode>
 			<NaptanCode>wsmjajg</NaptanCode>
 			<Descriptor>
@@ -33839,10 +33842,10 @@
 				<Location>
 					<Translation>
 						<GridType>UKOS</GridType>
-						<Easting>350665</Easting>
-						<Northing>166050</Northing>
-						<Longitude>-2.71043</Longitude>
-						<Latitude>51.39133</Latitude>
+						<Easting>350656</Easting>
+						<Northing>166087</Northing>
+						<Longitude>-2.71057</Longitude>
+						<Latitude>51.39166</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -33850,13 +33853,13 @@
 				<StopType>BCT</StopType>
 				<OnStreet>
 					<Bus>
-						<BusStopType>MKD</BusStopType>
+						<BusStopType>CUS</BusStopType>
 						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
+						<UnmarkedPoint>
 							<Bearing>
 								<CompassPoint>S</CompassPoint>
 							</Bearing>
-						</MarkedPoint>
+						</UnmarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
@@ -35040,7 +35043,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2010-08-06T00:00:00" ModificationDateTime="2018-08-01T13:30:24" Modification="new" RevisionNumber="48" Status="active">
+		<StopPoint CreationDateTime="2010-08-06T00:00:00" ModificationDateTime="2018-08-01T13:30:24" Modification="revise" RevisionNumber="48" Status="active">
 			<AtcoCode>0190NSZ01245</AtcoCode>
 			<NaptanCode>wsmjgtp</NaptanCode>
 			<Descriptor>
@@ -36438,7 +36441,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2016-10-31T13:42:59" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2026-11-26T13:55:22" Modification="new" RevisionNumber="37" Status="active">
 			<AtcoCode>0190NSZ01216</AtcoCode>
 			<NaptanCode>wsmgwjp</NaptanCode>
 			<Descriptor>
@@ -36463,13 +36466,13 @@
 				<StopType>BCT</StopType>
 				<OnStreet>
 					<Bus>
-						<BusStopType>MKD</BusStopType>
+						<BusStopType>CUS</BusStopType>
 						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
+						<UnmarkedPoint>
 							<Bearing>
 								<CompassPoint>NW</CompassPoint>
 							</Bearing>
-						</MarkedPoint>
+						</UnmarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
@@ -37175,7 +37178,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2016-10-31T13:42:59" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2026-11-26T09:55:36" Modification="delete" RevisionNumber="40" Status="inactive">
 			<AtcoCode>0190NSZ01215</AtcoCode>
 			<NaptanCode>wsmgwja</NaptanCode>
 			<Descriptor>
@@ -41375,13 +41378,13 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2025-12-08T18:05:38" Modification="new" RevisionNumber="54" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-11-26T13:00:05" Modification="new" RevisionNumber="82" Status="active">
 			<AtcoCode>0190NSC31066</AtcoCode>
 			<NaptanCode>wsmjadj</NaptanCode>
 			<Descriptor>
 				<CommonName xml:lang="en">Seymour Arms</CommonName>
 				<Street xml:lang="en">High Street</Street>
-				<Indicator xml:lang="en">E-bound</Indicator>
+				<Indicator xml:lang="en">SE-bound</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>E0053559</NptgLocalityRef>
@@ -41404,7 +41407,7 @@
 						<TimingStatus>OTH</TimingStatus>
 						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>E</CompassPoint>
+								<CompassPoint>SE</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
@@ -41412,7 +41415,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2018-09-20T11:32:56" Modification="new" RevisionNumber="10" Status="active">
+		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2026-11-26T13:01:39" Modification="new" RevisionNumber="44" Status="active">
 			<AtcoCode>0190NSC31067</AtcoCode>
 			<NaptanCode>wsmjadg</NaptanCode>
 			<Descriptor>
@@ -41437,13 +41440,13 @@
 				<StopType>BCT</StopType>
 				<OnStreet>
 					<Bus>
-						<BusStopType>MKD</BusStopType>
+						<BusStopType>CUS</BusStopType>
 						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
+						<UnmarkedPoint>
 							<Bearing>
 								<CompassPoint>NW</CompassPoint>
 							</Bearing>
-						</MarkedPoint>
+						</UnmarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
@@ -54224,7 +54227,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-06-03T00:00:00" ModificationDateTime="2016-10-31T14:04:16" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2009-06-03T00:00:00" ModificationDateTime="2026-11-30T10:58:37" Modification="delete" RevisionNumber="40" Status="inactive">
 			<AtcoCode>0190NSA01332</AtcoCode>
 			<NaptanCode>wsmjwdm</NaptanCode>
 			<Descriptor>
@@ -54260,7 +54263,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2016-10-31T14:04:16" Modification="new" RevisionNumber="4" Status="active">
+		<StopPoint CreationDateTime="2009-06-12T00:00:00" ModificationDateTime="2026-11-30T10:58:14" Modification="delete" RevisionNumber="40" Status="inactive">
 			<AtcoCode>0190NSC30187</AtcoCode>
 			<NaptanCode>wsmdgtd</NaptanCode>
 			<Descriptor>
@@ -54460,18 +54463,18 @@
 				</Translation>
 			</Location>
 		</StopArea>
-		<StopArea CreationDateTime="2018-10-08T00:00:00" ModificationDateTime="2026-11-16T14:44:29" Modification="new" RevisionNumber="190" Status="active">
+		<StopArea CreationDateTime="2018-10-08T00:00:00" ModificationDateTime="2026-12-01T14:10:20" Modification="new" RevisionNumber="480" Status="active">
 			<StopAreaCode>019G0002</StopAreaCode>
-			<Name xml:lang="en">Triangle</Name>
+			<Name xml:lang="en">Clevedon Triangle</Name>
 			<AdministrativeAreaRef>038</AdministrativeAreaRef>
 			<StopAreaType>GBCS</StopAreaType>
 			<Location>
 				<Translation>
 					<GridType>UKOS</GridType>
-					<Easting>340873</Easting>
-					<Northing>171076</Northing>
-					<Longitude>-2.85199</Longitude>
-					<Latitude>51.43558</Latitude>
+					<Easting>340867</Easting>
+					<Northing>171120</Northing>
+					<Longitude>-2.85208</Longitude>
+					<Latitude>51.43598</Latitude>
 				</Translation>
 			</Location>
 		</StopArea>

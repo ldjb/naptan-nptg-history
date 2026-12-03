@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-11-25T15:22:56.045" ModificationDateTime="2026-11-25T15:22:56.045" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-02T09:49:20.136" ModificationDateTime="2026-12-02T09:49:20.136" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2013-05-13T12:00:00.000" ModificationDateTime="2025-11-05T11:48:52.000" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>3200YNA96813</AtcoCode>
@@ -211094,7 +211094,7 @@
 </StopClassification>
 <AdministrativeAreaRef>092</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2025-11-05T09:53:29.000" ModificationDateTime="2025-11-05T09:53:29.000" Modification="new" RevisionNumber="0" Status="active">
+<StopPoint CreationDateTime="2025-11-05T09:53:29.000" ModificationDateTime="2026-11-30T10:55:46.592" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>3200YNA97250</AtcoCode>
 <Descriptor>
 <CommonName xml:lang="en">Millway</CommonName>
@@ -211106,10 +211106,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>458225</Easting>
-<Northing>478247</Northing>
-<Longitude>-1.1090407</Longitude>
-<Latitude>54.196693</Latitude>
+<Easting>458222</Easting>
+<Northing>478256</Northing>
+<Longitude>-1.109084</Longitude>
+<Latitude>54.196773</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -211577,6 +211577,41 @@
 <UnmarkedPoint>
 <Bearing>
 <CompassPoint>SW</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>092</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-02T09:48:16.194" ModificationDateTime="2026-12-02T09:48:16.194" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>3200YNA97264</AtcoCode>
+<Descriptor>
+<CommonName xml:lang="en">Ryedale School Grounds</CommonName>
+<Street xml:lang="en">Gale Lane</Street>
+<Indicator xml:lang="en">adj</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0049365</NptgLocalityRef>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>465535</Easting>
+<Northing>484433</Northing>
+<Longitude>-0.9956585</Longitude>
+<Latitude>54.251396</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>W</CompassPoint>
 </Bearing>
 </UnmarkedPoint>
 </Bus>

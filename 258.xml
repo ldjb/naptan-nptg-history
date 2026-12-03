@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created by Omnibus OmniFLAG (4.0.84.0)-->
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-11-04T17:31:36.7065143Z" ModificationDateTime="2026-11-04T17:31:36.7065143Z" Modification="new" RevisionNumber="1" FileName="258.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-01T22:13:21.4383851Z" ModificationDateTime="2026-12-01T22:13:21.4383851Z" Modification="new" RevisionNumber="1" FileName="258.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2011-11-11T09:08:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580AUD0001</AtcoCode>
@@ -2390,7 +2390,7 @@
         <PlusbusZoneRef CreationDateTime="2009-12-17T10:34:00" ModificationDateTime="2014-02-14T09:30:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-11-15T10:27:59" ModificationDateTime="2025-06-09T08:38:38" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2024-11-15T10:27:59" ModificationDateTime="2026-12-01T15:35:51" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BHY0015</AtcoCode>
       <NaptanCode>blamapg</NaptanCode>
       <Descriptor>
@@ -2428,6 +2428,9 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:35:51" ModificationDateTime="2026-12-01T15:35:51" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
     </StopPoint>
     <StopPoint CreationDateTime="2024-11-15T10:30:28" ModificationDateTime="2025-06-09T08:39:01" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580BHY0016</AtcoCode>
@@ -2507,7 +2510,7 @@
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-11-15T10:29:03" ModificationDateTime="2025-06-09T08:39:44" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2024-11-15T10:29:03" ModificationDateTime="2026-12-01T15:36:45" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BHY0018</AtcoCode>
       <NaptanCode>blamapt</NaptanCode>
       <Descriptor>
@@ -2545,6 +2548,9 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:36:45" ModificationDateTime="2026-12-01T15:36:45" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
     </StopPoint>
     <StopPoint CreationDateTime="2024-11-15T10:33:38" ModificationDateTime="2025-06-09T08:40:01" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580BHY0019</AtcoCode>
@@ -2623,6 +2629,198 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T15:30:51" ModificationDateTime="2026-12-01T22:08:08" Modification="revise" RevisionNumber="3" Status="active">
+      <AtcoCode>2580BHY0021</AtcoCode>
+      <Descriptor>
+        <CommonName>White Clover Avenue</CommonName>
+        <Landmark>White Clover Avenue</Landmark>
+        <Street>Bog Height Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035179</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>366092</Easting>
+            <Northing>424869</Northing>
+            <Longitude>-2.515300119</Longitude>
+            <Latitude>53.719118270</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>W</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:34:26" ModificationDateTime="2026-12-01T15:34:26" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T15:30:51" ModificationDateTime="2026-12-01T15:30:51" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T15:48:27" ModificationDateTime="2026-12-01T22:08:19" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>2580BHY0022</AtcoCode>
+      <Descriptor>
+        <CommonName>Dandelion Drive</CommonName>
+        <Landmark>Dandelion Drive</Landmark>
+        <Street>Bog Height Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035179</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>365790</Easting>
+            <Northing>424945</Northing>
+            <Longitude>-2.519884673</Longitude>
+            <Latitude>53.719781559</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>W</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:48:27" ModificationDateTime="2026-12-01T15:48:27" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T15:48:27" ModificationDateTime="2026-12-01T15:48:27" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T16:16:21" ModificationDateTime="2026-12-01T22:08:34" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2580BHY0024</AtcoCode>
+      <Descriptor>
+        <CommonName>Harriets Heights</CommonName>
+        <Landmark>Harriets Heights</Landmark>
+        <Street>Moorland Drive</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035179</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>365693</Easting>
+            <Northing>425398</Northing>
+            <Longitude>-2.521404896</Longitude>
+            <Latitude>53.723846597</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T16:16:21" ModificationDateTime="2026-12-01T16:16:21" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T16:16:21" ModificationDateTime="2026-12-01T16:16:21" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:15:44" ModificationDateTime="2026-12-01T22:09:04" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>2580BHY0025</AtcoCode>
+      <Descriptor>
+        <CommonName>Cockridge Avenue</CommonName>
+        <Landmark>Cockridge Avenue</Landmark>
+        <Street>Moorland Drive</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035179</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>365858</Easting>
+            <Northing>425524</Northing>
+            <Longitude>-2.518918363</Longitude>
+            <Latitude>53.724989906</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:15:45" ModificationDateTime="2026-12-01T20:15:45" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:15:45" ModificationDateTime="2026-12-01T20:15:45" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:14:53" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BLA0001</AtcoCode>
@@ -13859,7 +14057,7 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-06-20T07:52:00" Modification="delete" RevisionNumber="2" Status="inactive">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T20:22:37" Modification="revise" RevisionNumber="3" Status="inactive">
       <AtcoCode>2580BTP0004</AtcoCode>
       <NaptanCode>bladapg</NaptanCode>
       <Descriptor>
@@ -13898,6 +14096,15 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:22:37" ModificationDateTime="2026-12-01T20:22:37" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+            <EndDate>2026-12-01</EndDate>
+          </DateRange>
+          <Suspended />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-05-08T11:37:42" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTP0005</AtcoCode>
@@ -13949,21 +14156,15 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:47:52" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTP0006</AtcoCode>
       <NaptanCode>bladapm</NaptanCode>
       <Descriptor>
-        <CommonName>Garden Street</CommonName>
+        <CommonName>Bath Street</CommonName>
+        <Landmark>Bath Street</Landmark>
         <Street>Garden Street</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Garden Street</CommonName>
-          <Landmark>Garden Street</Landmark>
-          <Street>Garden Street</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035180</NptgLocalityRef>
         <Suburb>Bank Top (Blackburn)</Suburb>
@@ -13998,22 +14199,24 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:47:52" ModificationDateTime="2026-12-01T21:47:52" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:47:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTP0007</AtcoCode>
       <NaptanCode>bladapt</NaptanCode>
       <Descriptor>
-        <CommonName>Garden Street</CommonName>
+        <CommonName>Bath Street</CommonName>
+        <Landmark>Bath Street</Landmark>
         <Street>Garden Street</Street>
-        <Indicator>by</Indicator>
+        <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Garden Street</CommonName>
-          <Landmark>Garden Street</Landmark>
-          <Street>Garden Street</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035180</NptgLocalityRef>
         <Suburb>Bank Top (Blackburn)</Suburb>
@@ -14022,10 +14225,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367150</Easting>
-            <Northing>427563</Northing>
-            <Longitude>-2.499555679</Longitude>
-            <Latitude>53.743403609</Latitude>
+            <Easting>367152</Easting>
+            <Northing>427545</Northing>
+            <Longitude>-2.499523355</Longitude>
+            <Latitude>53.743237424</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -14038,7 +14241,6 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>S</CompassPoint>
-                <Degrees>180</Degrees>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -14048,6 +14250,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:47:00" ModificationDateTime="2026-12-01T21:47:00" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-05-08T11:38:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTP0008</AtcoCode>
@@ -14339,10 +14549,10 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-06-20T07:54:00" Modification="revise" RevisionNumber="2" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-11-15T10:24:28" ModificationDateTime="2024-11-15T15:09:43" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2024-11-15T10:24:28" ModificationDateTime="2026-12-01T20:22:09" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTP0014</AtcoCode>
       <Descriptor>
-        <CommonName xml:lang="en">Bridgewater Court</CommonName>
+        <CommonName>Bridgewater Court</CommonName>
         <Landmark>Bridgewater Court</Landmark>
         <Street>Bath Street</Street>
         <Indicator>by</Indicator>
@@ -14376,6 +14586,15 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:22:09" ModificationDateTime="2026-12-01T20:22:09" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+            <EndDate>2026-12-01</EndDate>
+          </DateRange>
+          <Suspended />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2025-01-08T15:54:01" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BTW0001</AtcoCode>
@@ -14956,16 +15175,16 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T13:42:43" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580BWD0003</AtcoCode>
       <NaptanCode>bladgag</NaptanCode>
       <Descriptor>
         <CommonName>Beardwood Brow</CommonName>
         <Street>Beardwood</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>adj</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T13:42:43" Modification="revise" RevisionNumber="3" Status="active">
           <CommonName>Beardwood Brow</CommonName>
           <Landmark>Beardwood Brow</Landmark>
           <Street>Beardwood</Street>
@@ -14979,10 +15198,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>366306</Easting>
-            <Northing>429198</Northing>
-            <Longitude>-2.512530903</Longitude>
-            <Latitude>53.758044398</Latitude>
+            <Easting>366320</Easting>
+            <Northing>429255</Northing>
+            <Longitude>-2.512324724</Longitude>
+            <Latitude>53.758553071</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -15005,6 +15224,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T13:41:37" ModificationDateTime="2026-12-01T13:41:37" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2022-09-22T11:14:12" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580BWD0004</AtcoCode>
@@ -15057,7 +15284,7 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:34:04" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:05:54" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580BWD0005</AtcoCode>
       <NaptanCode>bladgam</NaptanCode>
       <Descriptor>
@@ -15066,7 +15293,7 @@
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:34:04" Modification="revise" RevisionNumber="2" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:05:54" Modification="revise" RevisionNumber="3" Status="active">
           <CommonName>Calgary Avenue</CommonName>
           <Landmark>Calgary Avenue</Landmark>
           <Street>Quebec Road</Street>
@@ -15081,9 +15308,9 @@
           <Translation>
             <GridType>UKOS</GridType>
             <Easting>366768</Easting>
-            <Northing>429786</Northing>
-            <Longitude>-2.505587359</Longitude>
-            <Latitude>53.763358911</Latitude>
+            <Northing>429794</Northing>
+            <Longitude>-2.505588142</Longitude>
+            <Latitude>53.763426282</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -15107,23 +15334,14 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-11-27T13:26:05" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:23:10" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>2580BWD0006</AtcoCode>
       <NaptanCode>bladgap</NaptanCode>
       <Descriptor>
-        <CommonName>Hudson Close</CommonName>
-        <ShortCommonName>Hudson Close</ShortCommonName>
-        <Landmark>Hudson Close</Landmark>
+        <CommonName>Whinney Lane</CommonName>
         <Street>Saint Lawrence Avenue</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-11-27T13:26:05" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Calgary Avenue</CommonName>
-          <Landmark>Calgary Avenue</Landmark>
-          <Street>Quebec Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035182</NptgLocalityRef>
         <Suburb>Beardwood</Suburb>
@@ -15132,10 +15350,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>366873</Easting>
-            <Northing>429944</Northing>
-            <Longitude>-2.504011661</Longitude>
-            <Latitude>53.764785671</Latitude>
+            <Easting>366887</Easting>
+            <Northing>430026</Northing>
+            <Longitude>-2.503808037</Longitude>
+            <Latitude>53.765519021</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -15147,7 +15365,7 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>N</CompassPoint>
+                <CompassPoint>NE</CompassPoint>
                 <Degrees>0</Degrees>
               </Bearing>
             </MarkedPoint>
@@ -15158,6 +15376,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:08:29" ModificationDateTime="2026-12-01T21:08:29" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:33:20" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580BWD0007</AtcoCode>
@@ -15715,6 +15941,150 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:31:09" ModificationDateTime="2026-12-01T22:09:32" Modification="revise" RevisionNumber="3" Status="active">
+      <AtcoCode>2580BWD0018</AtcoCode>
+      <Descriptor>
+        <CommonName>The Pastures</CommonName>
+        <Landmark>The Pastures</Landmark>
+        <Street>Beardwood</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035182</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>366293</Easting>
+            <Northing>429648</Northing>
+            <Longitude>-2.512777280</Longitude>
+            <Latitude>53.762083467</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:31:09" ModificationDateTime="2026-12-01T20:31:09" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:31:09" ModificationDateTime="2026-12-01T20:31:09" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:33:46" ModificationDateTime="2026-12-01T22:09:41" Modification="revise" RevisionNumber="4" Status="active">
+      <AtcoCode>2580BWD0019</AtcoCode>
+      <Descriptor>
+        <CommonName>The Pastures</CommonName>
+        <Landmark>The Pastures</Landmark>
+        <Street>Beardwood</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035182</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>366299</Easting>
+            <Northing>429638</Northing>
+            <Longitude>-2.512685176</Longitude>
+            <Latitude>53.761993980</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:33:46" ModificationDateTime="2026-12-01T20:33:46" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:33:46" ModificationDateTime="2026-12-01T20:33:46" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:41:43" ModificationDateTime="2026-12-01T22:09:56" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2580BWD0020</AtcoCode>
+      <Descriptor>
+        <CommonName>Calgary Avenue</CommonName>
+        <Landmark>Calgary Avenue</Landmark>
+        <Street>Beardwood</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035182</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>366751</Easting>
+            <Northing>429759</Northing>
+            <Longitude>-2.505842227</Longitude>
+            <Latitude>53.763110625</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:41:43" ModificationDateTime="2026-12-01T20:41:43" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:41:43" ModificationDateTime="2026-12-01T20:41:43" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2021-06-10T08:51:14" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580CAD0001</AtcoCode>
@@ -26732,6 +27102,288 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
+    <StopPoint CreationDateTime="2026-11-12T11:25:59" ModificationDateTime="2026-12-01T22:06:21" Modification="revise" RevisionNumber="6" Status="active">
+      <AtcoCode>2580EAR0003</AtcoCode>
+      <Descriptor>
+        <CommonName>Parkdale Gardens</CommonName>
+        <Landmark>Parkdale Gardens</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <Suburb>Earcroft</Suburb>
+        <Town>Blackburn</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367840</Easting>
+            <Northing>424881</Northing>
+            <Longitude>-2.488814279</Longitude>
+            <Latitude>53.719337158</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:13:48" ModificationDateTime="2026-12-01T15:13:48" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T13:30:16" ModificationDateTime="2026-12-01T22:06:42" Modification="revise" RevisionNumber="3" Status="active">
+      <AtcoCode>2580EAR0004</AtcoCode>
+      <Descriptor>
+        <CommonName>Wilcox Drive</CommonName>
+        <Landmark>Wilcox Drive</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367790</Easting>
+            <Northing>424938</Northing>
+            <Longitude>-2.489577876</Longitude>
+            <Latitude>53.719846365</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:14:09" ModificationDateTime="2026-12-01T15:14:09" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T13:30:16" ModificationDateTime="2026-12-01T13:30:16" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T13:18:21" ModificationDateTime="2026-12-01T22:06:55" Modification="revise" RevisionNumber="6" Status="active">
+      <AtcoCode>2580EAR0005</AtcoCode>
+      <Descriptor>
+        <CommonName>Redeemer CE School</CommonName>
+        <Landmark>Redeemer CE School</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367689</Easting>
+            <Northing>425207</Northing>
+            <Longitude>-2.491136519</Longitude>
+            <Latitude>53.722257801</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>S</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:14:31" ModificationDateTime="2026-12-01T15:14:31" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T13:18:21" ModificationDateTime="2026-12-01T13:18:21" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T13:26:16" ModificationDateTime="2026-12-01T22:07:08" Modification="revise" RevisionNumber="4" Status="active">
+      <AtcoCode>2580EAR0006</AtcoCode>
+      <Descriptor>
+        <CommonName>Parkes Way</CommonName>
+        <Landmark>Parkes Way</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367640</Easting>
+            <Northing>425263</Northing>
+            <Longitude>-2.491884938</Longitude>
+            <Latitude>53.722758067</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:15:04" ModificationDateTime="2026-12-01T15:15:04" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T13:26:16" ModificationDateTime="2026-12-01T13:26:16" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T15:11:06" ModificationDateTime="2026-12-01T22:07:27" Modification="revise" RevisionNumber="4" Status="active">
+      <AtcoCode>2580EAR0007</AtcoCode>
+      <Descriptor>
+        <CommonName>Douglas Close</CommonName>
+        <Landmark>Douglas Close</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367627</Easting>
+            <Northing>425355</Northing>
+            <Longitude>-2.492091599</Longitude>
+            <Latitude>53.723584130</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>S</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:15:27" ModificationDateTime="2026-12-01T15:15:27" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T15:11:06" ModificationDateTime="2026-12-01T15:11:06" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T15:23:28" ModificationDateTime="2026-12-01T22:07:38" Modification="revise" RevisionNumber="4" Status="active">
+      <AtcoCode>2580EAR0008</AtcoCode>
+      <Descriptor>
+        <CommonName>England Avenue</CommonName>
+        <Landmark>England Avenue</Landmark>
+        <Street>Jack Walker Way</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035200</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367691</Easting>
+            <Northing>425429</Northing>
+            <Longitude>-2.491129471</Longitude>
+            <Latitude>53.724253203</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>E</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T15:24:10" ModificationDateTime="2026-12-01T15:24:10" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T15:23:28" ModificationDateTime="2026-12-01T15:23:28" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-05-30T09:40:47" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580ECC0001</AtcoCode>
       <NaptanCode>blagwtm</NaptanCode>
@@ -34377,21 +35029,15 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:54:16" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580HOD0001</AtcoCode>
       <NaptanCode>blagmwd</NaptanCode>
       <Descriptor>
-        <CommonName>Carus Mill</CommonName>
+        <CommonName>Weavers Way</CommonName>
+        <Landmark>Weavers Way</Landmark>
         <Street>Johnson New Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>Carus Mill</CommonName>
-          <Landmark>Carus Mill</Landmark>
-          <Street>Johnson New Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035223</NptgLocalityRef>
         <Suburb>Hoddlesden</Suburb>
@@ -34400,10 +35046,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>371754</Easting>
-            <Northing>422378</Northing>
-            <Longitude>-2.429276355</Longitude>
-            <Latitude>53.697072530</Latitude>
+            <Easting>371750</Easting>
+            <Northing>422379</Northing>
+            <Longitude>-2.429336948</Longitude>
+            <Latitude>53.697076763</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -34416,7 +35062,6 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>SE</CompassPoint>
-                <Degrees>135</Degrees>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -34426,22 +35071,24 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:54:16" ModificationDateTime="2026-12-01T21:54:16" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:55:18" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580HOD0002</AtcoCode>
       <NaptanCode>blagmwg</NaptanCode>
       <Descriptor>
-        <CommonName>Carus Mill</CommonName>
+        <CommonName>Weavers Way</CommonName>
+        <Landmark>Weavers Way</Landmark>
         <Street>Johnson New Road</Street>
-        <Indicator>by</Indicator>
+        <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>Carus Mill</CommonName>
-          <Landmark>Carus Mill</Landmark>
-          <Street>Johnson New Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035223</NptgLocalityRef>
         <Suburb>Hoddlesden</Suburb>
@@ -34450,10 +35097,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>371736</Easting>
-            <Northing>422372</Northing>
-            <Longitude>-2.429548416</Longitude>
-            <Latitude>53.697017625</Latitude>
+            <Easting>371740</Easting>
+            <Northing>422376</Northing>
+            <Longitude>-2.429488123</Longitude>
+            <Latitude>53.697049256</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -34466,7 +35113,6 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>NW</CompassPoint>
-                <Degrees>315</Degrees>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -34476,6 +35122,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:55:18" ModificationDateTime="2026-12-01T21:55:18" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580HOD0003</AtcoCode>
@@ -36575,21 +37229,14 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:23:57" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>2580LAM0006</AtcoCode>
       <NaptanCode>blagtaj</NaptanCode>
       <Descriptor>
         <CommonName>Whinney Lane</CommonName>
-        <Street>Whinney Lane</Street>
-        <Indicator>by</Indicator>
+        <Street>Saint Lawrence Avenue</Street>
+        <Indicator>adj</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Whinney Lane</CommonName>
-          <Landmark>Whinney Lane</Landmark>
-          <Street>Whinney Lane</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035229</NptgLocalityRef>
         <Suburb>Lammack</Suburb>
@@ -36598,10 +37245,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367008</Easting>
-            <Northing>429985</Northing>
-            <Longitude>-2.501968214</Longitude>
-            <Latitude>53.765162761</Latitude>
+            <Easting>366890</Easting>
+            <Northing>430015</Northing>
+            <Longitude>-2.503761344</Longitude>
+            <Latitude>53.765420348</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -36613,7 +37260,7 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>W</CompassPoint>
+                <CompassPoint>SW</CompassPoint>
                 <Degrees>270</Degrees>
               </Bearing>
             </MarkedPoint>
@@ -36624,22 +37271,23 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:19:12" ModificationDateTime="2026-12-01T21:19:12" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2021-06-18T08:21:04" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:30:56" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2580LAM0007</AtcoCode>
       <NaptanCode>blagtam</NaptanCode>
       <Descriptor>
         <CommonName>Whinney Lane</CommonName>
         <Street>Whinney Lane</Street>
-        <Indicator>by</Indicator>
+        <Indicator>on</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Whinney Lane</CommonName>
-          <Landmark>Whinney Lane</Landmark>
-          <Street>Whinney Lane</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035229</NptgLocalityRef>
         <Suburb>Lammack</Suburb>
@@ -36648,10 +37296,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>366990</Easting>
-            <Northing>430005</Northing>
-            <Longitude>-2.502243327</Longitude>
-            <Latitude>53.765336839</Latitude>
+            <Easting>367081</Easting>
+            <Northing>429973</Northing>
+            <Longitude>-2.500859486</Longitude>
+            <Latitude>53.765055012</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -36663,8 +37311,7 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>E</CompassPoint>
-                <Degrees>90</Degrees>
+                <CompassPoint>SE</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -36674,6 +37321,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:26:26" ModificationDateTime="2026-12-01T21:26:26" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580LAM0008</AtcoCode>
@@ -39146,21 +39801,15 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-06-26T14:57:14" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T22:12:39" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580LON0005</AtcoCode>
       <NaptanCode>blagtmw</NaptanCode>
       <Descriptor>
-        <CommonName>Manxman Road</CommonName>
+        <CommonName>Longshaw Shops</CommonName>
+        <Landmark>Longshaw Shops</Landmark>
         <Street>Manxman Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-06-26T14:57:14" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Manxman Road</CommonName>
-          <Landmark>Manxman Road</Landmark>
-          <Street>Manxman Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035231</NptgLocalityRef>
         <Suburb>Longshaw (Blackburn)</Suburb>
@@ -39169,10 +39818,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>368308</Easting>
-            <Northing>426085</Northing>
-            <Longitude>-2.481846565</Longitude>
-            <Latitude>53.730191675</Latitude>
+            <Easting>368156</Easting>
+            <Northing>426113</Northing>
+            <Longitude>-2.484153210</Longitude>
+            <Latitude>53.730429507</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -39195,6 +39844,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T22:12:39" ModificationDateTime="2026-12-01T22:12:39" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2022-01-26T10:15:20" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580LON0006</AtcoCode>
@@ -40394,23 +41051,15 @@
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:03:00" ModificationDateTime="2009-01-27T16:03:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2009-01-27T16:05:00" ModificationDateTime="2009-01-27T16:05:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2009-01-27T16:05:00" ModificationDateTime="2026-12-01T21:40:34" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580MHL0013</AtcoCode>
       <NaptanCode>blajpdt</NaptanCode>
       <Descriptor>
         <CommonName>Hertford Street</CommonName>
-        <ShortCommonName>Hertford Street</ShortCommonName>
         <Landmark>Hertford Street</Landmark>
         <Street>Parkinson Street</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2009-01-27T16:05:00" ModificationDateTime="2009-01-27T16:05:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>Hertford Street</CommonName>
-          <Landmark>Hertford Street</Landmark>
-          <Street>Parkinson Street</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035235</NptgLocalityRef>
         <Suburb>Mill Hill</Suburb>
@@ -40419,10 +41068,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367145</Easting>
-            <Northing>426703</Northing>
-            <Longitude>-2.499539771</Longitude>
-            <Latitude>53.735673871</Latitude>
+            <Easting>367121</Easting>
+            <Northing>426685</Northing>
+            <Longitude>-2.499901578</Longitude>
+            <Latitude>53.735506041</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -40445,24 +41094,24 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:05:00" ModificationDateTime="2009-01-27T16:05:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:40:34" ModificationDateTime="2026-12-01T21:40:34" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2009-01-27T16:07:00" ModificationDateTime="2009-01-27T16:07:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2009-01-27T16:07:00" ModificationDateTime="2026-12-01T21:39:28" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580MHL0014</AtcoCode>
       <NaptanCode>blajpdw</NaptanCode>
       <Descriptor>
-        <CommonName>Bedford Street</CommonName>
-        <ShortCommonName>Bedford Street</ShortCommonName>
-        <Landmark>Bedford Street</Landmark>
+        <CommonName>Hertford Street</CommonName>
+        <Landmark>Hertford Street</Landmark>
         <Street>Parkinson Street</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2009-01-27T16:07:00" ModificationDateTime="2009-01-27T16:07:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>Bedford Street</CommonName>
-          <Landmark>Bedford Street</Landmark>
-          <Street>Parkinson Street</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035235</NptgLocalityRef>
         <Suburb>Mill Hill</Suburb>
@@ -40471,10 +41120,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367179</Easting>
-            <Northing>426692</Northing>
-            <Longitude>-2.499023202</Longitude>
-            <Latitude>53.735577154</Latitude>
+            <Easting>367119</Easting>
+            <Northing>426675</Northing>
+            <Longitude>-2.499930829</Longitude>
+            <Latitude>53.735416037</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -40487,7 +41136,6 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>W</CompassPoint>
-                <Degrees>270</Degrees>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -40497,6 +41145,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:07:00" ModificationDateTime="2009-01-27T16:07:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:39:28" ModificationDateTime="2026-12-01T21:39:28" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2009-01-27T16:09:00" ModificationDateTime="2009-01-27T16:09:00" Modification="new" RevisionNumber="0" Status="active">
       <AtcoCode>2580MHL0015</AtcoCode>
@@ -40707,22 +41363,15 @@
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:16:00" ModificationDateTime="2009-01-27T16:16:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2009-01-27T16:24:00" ModificationDateTime="2024-11-15T10:34:33" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2009-01-27T16:24:00" ModificationDateTime="2026-12-01T21:44:06" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2580MHL0019</AtcoCode>
       <NaptanCode>blajpgp</NaptanCode>
       <Descriptor>
-        <CommonName>Springbank Court</CommonName>
-        <Landmark>Springbank Court</Landmark>
-        <Street>Springbank Close</Street>
+        <CommonName>Spring Bank Terrace</CommonName>
+        <Landmark>Spring Bank Terrace</Landmark>
+        <Street>Aqueduct Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2009-01-27T16:24:00" ModificationDateTime="2019-05-08T11:40:07" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Aqueduct Road</CommonName>
-          <Landmark>Aqueduct Road</Landmark>
-          <Street>Aqueduct Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035235</NptgLocalityRef>
         <Suburb>Mill Hill</Suburb>
@@ -40731,10 +41380,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367243</Easting>
-            <Northing>426589</Northing>
-            <Longitude>-2.498042015</Longitude>
-            <Latitude>53.734650924</Latitude>
+            <Easting>367417</Easting>
+            <Northing>426642</Northing>
+            <Longitude>-2.495410061</Longitude>
+            <Latitude>53.735138211</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -40757,24 +41406,24 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:24:00" ModificationDateTime="2009-01-27T16:24:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:44:06" ModificationDateTime="2026-12-01T21:44:06" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2009-01-27T16:25:00" ModificationDateTime="2019-05-08T11:40:21" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2009-01-27T16:25:00" ModificationDateTime="2026-12-01T21:45:27" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580MHL0020</AtcoCode>
       <NaptanCode>blajpgt</NaptanCode>
       <Descriptor>
-        <CommonName>St Aidans Avenue</CommonName>
-        <ShortCommonName>St Aidans Avenue</ShortCommonName>
-        <Landmark>St Aidans Avenue</Landmark>
+        <CommonName>Spring Bank Terrace</CommonName>
+        <Landmark>Spring Bank Terrace</Landmark>
         <Street>Aqueduct Road</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2009-01-27T16:25:00" ModificationDateTime="2019-05-08T11:40:21" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>St Aidans Avenue</CommonName>
-          <Landmark>St Aidans Avenue</Landmark>
-          <Street>Aqueduct Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035235</NptgLocalityRef>
         <Suburb>Mill Hill</Suburb>
@@ -40783,10 +41432,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367540</Easting>
-            <Northing>426578</Northing>
-            <Longitude>-2.493538898</Longitude>
-            <Latitude>53.734575227</Latitude>
+            <Easting>367453</Easting>
+            <Northing>426632</Northing>
+            <Longitude>-2.494863297</Longitude>
+            <Latitude>53.735050589</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -40809,6 +41458,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2009-01-27T16:25:00" ModificationDateTime="2009-01-27T16:25:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:42:24" ModificationDateTime="2026-12-01T21:42:24" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2009-03-11T11:41:00" ModificationDateTime="2009-03-11T11:41:00" Modification="new" RevisionNumber="0" Status="active">
       <AtcoCode>2580MHL0021</AtcoCode>
@@ -41306,10 +41963,10 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-11-15T09:45:25" ModificationDateTime="2024-11-15T09:44:07" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2024-11-15T09:45:25" ModificationDateTime="2026-12-01T21:52:15" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580MRG0006</AtcoCode>
       <Descriptor>
-        <CommonName xml:lang="en">Albion Mill</CommonName>
+        <CommonName>Albion Mill</CommonName>
         <Landmark>Albion Mill</Landmark>
         <Street>Albion Street</Street>
         <Indicator>by</Indicator>
@@ -41321,10 +41978,11 @@
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
-            <Easting>367364</Easting>
-            <Northing>426208</Northing>
-            <Longitude>-2.496167505</Longitude>
-            <Latitude>53.731234217</Latitude>
+            <GridType>UKOS</GridType>
+            <Easting>367393</Easting>
+            <Northing>426133</Northing>
+            <Longitude>-2.495720014</Longitude>
+            <Latitude>53.730561958</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -41332,22 +41990,30 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>CUS</BusStopType>
+            <BusStopType>MKD</BusStopType>
             <TimingStatus>OTH</TimingStatus>
-            <UnmarkedPoint>
+            <MarkedPoint>
               <Bearing>
                 <CompassPoint>S</CompassPoint>
               </Bearing>
-            </UnmarkedPoint>
+            </MarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:51:28" ModificationDateTime="2026-12-01T21:51:28" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-11-15T09:47:01" ModificationDateTime="2024-11-15T09:46:10" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2024-11-15T09:47:01" ModificationDateTime="2026-12-01T13:50:26" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580MRG0007</AtcoCode>
       <Descriptor>
-        <CommonName xml:lang="en">Brackendale Court</CommonName>
+        <CommonName>Brackendale Court</CommonName>
         <Landmark>Brackendale Court</Landmark>
         <Street>Albion Street</Street>
         <Indicator>by</Indicator>
@@ -41381,6 +42047,15 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T13:50:26" ModificationDateTime="2026-12-01T13:50:26" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+            <EndDate>2026-12-01</EndDate>
+          </DateRange>
+          <Suspended />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580PLG0001</AtcoCode>
@@ -48371,7 +49046,7 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T22:01:16" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580TCK0006</AtcoCode>
       <NaptanCode>blajgja</NaptanCode>
       <Descriptor>
@@ -48380,13 +49055,6 @@
         <Street>Tockholes Road</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Royal Hotel</CommonName>
-          <Landmark>Royal Hotel</Landmark>
-          <Street>Tockholes Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0052951</NptgLocalityRef>
         <Suburb>Tockholes</Suburb>
@@ -48410,8 +49078,7 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>NE</CompassPoint>
-                <Degrees>45</Degrees>
+                <CompassPoint>S</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -48421,6 +49088,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T22:01:16" ModificationDateTime="2026-12-01T22:01:16" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580TCK0007</AtcoCode>
@@ -52364,16 +53039,17 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2018-10-17T12:33:54" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:35:47" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580WSF0011</AtcoCode>
       <NaptanCode>blajmdp</NaptanCode>
       <Descriptor>
         <CommonName>Lower Ashworth Close</CommonName>
+        <Landmark>Lower Ashworth Close</Landmark>
         <Street>Oakenhurst Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2018-10-17T12:33:54" Modification="revise" RevisionNumber="2" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:35:47" Modification="revise" RevisionNumber="3" Status="active">
           <CommonName>Lower Ashworth Close</CommonName>
           <Landmark>Lower Ashworth Close</Landmark>
           <Street>Oakenhurst Road</Street>
@@ -52414,21 +53090,15 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:35:10" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580WSF0012</AtcoCode>
       <NaptanCode>blajmdt</NaptanCode>
       <Descriptor>
         <CommonName>Lower Ashworth Close</CommonName>
+        <Landmark>Lower Ashworth Close</Landmark>
         <Street>Wensley Road</Street>
-        <Indicator>by</Indicator>
+        <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Lower Ashworth Close</CommonName>
-          <Landmark>Lower Ashworth Close</Landmark>
-          <Street>Wensley Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035263</NptgLocalityRef>
         <Suburb>Wensley Fold</Suburb>
@@ -52437,10 +53107,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>367436</Easting>
-            <Northing>427842</Northing>
-            <Longitude>-2.495248983</Longitude>
-            <Latitude>53.745929181</Latitude>
+            <Easting>367468</Easting>
+            <Northing>427858</Northing>
+            <Longitude>-2.494765394</Longitude>
+            <Latitude>53.746070456</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -52463,6 +53133,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:35:10" ModificationDateTime="2026-12-01T21:35:10" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2580WSF0013</AtcoCode>
@@ -52614,21 +53292,15 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2009-03-11T15:00:00" Modification="revise" RevisionNumber="1" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:36:08" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:37:36" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2580WSF0016</AtcoCode>
       <NaptanCode>blajmgj</NaptanCode>
       <Descriptor>
         <CommonName>Moulding Close</CommonName>
+        <Landmark>Moulding Close</Landmark>
         <Street>Wensley Road</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-07-03T08:36:08" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Moulding Close</CommonName>
-          <Landmark>Moulding Close</Landmark>
-          <Street>Wensley Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035263</NptgLocalityRef>
         <Suburb>Wensley Fold</Suburb>
@@ -52971,6 +53643,198 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:57:06" ModificationDateTime="2026-12-01T22:10:31" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>2580WSF0023</AtcoCode>
+      <Descriptor>
+        <CommonName>Stonyhurst Road</CommonName>
+        <Landmark>Stonyhurst Road</Landmark>
+        <Street>Oakenhurst Road</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035263</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367620</Easting>
+            <Northing>427961</Northing>
+            <Longitude>-2.492471526</Longitude>
+            <Latitude>53.747005686</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:57:06" ModificationDateTime="2026-12-01T20:57:06" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:57:06" ModificationDateTime="2026-12-01T20:57:06" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T21:01:55" ModificationDateTime="2026-12-01T21:36:15" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2580WSF0024</AtcoCode>
+      <Descriptor>
+        <CommonName>Bent Gap Lane</CommonName>
+        <Landmark>Bent Gap Lane</Landmark>
+        <Street>Wensley Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035263</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367275</Easting>
+            <Northing>427834</Northing>
+            <Longitude>-2.497689203</Longitude>
+            <Latitude>53.745842630</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>E</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T21:01:55" ModificationDateTime="2026-12-01T21:01:55" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:01:55" ModificationDateTime="2026-12-01T21:01:55" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T21:03:44" ModificationDateTime="2026-12-01T21:36:30" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>2580WSF0025</AtcoCode>
+      <Descriptor>
+        <CommonName>Bent Gap Lane</CommonName>
+        <Landmark>Bent Gap Lane</Landmark>
+        <Street>Wensley Road</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035263</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367207</Easting>
+            <Northing>427823</Northing>
+            <Longitude>-2.498719075</Longitude>
+            <Latitude>53.745739478</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>W</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T21:03:44" ModificationDateTime="2026-12-01T21:03:44" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:03:44" ModificationDateTime="2026-12-01T21:03:44" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-01T20:48:43" ModificationDateTime="2026-12-01T22:10:20" Modification="revise" RevisionNumber="3" Status="active">
+      <AtcoCode>2580WSF0026</AtcoCode>
+      <Descriptor>
+        <CommonName>Montague Close</CommonName>
+        <Landmark>Montague Close</Landmark>
+        <Street>Oakenhurst Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0035263</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>367719</Easting>
+            <Northing>428004</Northing>
+            <Longitude>-2.490974913</Longitude>
+            <Latitude>53.747398318</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>002</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-01T20:48:43" ModificationDateTime="2026-12-01T20:48:43" Modification="new">BLKB</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T20:48:43" ModificationDateTime="2026-12-01T20:48:43" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2021-05-18T10:25:40" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2580WTS0001</AtcoCode>
       <NaptanCode>blajgwa</NaptanCode>
@@ -53232,21 +54096,15 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T21:58:24" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580WTS0006</AtcoCode>
       <NaptanCode>blajgwp</NaptanCode>
       <Descriptor>
-        <CommonName>St Pauls Terrace</CommonName>
+        <CommonName>Clifton Terrace</CommonName>
+        <Landmark>Clifton Terrace</Landmark>
         <Street>Johnson New Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>St Pauls Terrace</CommonName>
-          <Landmark>St Pauls Terrace</Landmark>
-          <Street>Johnson New Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035261</NptgLocalityRef>
         <Suburb>Waterside (Blackburn)</Suburb>
@@ -53255,10 +54113,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>371445</Easting>
-            <Northing>422896</Northing>
-            <Longitude>-2.434004084</Longitude>
-            <Latitude>53.701711362</Latitude>
+            <Easting>371450</Easting>
+            <Northing>422832</Northing>
+            <Longitude>-2.433922351</Longitude>
+            <Latitude>53.701131878</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -53281,22 +54139,24 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T21:57:24" ModificationDateTime="2026-12-01T21:57:24" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-01T22:00:21" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580WTS0007</AtcoCode>
       <NaptanCode>blajgwt</NaptanCode>
       <Descriptor>
         <CommonName>St Pauls Terrace</CommonName>
+        <Landmark>St Pauls Terrace</Landmark>
         <Street>Johnson New Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">
-          <CommonName>St Pauls Terrace</CommonName>
-          <Landmark>St Pauls Terrace</Landmark>
-          <Street>Johnson New Road</Street>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0035261</NptgLocalityRef>
         <Suburb>Waterside (Blackburn)</Suburb>
@@ -53305,10 +54165,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>371426</Easting>
-            <Northing>422898</Northing>
-            <Longitude>-2.434292056</Longitude>
-            <Latitude>53.701728294</Latitude>
+            <Easting>371433</Easting>
+            <Northing>422834</Northing>
+            <Longitude>-2.434180026</Longitude>
+            <Latitude>53.701148921</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -53331,6 +54191,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2006-08-24T00:00:00" Modification="new" RevisionNumber="0" Status="active">BLKB</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-01T22:00:14" ModificationDateTime="2026-12-01T22:00:14" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-01</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2022-04-22T12:39:26" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2580WTS0008</AtcoCode>

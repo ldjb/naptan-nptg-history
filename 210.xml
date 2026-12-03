@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:gms="http://www.govtalk.gov.uk/CM/gms" xmlns:n1="http://www.govtalk.gov.uk/CM/gms-xs" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://naptan.dft.gov.uk/naptan/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-01T00:00:00" ModificationDateTime="2026-12-01T00:00:00" Modification="new" RevisionNumber="1" FileName="Naptan210.xml" SchemaVersion="2.4" LocationSystem="Grid">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:gms="http://www.govtalk.gov.uk/CM/gms" xmlns:n1="http://www.govtalk.gov.uk/CM/gms-xs" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://naptan.dft.gov.uk/naptan/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-02T00:00:00" ModificationDateTime="2026-12-02T00:00:00" Modification="new" RevisionNumber="1" FileName="Naptan210.xml" SchemaVersion="2.4" LocationSystem="Grid">
   <StopPoints>
     <StopPoint CreationDateTime="2004-06-17T11:22:08" ModificationDateTime="2011-06-20T10:11:27" Status="active" Modification="revise" RevisionNumber="1">
       <AtcoCode>210021000020</AtcoCode>
@@ -76384,14 +76384,14 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-06-17T11:22:08" ModificationDateTime="2012-08-10T12:19:16" Status="active" Modification="revise" RevisionNumber="1">
+    <StopPoint CreationDateTime="2004-06-17T11:22:08" ModificationDateTime="2026-12-02T08:03:42" Status="active" Modification="revise" RevisionNumber="1">
       <AtcoCode>210021200220</AtcoCode>
       <NaptanCode>hrtgagpw</NaptanCode>
       <Descriptor>
         <CommonName>Lister Hospital</CommonName>
         <ShortCommonName>NA</ShortCommonName>
         <Landmark>Unknown</Landmark>
-        <Street>Lister Hospital</Street>
+        <Street>Coreys Mill Lane</Street>
         <Crossing>Lister Hospital</Crossing>
         <Indicator>Stop A</Indicator>
       </Descriptor>
@@ -76405,10 +76405,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>522998</Easting>
-            <Northing>226462</Northing>
-            <Longitude>-0.212800535372366</Longitude>
-            <Latitude>51.923101136646210</Latitude>
+            <Easting>522975</Easting>
+            <Northing>226460</Northing>
+            <Longitude>-0.213135533839402</Longitude>
+            <Latitude>51.923088239229621</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -76440,14 +76440,14 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-06-17T11:22:08" ModificationDateTime="2012-08-10T12:19:50" Status="active" Modification="revise" RevisionNumber="1">
+    <StopPoint CreationDateTime="2004-06-17T11:22:08" ModificationDateTime="2026-12-02T08:04:26" Status="active" Modification="revise" RevisionNumber="1">
       <AtcoCode>210021200240</AtcoCode>
       <NaptanCode>hrtgagta</NaptanCode>
       <Descriptor>
         <CommonName>Lister Hospital</CommonName>
         <ShortCommonName>NA</ShortCommonName>
         <Landmark>Unknown</Landmark>
-        <Street>Lister Hospital</Street>
+        <Street>Coreys Mill Lane</Street>
         <Crossing>Lister Hospital</Crossing>
         <Indicator>Stop B</Indicator>
       </Descriptor>
@@ -76461,10 +76461,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>523015</Easting>
-            <Northing>226458</Northing>
-            <Longitude>-0.212554883352898</Longitude>
-            <Latitude>51.923061438875735</Latitude>
+            <Easting>522992</Easting>
+            <Northing>226463</Northing>
+            <Longitude>-0.212887383157571</Longitude>
+            <Latitude>51.923111447205507</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -341397,6 +341397,56 @@
         <StopValidity>
           <DateRange>
             <StartDate>2027-01-04</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-02T08:01:55" ModificationDateTime="2026-12-02T13:08:20" Status="active" Modification="new" RevisionNumber="0">
+      <AtcoCode>210021200255</AtcoCode>
+      <NaptanCode>hrtjgdap</NaptanCode>
+      <Descriptor>
+        <CommonName>Lister Hospital</CommonName>
+        <ShortCommonName>NA</ShortCommonName>
+        <Landmark>Unknown</Landmark>
+        <Street>Coreys Mill Lane</Street>
+        <Crossing>Hospital</Crossing>
+        <Indicator>Stop C</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0014228</NptgLocalityRef>
+        <Town>Stevenage</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>523016</Easting>
+            <Northing>226458</Northing>
+            <Longitude>-0.212540349251171</Longitude>
+            <Latitude>51.923061218151950</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>TIP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>W</CompassPoint>
+                <Degrees>270</Degrees>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>085</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity>
+          <DateRange>
+            <StartDate>2026-12-02</StartDate>
           </DateRange>
           <Active />
         </StopValidity>

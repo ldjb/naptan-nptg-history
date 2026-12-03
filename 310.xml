@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-11-30T08:13:03.192" ModificationDateTime="2026-11-30T08:13:03.192" Modification="new" RevisionNumber="0" FileName="NaPTAN310.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-02T14:17:26.626" ModificationDateTime="2026-12-02T14:17:26.626" Modification="new" RevisionNumber="0" FileName="NaPTAN310.xml" SchemaVersion="2.4" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2005-04-14T00:00:00.000" ModificationDateTime="2012-04-19T09:04:00.000" Modification="revise" RevisionNumber="3" Status="active">
 <AtcoCode>3100ALNMOTH0</AtcoCode>
@@ -6929,15 +6929,15 @@
 </StopClassification>
 <AdministrativeAreaRef>094</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2009-05-28T11:16:00.000" ModificationDateTime="2011-04-21T15:17:00.000" Modification="revise" RevisionNumber="1" Status="active">
+<StopPoint CreationDateTime="2009-05-28T11:16:00.000" ModificationDateTime="2026-12-02T13:48:03.283" Modification="revise" RevisionNumber="5" Status="active">
 <AtcoCode>3100T987279</AtcoCode>
 <NaptanCode>nldgpgmt</NaptanCode>
 <PlateCode>T987279</PlateCode>
 <Descriptor>
-<CommonName xml:lang="en">High Fair</CommonName>
+<CommonName xml:lang="en">Common Road</CommonName>
 <Landmark xml:lang="en">Broomey Road</Landmark>
-<Street xml:lang="en">High Fair</Street>
-<Indicator xml:lang="en">adj</Indicator>
+<Street xml:lang="en">Common Road</Street>
+<Indicator xml:lang="en">E-bound</Indicator>
 </Descriptor>
 <Place>
 <NptgLocalityRef>N0070196</NptgLocalityRef>
@@ -6946,10 +6946,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>398692</Easting>
-<Northing>627908</Northing>
-<Longitude>-2.0222825</Longitude>
-<Latitude>55.5448791</Latitude>
+<Easting>398561</Easting>
+<Northing>627834</Northing>
+<Longitude>-2.024361</Longitude>
+<Latitude>55.544208</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -6961,7 +6961,7 @@
 <TimingStatus>TIP</TimingStatus>
 <UnmarkedPoint>
 <Bearing>
-<CompassPoint>W</CompassPoint>
+<CompassPoint>E</CompassPoint>
 </Bearing>
 </UnmarkedPoint>
 </Bus>
@@ -59785,7 +59785,7 @@
 </StopClassification>
 <AdministrativeAreaRef>094</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2003-03-24T00:00:00.000" ModificationDateTime="2009-04-22T11:57:00.000" Modification="revise" RevisionNumber="1" Status="active">
+<StopPoint CreationDateTime="2003-03-24T00:00:00.000" ModificationDateTime="2026-11-30T10:06:07.739" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>3100Y994845</AtcoCode>
 <NaptanCode>nldajaga</NaptanCode>
 <PlateCode>Y994845</PlateCode>
@@ -69892,12 +69892,12 @@
 </StopClassification>
 <AdministrativeAreaRef>094</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2003-03-24T00:00:00.000" ModificationDateTime="2009-03-20T14:25:00.000" Modification="revise" RevisionNumber="1" Status="active">
+<StopPoint CreationDateTime="2003-03-24T00:00:00.000" ModificationDateTime="2026-11-30T09:48:55.423" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>3100Z095630</AtcoCode>
 <NaptanCode>nldadtjt</NaptanCode>
 <PlateCode>Z095630</PlateCode>
 <Descriptor>
-<CommonName xml:lang="en">Post Office</CommonName>
+<CommonName xml:lang="en">Parish Hall</CommonName>
 <Landmark xml:lang="en">Barclays Bank</Landmark>
 <Street xml:lang="en">Front Street</Street>
 <Indicator xml:lang="en">opp</Indicator>
@@ -70092,12 +70092,12 @@
 </StopClassification>
 <AdministrativeAreaRef>094</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2008-08-07T15:57:00.000" ModificationDateTime="2016-12-14T11:26:49.712" Modification="revise" RevisionNumber="2" Status="active">
+<StopPoint CreationDateTime="2008-08-07T15:57:00.000" ModificationDateTime="2026-11-30T09:59:21.289" Modification="revise" RevisionNumber="3" Status="active">
 <AtcoCode>3100Z096629</AtcoCode>
 <NaptanCode>nldgmwtw</NaptanCode>
 <PlateCode>Z096629</PlateCode>
 <Descriptor>
-<CommonName xml:lang="en">Post Office</CommonName>
+<CommonName xml:lang="en">Co-op</CommonName>
 <Landmark xml:lang="en">Co-op store</Landmark>
 <Street xml:lang="en">Front Street</Street>
 <Indicator xml:lang="en">wb</Indicator>
@@ -125328,6 +125328,43 @@
 <MarkedPoint>
 <Bearing>
 <CompassPoint>SW</CompassPoint>
+</Bearing>
+</MarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>094</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-02T14:12:08.682" ModificationDateTime="2026-12-02T14:12:08.682" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>3100T987432</AtcoCode>
+<NaptanCode>nldpjgjt</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Common Road</CommonName>
+<Street xml:lang="en">Common Road</Street>
+<Indicator xml:lang="en">E-bound</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>N0070196</NptgLocalityRef>
+<Town>Wooler</Town>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>398743</Easting>
+<Northing>627847</Northing>
+<Longitude>-2.0214782</Longitude>
+<Latitude>55.5443279</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>MKD</BusStopType>
+<TimingStatus>TIP</TimingStatus>
+<MarkedPoint>
+<Bearing>
+<CompassPoint>E</CompassPoint>
 </Bearing>
 </MarkedPoint>
 </Bus>
