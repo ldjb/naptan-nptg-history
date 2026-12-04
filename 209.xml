@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created by Omnibus OmniFLAG (4.0.95.0)-->
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-11-13T17:30:33.6619742Z" ModificationDateTime="2026-11-13T17:30:33.6619742Z" Modification="new" RevisionNumber="1" FileName="209.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-03T16:13:17.4376927Z" ModificationDateTime="2026-12-03T16:13:17.4376927Z" Modification="new" RevisionNumber="1" FileName="209.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2013-06-07T15:26:00" ModificationDateTime="2023-06-16T16:48:37" Modification="revise" RevisionNumber="6" Status="inactive">
       <AtcoCode>20900106286</AtcoCode>
@@ -238,6 +238,43 @@
                 <CompassPoint>W</CompassPoint>
               </Bearing>
             </UnmarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T14:44:16" ModificationDateTime="2026-12-03T15:57:25" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>20900106520</AtcoCode>
+      <NaptanCode>heratwdt</NaptanCode>
+      <Descriptor>
+        <CommonName>Freshfields</CommonName>
+        <Street>A465</Street>
+        <Indicator>adj</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0038608</NptgLocalityRef>
+        <Suburb>Withington Marsh</Suburb>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>354945</Easting>
+            <Northing>243765</Northing>
+            <Longitude>-2.659018143</Longitude>
+            <Latitude>52.090387103</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
@@ -9381,6 +9418,191 @@
           <Active />
         </StopValidity>
       </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T13:32:02" ModificationDateTime="2026-12-03T16:12:16" Modification="revise" RevisionNumber="3" Status="active">
+      <AtcoCode>2090A0106518</AtcoCode>
+      <NaptanCode>heratwdp</NaptanCode>
+      <Descriptor>
+        <CommonName>Railway Interchange</CommonName>
+        <Street>City Link Road</Street>
+        <Indicator>Stand 5</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0054981</NptgLocalityRef>
+        <Town>Hereford</Town>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>351483</Easting>
+            <Northing>240508</Northing>
+            <Longitude>-2.709079801</Longitude>
+            <Latitude>52.060813648</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T14:48:44" ModificationDateTime="2026-12-03T16:03:30" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2090A0106522</AtcoCode>
+      <NaptanCode>heratwdw</NaptanCode>
+      <Descriptor>
+        <CommonName>Railway Interchange</CommonName>
+        <Street>City Link Road</Street>
+        <Indicator>Stand 1</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0054981</NptgLocalityRef>
+        <Town>Hereford</Town>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>351447</Easting>
+            <Northing>240560</Northing>
+            <Longitude>-2.709612263</Longitude>
+            <Latitude>52.061277962</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T14:51:27" ModificationDateTime="2026-12-03T16:04:07" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2090A0106524</AtcoCode>
+      <NaptanCode>heratwga</NaptanCode>
+      <Descriptor>
+        <CommonName>Railway Interchange</CommonName>
+        <Street>City Link Road</Street>
+        <Indicator>Stand 2</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0054981</NptgLocalityRef>
+        <Town>Hereford</Town>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>351444</Easting>
+            <Northing>240557</Northing>
+            <Longitude>-2.709655590</Longitude>
+            <Latitude>52.061250728</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T14:54:30" ModificationDateTime="2026-12-03T16:04:48" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2090A0106526</AtcoCode>
+      <NaptanCode>heratwgd</NaptanCode>
+      <Descriptor>
+        <CommonName>Railway Interchange</CommonName>
+        <Street>City Link Road</Street>
+        <Indicator>Stand 3</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0054981</NptgLocalityRef>
+        <Town>Hereford</Town>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>351441</Easting>
+            <Northing>240554</Northing>
+            <Longitude>-2.709698918</Longitude>
+            <Latitude>52.061223495</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-03T16:08:35" ModificationDateTime="2026-12-03T16:06:52" Modification="new" Status="active">
+      <AtcoCode>2090A0106528</AtcoCode>
+      <NaptanCode>heratwgj</NaptanCode>
+      <Descriptor>
+        <CommonName>Railway Interchange</CommonName>
+        <Street>City Link Road</Street>
+        <Indicator>Stand 4</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0054981</NptgLocalityRef>
+        <Town>Hereford</Town>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>351438</Easting>
+            <Northing>240551</Northing>
+            <Longitude>-2.709742245</Longitude>
+            <Latitude>52.061196262</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>PTP</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>023</AdministrativeAreaRef>
     </StopPoint>
     <StopPoint CreationDateTime="2005-04-07T00:00:00" ModificationDateTime="2020-11-30T17:18:44" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2090A016000</AtcoCode>
