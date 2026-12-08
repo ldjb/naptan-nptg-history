@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created by Omnibus OmniFLAG (4.0.84.0)-->
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-01T22:16:29.1935549Z" ModificationDateTime="2026-12-01T22:16:29.1935549Z" Modification="new" RevisionNumber="1" FileName="250.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-07T14:59:03.1475474Z" ModificationDateTime="2026-12-07T14:59:03.1475474Z" Modification="new" RevisionNumber="1" FileName="250.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2011-01-13T10:26:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>250000358</AtcoCode>
@@ -48365,23 +48365,15 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-10T15:23:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-03T17:10:33" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>250013269</AtcoCode>
       <NaptanCode>lanajwtp</NaptanCode>
       <Descriptor>
         <CommonName>Grapes Hotel</CommonName>
-        <Landmark>Garstang Road/Garage</Landmark>
+        <Landmark>Grapes Hotel</Landmark>
         <Street>Garstang Road</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-10T15:23:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Grapes Hotel</CommonName>
-          <Landmark>Garstang Road/Garage</Landmark>
-          <Street>Garstang Road</Street>
-          <Indicator>opp</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016597</NptgLocalityRef>
         <Suburb>St Michael's on Wyre</Suburb>
@@ -48413,6 +48405,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-03T17:10:33" ModificationDateTime="2026-12-03T17:10:33" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-03</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2020-04-29T12:02:46" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>25001327</AtcoCode>
@@ -71216,23 +71216,14 @@
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2011-10-12T08:46:00" Modification="revise" RevisionNumber="2" Status="active">PRST</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2023-02-22T14:28:49" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-03T15:25:34" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>25001522</AtcoCode>
       <NaptanCode>lanapgwp</NaptanCode>
       <Descriptor>
         <CommonName>Bus Station</CommonName>
-        <Landmark>Bus Station Stand 0</Landmark>
+        <Landmark>Bus Station (Stand 0)</Landmark>
         <Street>Moor Street</Street>
-        <Indicator>Stand 0</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2014-04-16T10:29:00" Modification="revise" RevisionNumber="4" Status="active">
-          <CommonName>Bus Station</CommonName>
-          <Landmark>Bus Station Stand 1</Landmark>
-          <Street>Moor Street</Street>
-          <Indicator>Stand 1</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016508</NptgLocalityRef>
         <MainNptgLocalities>
@@ -71366,7 +71357,7 @@
                 <Degrees>45</Degrees>
               </Bearing>
             </MarkedPoint>
-            <AnnotatedCoachRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2023-02-22T14:28:49" Modification="revise" RevisionNumber="6">
+            <AnnotatedCoachRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-03T15:25:34" Modification="revise" RevisionNumber="10">
               <CoachRef>900010411</CoachRef>
               <Name>Bus Station</Name>
               <LongName>Bus Station</LongName>
@@ -71383,6 +71374,14 @@
         <StopAreaRef CreationDateTime="2020-11-10T08:44:37" ModificationDateTime="2020-11-10T08:44:37" Modification="new">250GORMBS</StopAreaRef>
       </StopAreas>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-03T15:22:48" ModificationDateTime="2026-12-03T15:22:48" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-03</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2018-09-24T14:35:26" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>250015223</AtcoCode>
@@ -167899,23 +167898,15 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-03-16T15:31:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-02T12:19:26" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2500DCL3361</AtcoCode>
       <NaptanCode>landjdwg</NaptanCode>
       <Descriptor>
-        <CommonName>Westway</CommonName>
-        <Landmark>Westway</Landmark>
+        <CommonName>Southport Road</CommonName>
+        <Landmark>Southport Road</Landmark>
         <Street>West Way</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-03-16T15:31:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Westway</CommonName>
-          <Landmark>Westway</Landmark>
-          <Street>West Way</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0047388</NptgLocalityRef>
         <Suburb>Astley Village</Suburb>
@@ -167950,6 +167941,14 @@
       <PlusbusZones>
         <PlusbusZoneRef CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-03-16T15:31:00" Modification="revise" RevisionNumber="2" Status="active">CHORLEY</PlusbusZoneRef>
       </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-02T12:19:26" ModificationDateTime="2026-12-02T12:19:26" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-02</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-04-08T09:16:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2500DCL3362</AtcoCode>
@@ -204623,7 +204622,7 @@
       </StopAreas>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2023-02-02T08:27:40" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-03T15:23:25" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>2500IMG1164</AtcoCode>
       <NaptanCode>landpjdp</NaptanCode>
       <Descriptor>
@@ -204633,7 +204632,7 @@
         <Indicator>Stand 1</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-11T10:14:00" Modification="revise" RevisionNumber="2" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-03T15:23:25" Modification="revise" RevisionNumber="3" Status="active">
           <CommonName>Bus Station</CommonName>
           <Landmark>Bus Station Stand 2</Landmark>
           <Street>Moor Street</Street>
@@ -318877,23 +318876,14 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-01-17T10:14:09" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-04T16:51:05" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>2500LAA00254</AtcoCode>
       <NaptanCode>langtpmg</NaptanCode>
       <Descriptor>
-        <CommonName>Road End</CommonName>
-        <Landmark>Road End</Landmark>
-        <Street>Back Lane</Street>
+        <CommonName>Back Lane</CommonName>
+        <Street>Melling Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-12-18T10:17:00" Modification="revise" RevisionNumber="3" Status="active">
-          <CommonName>Road End</CommonName>
-          <Landmark>Road End</Landmark>
-          <Street>Back Lane</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016033</NptgLocalityRef>
         <Suburb>Wrayton</Suburb>
@@ -318926,23 +318916,14 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-11-19T09:25:00" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-04T16:50:22" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>2500LAA00255</AtcoCode>
       <NaptanCode>langtpmj</NaptanCode>
       <Descriptor>
-        <CommonName>Road End</CommonName>
-        <Landmark>Road End</Landmark>
+        <CommonName>Back Lane</CommonName>
         <Street>Melling Road</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-11-19T09:25:00" Modification="revise" RevisionNumber="3" Status="active">
-          <CommonName>Road End</CommonName>
-          <Landmark>Road End</Landmark>
-          <Street>Melling Road</Street>
-          <Indicator>opp</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016033</NptgLocalityRef>
         <Suburb>Wrayton</Suburb>
@@ -318973,6 +318954,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-04T16:43:41" ModificationDateTime="2026-12-04T16:43:41" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-04</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-02-03T10:32:04" Modification="revise" RevisionNumber="4" Status="inactive">
       <AtcoCode>2500LAA00256</AtcoCode>
@@ -351210,27 +351199,18 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-10T15:33:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-02T14:28:11" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2500LAA07555</AtcoCode>
       <NaptanCode>lanjpjwa</NaptanCode>
       <Descriptor>
-        <CommonName>Windsor Road</CommonName>
-        <Landmark>Dorchester Road</Landmark>
+        <CommonName>Booths</CommonName>
+        <Landmark>Booths</Landmark>
         <Street>Windsor Road</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-10T15:33:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Windsor Road</CommonName>
-          <Landmark>Dorchester Road</Landmark>
-          <Street>Windsor Road</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0047569</NptgLocalityRef>
-        <Suburb>Garstang</Suburb>
-        <Town>Wyre</Town>
+        <Town>Garstang</Town>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -351258,6 +351238,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-02T14:28:11" ModificationDateTime="2026-12-02T14:28:11" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-02</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2020-04-30T12:43:51" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2500LAA07557</AtcoCode>
@@ -368220,7 +368208,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-10-30T11:02:00" ModificationDateTime="2026-02-03T10:57:22" Modification="revise" RevisionNumber="6" Status="inactive">
+    <StopPoint CreationDateTime="2006-10-30T11:02:00" ModificationDateTime="2026-12-02T13:42:47" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>2500LAA15922</AtcoCode>
       <NaptanCode>lanjtmpt</NaptanCode>
       <Descriptor>
@@ -368231,7 +368219,7 @@
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-10-30T11:02:00" ModificationDateTime="2026-02-03T10:57:22" Modification="revise" RevisionNumber="5" Status="active">
+        <Descriptor CreationDateTime="2006-10-30T11:02:00" ModificationDateTime="2026-12-02T13:42:47" Modification="revise" RevisionNumber="6" Status="active">
           <CommonName>Cypress Point</CommonName>
           <ShortCommonName>Cypress Point</ShortCommonName>
           <Landmark>Cypress Point</Landmark>
@@ -368258,23 +368246,23 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>CUS</BusStopType>
+            <BusStopType>MKD</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <UnmarkedPoint>
+            <MarkedPoint>
               <Bearing>
                 <CompassPoint>SW</CompassPoint>
               </Bearing>
-            </UnmarkedPoint>
+            </MarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
       <StopAvailability>
-        <StopValidity CreationDateTime="2026-02-03T10:57:22" ModificationDateTime="2026-02-03T10:57:22" Modification="new">
+        <StopValidity CreationDateTime="2026-02-03T10:57:22" ModificationDateTime="2026-12-02T13:42:47" Modification="revise" RevisionNumber="1">
           <DateRange>
             <StartDate>2026-02-03</StartDate>
           </DateRange>
-          <Suspended />
+          <Active />
         </StopValidity>
       </StopAvailability>
     </StopPoint>
@@ -421071,6 +421059,151 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-02T12:28:01" ModificationDateTime="2026-12-02T12:35:50" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2500LAA17137</AtcoCode>
+      <NaptanCode>lanpdtmd</NaptanCode>
+      <Descriptor>
+        <CommonName>Southport Road</CommonName>
+        <Landmark>Southport Road</Landmark>
+        <Street>West Way</Street>
+        <Indicator>adj</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0047388</NptgLocalityRef>
+        <Suburb>Astley Village</Suburb>
+        <Town>Chorley</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>356582</Easting>
+            <Northing>418376</Northing>
+            <Longitude>-2.658488269</Longitude>
+            <Latitude>53.660055620</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <PlusbusZones>
+        <PlusbusZoneRef CreationDateTime="2026-12-02T12:28:01" ModificationDateTime="2026-12-02T12:28:01" Modification="new">CHORLEY</PlusbusZoneRef>
+      </PlusbusZones>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-02T12:28:01" ModificationDateTime="2026-12-02T12:28:01" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-02</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-04T16:31:09" ModificationDateTime="2026-12-04T16:42:24" Modification="revise" RevisionNumber="7" Status="active">
+      <AtcoCode>2500LAA17138</AtcoCode>
+      <Descriptor>
+        <CommonName>Cantsfield Leck</CommonName>
+        <ShortCommonName>Cantsfield Leck</ShortCommonName>
+        <Street>Cantsfield Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0047427</NptgLocalityRef>
+        <Suburb>Cantsfield</Suburb>
+        <Town>Lancaster</Town>
+        <LocalityCentre>true</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>362051</Easting>
+            <Northing>472914</Northing>
+            <Longitude>-2.582517692</Longitude>
+            <Latitude>54.150633459</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>CUS</BusStopType>
+            <TimingStatus>TIP</TimingStatus>
+            <UnmarkedPoint>
+              <Bearing>
+                <CompassPoint>NW</CompassPoint>
+              </Bearing>
+            </UnmarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-04T16:31:09" ModificationDateTime="2026-12-04T16:31:09" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-04</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-07T14:51:19" ModificationDateTime="2026-12-07T14:46:46" Modification="new" Status="active">
+      <AtcoCode>2500LAA17139</AtcoCode>
+      <Descriptor>
+        <CommonName>Hassock Avenue</CommonName>
+        <ShortCommonName>Hassock Avenue</ShortCommonName>
+        <Street>Scotforth Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016015</NptgLocalityRef>
+        <Suburb>Scotforth</Suburb>
+        <Town>Lancaster</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>347983</Easting>
+            <Northing>458783</Northing>
+            <Longitude>-2.795453833</Longitude>
+            <Latitude>54.022408114</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-07T14:51:19" ModificationDateTime="2026-12-07T14:51:19" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-07</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2025-01-20T09:28:07" ModificationDateTime="2025-03-24T09:13:56" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>2500LAA17403</AtcoCode>
