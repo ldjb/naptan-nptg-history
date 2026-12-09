@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created by Omnibus OmniFLAG (4.0.97.0)-->
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-02T10:13:46.3216431Z" ModificationDateTime="2026-12-02T10:13:46.3216431Z" Modification="new" RevisionNumber="1" FileName="305.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-09T12:55:59.7973668Z" ModificationDateTime="2026-12-09T12:55:59.7973668Z" Modification="new" RevisionNumber="1" FileName="305.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2024-12-27T16:02:48" ModificationDateTime="2026-04-20T14:43:15" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000042LK</AtcoCode>
@@ -746,14 +746,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-12-20T17:45:31" ModificationDateTime="2025-06-26T15:18:50" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2024-12-20T17:45:31" ModificationDateTime="2026-12-07T15:15:58" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>305000011BR</AtcoCode>
       <NaptanCode>ntndpaja</NaptanCode>
       <Descriptor>
-        <CommonName>Village Green</CommonName>
+        <CommonName>(Barnwell)</CommonName>
         <Landmark>Village Green</Landmark>
         <Street>Church Hill</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049678</NptgLocalityRef>
@@ -765,8 +765,8 @@
             <GridType>UKOS</GridType>
             <Easting>505013</Easting>
             <Northing>284858</Northing>
-            <Longitude>-0.456152783</Longitude>
-            <Latitude>52.451592286</Latitude>
+            <Longitude>-0.456152811</Longitude>
+            <Latitude>52.451595266</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1336,14 +1336,13 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T13:31:36" ModificationDateTime="2025-10-16T14:30:56" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T13:31:36" ModificationDateTime="2026-12-07T13:49:10" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163AK</AtcoCode>
       <NaptanCode>ntnajtpg</NaptanCode>
       <Descriptor>
-        <CommonName>41 Kings Avenue</CommonName>
-        <Landmark>Number</Landmark>
+        <CommonName>(Higham Ferrers) Newman Street</CommonName>
         <Street>Kings Avenue</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1353,8 +1352,8 @@
           <Translation>
             <Easting>496229</Easting>
             <Northing>269120</Northing>
-            <Longitude>-0.589878696</Longitude>
-            <Latitude>52.311764947</Latitude>
+            <Longitude>-0.589878724</Longitude>
+            <Latitude>52.311767931</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1374,14 +1373,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T13:38:28" ModificationDateTime="2025-10-13T11:48:19" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T13:38:28" ModificationDateTime="2026-12-07T13:53:37" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163AL</AtcoCode>
       <NaptanCode>ntnajtpj</NaptanCode>
       <Descriptor>
-        <CommonName>Linden Avenue</CommonName>
+        <CommonName>(Higham Ferrers) Meadow View</CommonName>
         <Landmark>Oaks Drive</Landmark>
         <Street>Linden Avenue</Street>
-        <Indicator>N-bound</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1413,14 +1412,15 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T13:40:03" ModificationDateTime="2025-10-13T14:18:12" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T13:40:03" ModificationDateTime="2026-12-07T14:25:28" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163CH</AtcoCode>
       <NaptanCode>ntnajtpt</NaptanCode>
       <Descriptor>
-        <CommonName>Garage</CommonName>
+        <CommonName>(Higham Ferrers) Saffron Road</CommonName>
         <ShortCommonName>Cemetery Lane</ShortCommonName>
         <Landmark>Garage</Landmark>
-        <Indicator>opp</Indicator>
+        <Street>Cemetary Lane</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1431,8 +1431,8 @@
             <GridType>UKOS</GridType>
             <Easting>495986</Easting>
             <Northing>268743</Northing>
-            <Longitude>-0.593549384</Longitude>
-            <Latitude>52.308419138</Latitude>
+            <Longitude>-0.593549411</Longitude>
+            <Latitude>52.308422122</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1452,14 +1452,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T13:42:24" ModificationDateTime="2025-10-29T09:14:35" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T13:42:24" ModificationDateTime="2026-12-07T14:42:03" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163CS</AtcoCode>
       <NaptanCode>ntnajtwa</NaptanCode>
       <Descriptor>
-        <CommonName>10d Chichele Street</CommonName>
+        <CommonName>(Higham Ferrers) Wykeham Road</CommonName>
         <Landmark>Number 10d</Landmark>
         <Street>Chichele Street</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1470,8 +1470,8 @@
             <GridType>UKOS</GridType>
             <Easting>496300</Easting>
             <Northing>268954</Northing>
-            <Longitude>-0.588885011</Longitude>
-            <Latitude>52.310260591</Latitude>
+            <Longitude>-0.588885039</Longitude>
+            <Latitude>52.310263575</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1491,14 +1491,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T13:44:53" ModificationDateTime="2025-10-08T07:30:31" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T13:44:53" ModificationDateTime="2026-12-07T14:51:03" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163DM</AtcoCode>
       <NaptanCode>ntnajtwd</NaptanCode>
       <Descriptor>
-        <CommonName>6 Meadow Drive</CommonName>
+        <CommonName>(Higham Ferrers) Meadow Walk</CommonName>
         <Landmark>Number 6</Landmark>
         <Street>Meadow Drive</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1509,8 +1509,8 @@
             <GridType>UKOS</GridType>
             <Easting>495547</Easting>
             <Northing>268877</Northing>
-            <Longitude>-0.599948325</Longitude>
-            <Latitude>52.309699933</Latitude>
+            <Longitude>-0.599948353</Longitude>
+            <Latitude>52.309702917</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1530,14 +1530,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T14:18:35" ModificationDateTime="2025-10-28T10:19:14" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T14:18:35" ModificationDateTime="2026-12-07T14:54:24" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163DO</AtcoCode>
       <NaptanCode>ntnajtwg</NaptanCode>
       <Descriptor>
-        <CommonName>97 Oaks Drive</CommonName>
+        <CommonName>(Higham Ferrers) Linden Avenue</CommonName>
         <Landmark>Number 97</Landmark>
         <Street>Oaks Drive</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1568,14 +1568,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-12T14:23:48" ModificationDateTime="2025-10-10T06:59:59" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-12T14:23:48" ModificationDateTime="2026-12-07T14:59:59" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163E</AtcoCode>
       <NaptanCode>ntnajtwj</NaptanCode>
       <Descriptor>
-        <CommonName>40 Elizabeth Way</CommonName>
+        <CommonName>(Higham Ferrers) Andrew Close</CommonName>
         <Landmark>Andrew Close</Landmark>
         <Street>Elizabeth Way</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1585,8 +1585,8 @@
           <Translation>
             <Easting>496316</Easting>
             <Northing>269442</Northing>
-            <Longitude>-0.588510896</Longitude>
-            <Latitude>52.314643681</Latitude>
+            <Longitude>-0.588510924</Longitude>
+            <Latitude>52.314646665</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1606,14 +1606,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:07:45" ModificationDateTime="2025-10-09T07:41:05" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:07:45" ModificationDateTime="2026-12-07T15:10:36" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163FS</AtcoCode>
       <NaptanCode>ntnajtwt</NaptanCode>
       <Descriptor>
-        <CommonName>The Hawthorns</CommonName>
+        <CommonName>(Higham Ferrers) The Hawthorns</CommonName>
         <Landmark>The Hawthorns</Landmark>
         <Street>Saffron Road</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1682,14 +1682,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:12:16" ModificationDateTime="2025-10-28T09:54:08" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:12:16" ModificationDateTime="2026-12-07T15:17:02" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163HA</AtcoCode>
       <NaptanCode>ntnajwad</NaptanCode>
       <Descriptor>
-        <CommonName>Tenter Close</CommonName>
+        <CommonName>(Higham Ferrers) Tenter Close</CommonName>
         <Landmark>Tenter Close</Landmark>
         <Street>Handcross Way</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1721,14 +1721,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:13:45" ModificationDateTime="2025-10-10T08:37:42" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:13:45" ModificationDateTime="2026-12-07T15:21:16" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163HC</AtcoCode>
       <NaptanCode>ntnajwag</NaptanCode>
       <Descriptor>
-        <CommonName>Garage</CommonName>
+        <CommonName>(Higham Ferrers) College Street</CommonName>
         <Landmark>Garage</Landmark>
         <Street>Cemetery Lane</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1739,8 +1739,8 @@
             <GridType>UKOS</GridType>
             <Easting>495986</Easting>
             <Northing>268734</Northing>
-            <Longitude>-0.593551947</Longitude>
-            <Latitude>52.308338251</Latitude>
+            <Longitude>-0.593551975</Longitude>
+            <Latitude>52.308341234</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1760,14 +1760,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:15:13" ModificationDateTime="2025-10-27T09:35:18" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:15:13" ModificationDateTime="2026-12-07T15:23:49" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163HW</AtcoCode>
       <NaptanCode>ntnajwaj</NaptanCode>
       <Descriptor>
-        <CommonName>Tenter Close</CommonName>
+        <CommonName>(Higham Ferrers) Tenter Close</CommonName>
         <Landmark>Tenter Close</Landmark>
         <Street>Handcross Way</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1778,8 +1778,8 @@
             <GridType>UKOS</GridType>
             <Easting>496043</Easting>
             <Northing>268079</Northing>
-            <Longitude>-0.592902809</Longitude>
-            <Latitude>52.302441476</Latitude>
+            <Longitude>-0.592902837</Longitude>
+            <Latitude>52.302444460</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1799,14 +1799,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:18:20" ModificationDateTime="2025-10-28T11:54:34" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:18:20" ModificationDateTime="2026-12-07T15:37:11" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163IS</AtcoCode>
       <NaptanCode>ntnajwam</NaptanCode>
       <Descriptor>
-        <CommonName>Infants School</CommonName>
+        <CommonName>(Higham Ferrers) Milton Street</CommonName>
         <Landmark>Infants School</Landmark>
         <Street>Wharf Road</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1817,8 +1817,8 @@
             <GridType>UKOS</GridType>
             <Easting>495816</Easting>
             <Northing>268474</Northing>
-            <Longitude>-0.596118517</Longitude>
-            <Latitude>52.306031147</Latitude>
+            <Longitude>-0.596118545</Longitude>
+            <Latitude>52.306034131</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1838,14 +1838,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:21:07" ModificationDateTime="2025-10-29T08:49:39" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:21:07" ModificationDateTime="2026-12-07T15:54:25" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163KA</AtcoCode>
       <NaptanCode>ntnajwat</NaptanCode>
       <Descriptor>
-        <CommonName>41 Kings Avenue</CommonName>
+        <CommonName>(Higham Ferrers) Lancaster Street</CommonName>
         <Landmark>Number 41</Landmark>
         <Street>Kings Avenue</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1856,8 +1856,8 @@
             <GridType>UKOS</GridType>
             <Easting>496229</Easting>
             <Northing>269112</Northing>
-            <Longitude>-0.589880981</Longitude>
-            <Latitude>52.311693047</Latitude>
+            <Longitude>-0.589881009</Longitude>
+            <Latitude>52.311696031</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1877,14 +1877,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:22:48" ModificationDateTime="2025-10-24T09:19:30" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:22:48" ModificationDateTime="2026-12-08T11:34:06" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>3050000163KU</AtcoCode>
       <NaptanCode>ntnajwaw</NaptanCode>
       <Descriptor>
-        <CommonName>Hall</CommonName>
+        <CommonName>(Higham Ferrers) 73 Upper Kings Avenue</CommonName>
         <Landmark>Hall</Landmark>
         <Street>Upper Kings Avenue</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1895,8 +1895,8 @@
             <GridType>UKOS</GridType>
             <Easting>496307</Easting>
             <Northing>269176</Northing>
-            <Longitude>-0.588718916</Longitude>
-            <Latitude>52.312254587</Latitude>
+            <Longitude>-0.588718944</Longitude>
+            <Latitude>52.312257571</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1916,14 +1916,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:30:00" ModificationDateTime="2025-03-25T19:29:00" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:30:00" ModificationDateTime="2026-12-07T16:00:47" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163LA</AtcoCode>
       <NaptanCode>ntnajwda</NaptanCode>
       <Descriptor>
-        <CommonName>Linden Avenue</CommonName>
+        <CommonName>(Higham Ferrers) Oaks Drive</CommonName>
         <Landmark>Oaks Drive</Landmark>
         <Street>Linden Avenue</Street>
-        <Indicator>S-bound</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1932,8 +1932,8 @@
             <GridType>UKOS</GridType>
             <Easting>495653</Easting>
             <Northing>268973</Northing>
-            <Longitude>-0.598366782</Longitude>
-            <Latitude>52.310544303</Latitude>
+            <Longitude>-0.598366810</Longitude>
+            <Latitude>52.310547287</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1953,14 +1953,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:31:38" ModificationDateTime="2025-10-13T12:59:05" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:31:38" ModificationDateTime="2026-12-07T16:15:51" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163LS</AtcoCode>
       <NaptanCode>ntnajwdg</NaptanCode>
       <Descriptor>
-        <CommonName>Wykeham Road</CommonName>
+        <CommonName>(Higham Ferrers) Upper Kings Avenue</CommonName>
         <Landmark>Wykeham Road</Landmark>
         <Street>Lancaster Street</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -1971,8 +1971,8 @@
             <GridType>UKOS</GridType>
             <Easting>496188</Easting>
             <Northing>269103</Northing>
-            <Longitude>-0.590484764</Longitude>
-            <Latitude>52.311619335</Latitude>
+            <Longitude>-0.590484792</Longitude>
+            <Latitude>52.311622319</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -1992,14 +1992,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:34:46" ModificationDateTime="2025-10-10T07:02:19" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:34:46" ModificationDateTime="2026-12-07T16:04:59" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163MA</AtcoCode>
       <NaptanCode>ntnajwdj</NaptanCode>
       <Descriptor>
-        <CommonName>3 Manor Way</CommonName>
+        <CommonName>(Higham Ferrers) Queensway</CommonName>
         <Landmark>Number 3</Landmark>
         <Street>Manor Way</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2010,8 +2010,8 @@
             <GridType>UKOS</GridType>
             <Easting>496143</Easting>
             <Northing>268241</Northing>
-            <Longitude>-0.591390537</Longitude>
-            <Latitude>52.303879979</Latitude>
+            <Longitude>-0.591390565</Longitude>
+            <Latitude>52.303882963</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2031,14 +2031,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:36:11" ModificationDateTime="2025-03-25T19:35:34" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:36:11" ModificationDateTime="2026-12-07T16:07:53" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163MD</AtcoCode>
       <NaptanCode>ntnajwdm</NaptanCode>
       <Descriptor>
-        <CommonName>6 Meadow Drive</CommonName>
+        <CommonName>(Higham Ferrers) Meadow Close</CommonName>
         <Landmark>Number 6</Landmark>
         <Street>Meadow Drive</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2047,8 +2047,8 @@
             <GridType>UKOS</GridType>
             <Easting>495539</Easting>
             <Northing>268875</Northing>
-            <Longitude>-0.600066198</Longitude>
-            <Latitude>52.309683348</Latitude>
+            <Longitude>-0.600066226</Longitude>
+            <Latitude>52.309686332</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2068,14 +2068,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:37:56" ModificationDateTime="2025-03-25T19:37:06" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:37:56" ModificationDateTime="2026-12-07T16:11:16" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163ME</AtcoCode>
       <NaptanCode>ntnajwdp</NaptanCode>
       <Descriptor>
-        <CommonName>2 Meadow View</CommonName>
+        <CommonName>(Higham Ferrers) Linden Avenue</CommonName>
         <Landmark>Number 2</Landmark>
         <Street>Meadow View</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2084,8 +2084,8 @@
             <GridType>UKOS</GridType>
             <Easting>495604</Easting>
             <Northing>268990</Northing>
-            <Longitude>-0.599080466</Longitude>
-            <Latitude>52.310705615</Latitude>
+            <Longitude>-0.599080494</Longitude>
+            <Latitude>52.310708598</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2105,14 +2105,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:40:04" ModificationDateTime="2025-10-10T12:43:15" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:40:04" ModificationDateTime="2026-12-07T16:20:15" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163MR</AtcoCode>
       <NaptanCode>ntnajwdt</NaptanCode>
       <Descriptor>
-        <CommonName>Midland Business Centre</CommonName>
+        <CommonName>(Higham Ferrers) John White Close</CommonName>
         <Landmark>Midland Business Centre</Landmark>
         <Street>Midland Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2123,8 +2123,8 @@
             <GridType>UKOS</GridType>
             <Easting>496198</Easting>
             <Northing>268764</Northing>
-            <Longitude>-0.590434903</Longitude>
-            <Latitude>52.308570824</Latitude>
+            <Longitude>-0.590434931</Longitude>
+            <Latitude>52.308573808</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2144,14 +2144,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:42:00" ModificationDateTime="2025-10-06T09:28:47" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:42:00" ModificationDateTime="2026-12-07T16:39:26" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163MV</AtcoCode>
       <NaptanCode>ntnajwdw</NaptanCode>
       <Descriptor>
-        <CommonName>42 Meadow View</CommonName>
+        <CommonName>(Higham Ferrers) 42 Meadow View</CommonName>
         <Landmark>Number 42</Landmark>
         <Street>Meadow View</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2183,14 +2183,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:43:27" ModificationDateTime="2025-10-28T09:01:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:43:27" ModificationDateTime="2026-12-07T16:42:42" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163MW</AtcoCode>
       <NaptanCode>ntnajwga</NaptanCode>
       <Descriptor>
-        <CommonName>3 Manor Way</CommonName>
+        <CommonName>(Higham Ferrers) Handcross Way</CommonName>
         <Landmark>Number 3</Landmark>
         <Street>Manor Way</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2222,14 +2222,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:47:45" ModificationDateTime="2025-10-16T14:47:07" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:47:45" ModificationDateTime="2026-12-08T09:55:26" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163OD</AtcoCode>
       <NaptanCode>ntnajwgj</NaptanCode>
       <Descriptor>
-        <CommonName>97 Oaks Drive</CommonName>
+        <CommonName>(Higham Ferrers) 97 Oaks Drive</CommonName>
         <Landmark>Number 97</Landmark>
         <Street>Oaks Drive</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2261,14 +2261,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:49:59" ModificationDateTime="2025-10-13T09:36:11" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:49:59" ModificationDateTime="2026-12-08T10:07:02" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163QE</AtcoCode>
       <NaptanCode>ntnajwgp</NaptanCode>
       <Descriptor>
-        <CommonName>Queensway</CommonName>
+        <CommonName>(Higham Ferrers) Linnetts Lane</CommonName>
         <Landmark>Linnetts Lane</Landmark>
         <Street>Queensway</Street>
-        <Indicator>W-bound</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2279,8 +2279,8 @@
             <GridType>UKOS</GridType>
             <Easting>496036</Easting>
             <Northing>268278</Northing>
-            <Longitude>-0.592948742</Longitude>
-            <Latitude>52.304231214</Latitude>
+            <Longitude>-0.592948770</Longitude>
+            <Latitude>52.304234198</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2300,14 +2300,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:52:24" ModificationDateTime="2025-03-25T19:51:14" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:52:24" ModificationDateTime="2026-12-08T10:08:55" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163QU</AtcoCode>
       <NaptanCode>ntnajwgt</NaptanCode>
       <Descriptor>
-        <CommonName>Queensway</CommonName>
+        <CommonName>(Higham Ferrers) Linnetts Lane</CommonName>
         <Landmark>Linnetts Lane</Landmark>
         <Street>Queensway</Street>
-        <Indicator>E-bound</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2337,14 +2337,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:55:29" ModificationDateTime="2025-03-25T19:53:05" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:55:29" ModificationDateTime="2026-12-08T10:12:21" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163RO</AtcoCode>
       <NaptanCode>ntnajwgw</NaptanCode>
       <Descriptor>
-        <CommonName>Vine Hill Drive</CommonName>
+        <CommonName>(Higham Ferrers) Vine Hill Drive</CommonName>
         <Landmark>Vine Hill Drive</Landmark>
         <Street>Roland Way</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2353,8 +2353,8 @@
             <GridType>UKOS</GridType>
             <Easting>495504</Easting>
             <Northing>268720</Northing>
-            <Longitude>-0.600623334</Longitude>
-            <Latitude>52.308296361</Latitude>
+            <Longitude>-0.600623362</Longitude>
+            <Latitude>52.308299345</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2374,14 +2374,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-26T18:42:24" ModificationDateTime="2025-10-13T13:42:38" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-26T18:42:24" ModificationDateTime="2026-12-08T10:15:17" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163RS</AtcoCode>
       <NaptanCode>ntnajwja</NaptanCode>
       <Descriptor>
-        <CommonName>Swans Way</CommonName>
+        <CommonName>(Higham Ferrers) Swans Way</CommonName>
         <Landmark>Swans Way</Landmark>
         <Street>Stanwick Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2392,8 +2392,8 @@
             <GridType>UKOS</GridType>
             <Easting>496140</Easting>
             <Northing>269503</Northing>
-            <Longitude>-0.591074479</Longitude>
-            <Latitude>52.315222728</Latitude>
+            <Longitude>-0.591074507</Longitude>
+            <Latitude>52.315225712</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2413,14 +2413,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-26T18:45:28" ModificationDateTime="2025-10-28T09:13:17" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-26T18:45:28" ModificationDateTime="2026-12-08T10:18:29" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163RU</AtcoCode>
       <NaptanCode>ntnajwjd</NaptanCode>
       <Descriptor>
-        <CommonName>Roland Way</CommonName>
+        <CommonName>(Higham Ferrers) Roland Way</CommonName>
         <Landmark>Roland Way</Landmark>
         <Street>Russell Way</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2452,14 +2452,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-26T18:47:02" ModificationDateTime="2025-03-26T18:46:17" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-03-26T18:47:02" ModificationDateTime="2026-12-08T10:21:25" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163RW</AtcoCode>
       <NaptanCode>ntnajwjg</NaptanCode>
       <Descriptor>
-        <CommonName>Vine Hill Drive</CommonName>
+        <CommonName>(Higham Ferrers) Russell Way</CommonName>
         <Landmark>Vine Hill Drive</Landmark>
         <Street>Roland Way</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2567,14 +2567,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-26T18:51:53" ModificationDateTime="2025-10-07T12:29:45" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-26T18:51:53" ModificationDateTime="2026-12-08T10:59:06" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163SC</AtcoCode>
       <NaptanCode>ntnajwjp</NaptanCode>
       <Descriptor>
-        <CommonName>10d Chichele Street</CommonName>
+        <CommonName>(Higham Ferrers) Wykeham Road</CommonName>
         <Landmark>Number 10d</Landmark>
         <Street>Chichele Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2684,14 +2684,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-26T18:57:24" ModificationDateTime="2025-10-24T09:13:26" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-26T18:57:24" ModificationDateTime="2026-12-08T11:02:44" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163SF</AtcoCode>
       <NaptanCode>ntnajwjt</NaptanCode>
       <Descriptor>
-        <CommonName>The Hawthorns</CommonName>
+        <CommonName>(Higham Ferrers) The Old Vineyard</CommonName>
         <Landmark>The Hawthorns</Landmark>
         <Street>Saffron Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2723,14 +2723,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-02T17:01:18" ModificationDateTime="2025-04-02T16:42:58" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2025-04-02T17:01:18" ModificationDateTime="2026-12-08T11:07:50" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>3050000163SL</AtcoCode>
       <NaptanCode>ntnajwjw</NaptanCode>
       <Descriptor>
-        <CommonName>Wykeham Road</CommonName>
+        <CommonName>(Higham Ferrers) Kings Avenue</CommonName>
         <Landmark>Wykeham Road</Landmark>
         <Street>Lancaster Street</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2759,14 +2759,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T14:20:19" ModificationDateTime="2025-10-06T12:30:50" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T14:20:19" ModificationDateTime="2026-12-08T11:56:15" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163UK</AtcoCode>
       <NaptanCode>ntnajwmp</NaptanCode>
       <Descriptor>
-        <CommonName>Hall</CommonName>
+        <CommonName>(Higham Ferrers) 72 Upper Kings Avenue</CommonName>
         <Landmark>Hall</Landmark>
         <Street>Upper Kings Avenue</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2798,14 +2798,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T14:27:53" ModificationDateTime="2025-10-09T13:07:26" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T14:27:53" ModificationDateTime="2026-12-08T12:07:55" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163UR</AtcoCode>
       <NaptanCode>ntnajwmt</NaptanCode>
       <Descriptor>
-        <CommonName>Roland Way</CommonName>
+        <CommonName>(Higham Ferrers) Roland Way</CommonName>
         <Landmark>Roland Way</Landmark>
         <Street>Russell Way</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2816,8 +2816,8 @@
             <GridType>UKOS</GridType>
             <Easting>495527</Easting>
             <Northing>268793</Northing>
-            <Longitude>-0.600265400</Longitude>
-            <Latitude>52.308948455</Latitude>
+            <Longitude>-0.600265428</Longitude>
+            <Latitude>52.308951439</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2837,14 +2837,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T14:30:12" ModificationDateTime="2025-10-08T13:47:53" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T14:30:12" ModificationDateTime="2026-12-08T12:15:16" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163VM</AtcoCode>
       <NaptanCode>ntnajwmw</NaptanCode>
       <Descriptor>
-        <CommonName>42 Meadow View</CommonName>
+        <CommonName>(Higham Ferrers) 42 Meadow View</CommonName>
         <Landmark>Number 42</Landmark>
         <Street>Meadow View</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2855,8 +2855,8 @@
             <GridType>UKOS</GridType>
             <Easting>495441</Easting>
             <Northing>269047</Northing>
-            <Longitude>-0.601454471</Longitude>
-            <Latitude>52.311246225</Latitude>
+            <Longitude>-0.601454499</Longitude>
+            <Latitude>52.311249209</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2876,14 +2876,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T14:32:47" ModificationDateTime="2025-10-09T07:37:03" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T14:32:47" ModificationDateTime="2026-12-08T12:24:40" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163W</AtcoCode>
       <NaptanCode>ntnajwpa</NaptanCode>
       <Descriptor>
-        <CommonName>Gardenfield</CommonName>
+        <CommonName>(Higham Ferrers) Gardenfield</CommonName>
         <Landmark>Gardenfield</Landmark>
         <Street>Wharf Road</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2914,14 +2914,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T14:38:14" ModificationDateTime="2025-10-27T12:57:17" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T14:38:14" ModificationDateTime="2026-12-08T12:29:11" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>3050000163WE</AtcoCode>
       <NaptanCode>ntnajwpd</NaptanCode>
       <Descriptor>
-        <CommonName>Andrew Close</CommonName>
+        <CommonName>(Higham Ferrers) Anne Close</CommonName>
         <Landmark>Andrew Close</Landmark>
         <Crossing>Elizabeth Way</Crossing>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2932,8 +2932,8 @@
             <GridType>UKOS</GridType>
             <Easting>496308</Easting>
             <Northing>269433</Northing>
-            <Longitude>-0.588630787</Longitude>
-            <Latitude>52.314564195</Latitude>
+            <Longitude>-0.588630814</Longitude>
+            <Latitude>52.314567179</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -2953,14 +2953,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T15:23:25" ModificationDateTime="2025-10-07T14:43:09" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T15:23:25" ModificationDateTime="2026-12-08T12:38:26" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163WH</AtcoCode>
       <NaptanCode>ntnajwpg</NaptanCode>
       <Descriptor>
-        <CommonName>Gardenfield</CommonName>
+        <CommonName>(Higham Ferrers) Bryant Way</CommonName>
         <Landmark>Gardenfield</Landmark>
         <Crossing>Wharf Road</Crossing>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -2992,14 +2992,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T15:34:27" ModificationDateTime="2025-10-13T13:35:56" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T15:34:27" ModificationDateTime="2026-12-08T12:49:19" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163WR</AtcoCode>
       <NaptanCode>ntnajwpj</NaptanCode>
       <Descriptor>
-        <CommonName>Grove Street</CommonName>
+        <CommonName>(Higham Ferrers) Grove Street</CommonName>
         <Landmark>Grove Street</Landmark>
         <Street>Wykeham Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -3031,14 +3031,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-10T15:36:33" ModificationDateTime="2025-10-27T09:41:10" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-10T15:36:33" ModificationDateTime="2026-12-08T12:52:24" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000163WY</AtcoCode>
       <NaptanCode>ntnajwpm</NaptanCode>
       <Descriptor>
-        <CommonName>Grove Street</CommonName>
+        <CommonName>(Higham Ferrers) Chichele Street</CommonName>
         <Landmark>Grove Street</Landmark>
         <Street>Wykeham Road</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -3577,7 +3577,7 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-17T14:05:14" ModificationDateTime="2025-10-10T07:21:44" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-17T14:05:14" ModificationDateTime="2026-12-08T16:32:10" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>3050000181LT</AtcoCode>
       <NaptanCode>ntnamdjt</NaptanCode>
       <Descriptor>
@@ -3592,10 +3592,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>485912</Easting>
-            <Northing>277648</Northing>
-            <Longitude>-0.738993260</Longitude>
-            <Latitude>52.390123494</Latitude>
+            <Easting>485908</Easting>
+            <Northing>277650</Northing>
+            <Longitude>-0.739049000</Longitude>
+            <Latitude>52.390149000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -14428,14 +14428,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2025-10-31T09:30:06" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2026-12-07T14:21:42" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000163CE</AtcoCode>
       <NaptanCode>ntnajtpm</NaptanCode>
       <Descriptor>
-        <CommonName>Cemetery Lane</CommonName>
+        <CommonName>(Higham Ferrers) Kimbolton Road</CommonName>
         <Street>College Street</Street>
         <Crossing>Kimbolton Road (B645)</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14471,14 +14471,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2025-08-22T07:55:59" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2026-12-07T14:29:48" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000163CL</AtcoCode>
       <NaptanCode>ntnajtpw</NaptanCode>
       <Descriptor>
-        <CommonName>(H'ham Ferrers) Cemetery Lane</CommonName>
+        <CommonName>(Higham Ferrers) Cemetary Lane</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>College Street</Street>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14488,10 +14488,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>496010</Easting>
-            <Northing>268788</Northing>
-            <Longitude>-0.593184668</Longitude>
-            <Latitude>52.308824034</Latitude>
+            <Easting>496009</Easting>
+            <Northing>268799</Northing>
+            <Longitude>-0.593196000</Longitude>
+            <Latitude>52.308922000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -14515,14 +14515,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:01:17" ModificationDateTime="2025-10-16T14:19:50" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:01:17" ModificationDateTime="2026-12-07T15:02:53" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>305000163EM</AtcoCode>
       <NaptanCode>ntnajtwm</NaptanCode>
       <Descriptor>
-        <CommonName>2 Meadow View</CommonName>
+        <CommonName>(Higham Ferrers) Meadow Drive</CommonName>
         <Landmark>Number 2</Landmark>
         <Street>Meadow View</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14554,14 +14554,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-03-25T19:03:10" ModificationDateTime="2025-10-24T08:17:46" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-03-25T19:03:10" ModificationDateTime="2026-12-07T15:06:36" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>305000163EW</AtcoCode>
       <NaptanCode>ntnajtwp</NaptanCode>
       <Descriptor>
-        <CommonName>Andrew Close</CommonName>
+        <CommonName>(Higham Ferrers) Andrew Close</CommonName>
         <Landmark>Andrew Close</Landmark>
         <Street>Elizabeth Way</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14593,15 +14593,15 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-06-24T00:00:00" ModificationDateTime="2025-08-22T07:58:19" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2003-06-24T00:00:00" ModificationDateTime="2026-12-07T15:50:15" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000163K</AtcoCode>
       <NaptanCode>ntnajwap</NaptanCode>
       <Descriptor>
-        <CommonName>The Green Dragon Hotel</CommonName>
+        <CommonName>(Higham Ferrers) Church Walk</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>College Street</Street>
         <Crossing>Church Walk</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14638,15 +14638,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-08-22T07:59:57" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-07T16:51:10" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000163N</AtcoCode>
       <NaptanCode>ntnajwgd</NaptanCode>
       <Descriptor>
-        <CommonName>12 North End</CommonName>
+        <CommonName>(Higham Ferrers) York Road</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>North End</Street>
         <Crossing>York Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14656,10 +14656,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>495955</Easting>
-            <Northing>269018</Northing>
-            <Longitude>-0.593925631</Longitude>
-            <Latitude>52.310900762</Latitude>
+            <Easting>495959</Easting>
+            <Northing>269000</Northing>
+            <Longitude>-0.593877000</Longitude>
+            <Latitude>52.310737000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -14814,15 +14814,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-06-24T00:00:00" ModificationDateTime="2025-08-22T08:03:16" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2003-06-24T00:00:00" ModificationDateTime="2026-12-08T10:27:11" Modification="revise" RevisionNumber="12" Status="active">
       <AtcoCode>305000163S</AtcoCode>
       <NaptanCode>ntnajwjm</NaptanCode>
       <Descriptor>
-        <CommonName>Simpson Avenue</CommonName>
+        <CommonName>(Higham Ferrers) School Lane</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>Station Road</Street>
         <Crossing>School Lane</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14832,10 +14832,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>496013</Easting>
-            <Northing>269295</Northing>
-            <Longitude>-0.592996214</Longitude>
-            <Latitude>52.313380174</Latitude>
+            <Easting>496017</Easting>
+            <Northing>269304</Northing>
+            <Longitude>-0.592934000</Longitude>
+            <Latitude>52.313458000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -14859,14 +14859,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-04-02T17:22:03" ModificationDateTime="2025-04-02T17:38:31" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2025-04-02T17:22:03" ModificationDateTime="2026-12-08T11:18:08" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>305000163SR</AtcoCode>
       <NaptanCode>ntnajwma</NaptanCode>
       <Descriptor>
-        <CommonName>Swans Way</CommonName>
+        <CommonName>(Higham Ferrers) Swans Way</CommonName>
         <Landmark>Swans Way</Landmark>
         <Street>Stanwick Road</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14896,14 +14896,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2025-09-15T09:31:57" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2026-12-08T11:22:24" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000163SS</AtcoCode>
       <NaptanCode>ntnajwmd</NaptanCode>
       <Descriptor>
-        <CommonName>Simpson Avenue</CommonName>
+        <CommonName>(Higham Ferrers) Simpson Avenue</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>Station Road</Street>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14940,15 +14940,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-08-22T08:07:17" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T11:36:37" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000163TB</AtcoCode>
       <NaptanCode>ntnajwmg</NaptanCode>
       <Descriptor>
-        <CommonName>Northampton Road</CommonName>
+        <CommonName>(Higham Ferrers) Tollbar</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>Higham Road</Street>
         <Crossing>Tollbar</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -14985,14 +14985,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-08-22T08:09:37" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T11:43:24" Modification="revise" RevisionNumber="12" Status="active">
       <AtcoCode>305000163TW</AtcoCode>
       <NaptanCode>ntnajwmj</NaptanCode>
       <Descriptor>
-        <CommonName>(H'ham Ferrers) Northampton Road</CommonName>
+        <CommonName>(Higham Ferrers) Northampton Road</CommonName>
         <ShortCommonName>A5028</ShortCommonName>
         <Street>Higham Road</Street>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049698</NptgLocalityRef>
@@ -15002,10 +15002,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>495827</Easting>
-            <Northing>268100</Northing>
-            <Longitude>-0.596063565</Longitude>
-            <Latitude>52.302672544</Latitude>
+            <Easting>495833</Easting>
+            <Northing>268120</Northing>
+            <Longitude>-0.595966641</Longitude>
+            <Latitude>52.302845100</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16414,14 +16414,14 @@
         <PlusbusZoneRef CreationDateTime="2006-07-04T00:00:00" ModificationDateTime="2011-04-28T09:43:43" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-01-27T00:00:00" ModificationDateTime="2025-09-15T09:34:43" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2004-01-27T00:00:00" ModificationDateTime="2026-12-08T13:00:29" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000181BR</AtcoCode>
       <NaptanCode>ntnamawp</NaptanCode>
       <Descriptor>
-        <CommonName>Edward Road</CommonName>
+        <CommonName>(Kettering) Edward Road</CommonName>
         <Street>Bryant Road</Street>
         <Crossing>Pytchley Road (A509)</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -16433,8 +16433,8 @@
             <GridType>UKOS</GridType>
             <Easting>487439</Easting>
             <Northing>277076</Northing>
-            <Longitude>-0.716709931</Longitude>
-            <Latitude>52.384741045</Latitude>
+            <Longitude>-0.716709000</Longitude>
+            <Latitude>52.384745000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16461,14 +16461,14 @@
         <PlusbusZoneRef CreationDateTime="2004-01-27T00:00:00" ModificationDateTime="2011-04-28T09:46:21" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-10-09T08:27:33" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T13:22:05" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000181BS</AtcoCode>
       <NaptanCode>ntnamawt</NaptanCode>
       <Descriptor>
-        <CommonName>Bishop Stopford School</CommonName>
+        <CommonName>(Kettering) Ostlers Way</CommonName>
         <Landmark>Bishop Stopford School</Landmark>
         <Street>Headlands</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -16546,14 +16546,14 @@
         <PlusbusZoneRef CreationDateTime="2006-04-27T00:00:00" ModificationDateTime="2011-04-28T09:03:37" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-03-18T00:00:00" ModificationDateTime="2025-10-27T12:54:02" Modification="revise" RevisionNumber="5" Status="inactive">
+    <StopPoint CreationDateTime="2004-03-18T00:00:00" ModificationDateTime="2026-12-08T13:27:59" Modification="revise" RevisionNumber="6" Status="inactive">
       <AtcoCode>305000181CO</AtcoCode>
       <NaptanCode>ntnamdad</NaptanCode>
       <Descriptor>
-        <CommonName>Co-op Superstore</CommonName>
+        <CommonName>(Kettering) Northfield Avenue</CommonName>
         <Landmark>Co-op Superstore</Landmark>
         <Street>Northfield Avenue</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -16588,16 +16588,16 @@
         <PlusbusZoneRef CreationDateTime="2004-03-18T00:00:00" ModificationDateTime="2011-04-28T10:39:38" Modification="revise" RevisionNumber="2" Status="inactive">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-09-16T13:45:59" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:32:41" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000181EF</AtcoCode>
       <NaptanCode>ntnamdaj</NaptanCode>
       <Descriptor>
-        <CommonName>Newland Centre</CommonName>
+        <CommonName>(Kettering) Newland Centre</CommonName>
         <Street>Eskdaill Street</Street>
         <Indicator>Stop 6</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-08-08T08:22:11" Modification="revise" RevisionNumber="3" Status="active">
+        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:32:41" Modification="revise" RevisionNumber="5" Status="active">
           <CommonName>Kettering. Eskdaill St / Stop F</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16609,10 +16609,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486776</Easting>
-            <Northing>279029</Northing>
-            <Longitude>-0.725943233</Longitude>
-            <Latitude>52.402399666</Latitude>
+            <Easting>486782</Easting>
+            <Northing>279032</Northing>
+            <Longitude>-0.725860000</Longitude>
+            <Latitude>52.402433000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16639,16 +16639,16 @@
         <PlusbusZoneRef CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2011-04-28T09:20:27" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-09-16T13:46:58" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:35:47" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000181EG</AtcoCode>
       <NaptanCode>ntnamdam</NaptanCode>
       <Descriptor>
-        <CommonName>Newland Centre</CommonName>
+        <CommonName>(Kettering) Newland Centre</CommonName>
         <Street>Eskdaill Street</Street>
         <Indicator>Stop 7</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-08-08T08:33:01" Modification="revise" RevisionNumber="4" Status="active">
+        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:35:09" Modification="revise" RevisionNumber="5" Status="active">
           <CommonName>Kettering. Eskdaill St / Stop G</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16663,10 +16663,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486791</Easting>
-            <Northing>279034</Northing>
-            <Longitude>-0.725721534</Longitude>
-            <Latitude>52.402446871</Latitude>
+            <Easting>486797</Easting>
+            <Northing>279038</Northing>
+            <Longitude>-0.725632344</Longitude>
+            <Latitude>52.402480213</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16682,7 +16682,7 @@
                 <Degrees>45</Degrees>
               </Bearing>
             </MarkedPoint>
-            <AnnotatedCoachRef CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-09-16T13:46:58" Modification="revise" RevisionNumber="6">
+            <AnnotatedCoachRef CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:35:09" Modification="revise" RevisionNumber="7">
               <CoachRef>900039364A</CoachRef>
               <Name>Newland Centre</Name>
               <LongName>Newland Centre</LongName>
@@ -16703,16 +16703,16 @@
         <PlusbusZoneRef CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2011-04-28T09:20:19" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-09-16T13:47:58" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:39:16" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000181EH</AtcoCode>
       <NaptanCode>ntnamdap</NaptanCode>
       <Descriptor>
-        <CommonName>Newland Centre</CommonName>
+        <CommonName>(Kettering) Newland Centre</CommonName>
         <Street>Eskdaill Street</Street>
         <Indicator>Stop 8</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2025-08-08T08:32:20" Modification="revise" RevisionNumber="4" Status="active">
+        <Descriptor CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2026-12-08T13:38:11" Modification="revise" RevisionNumber="5" Status="active">
           <CommonName>Kettering. Eskdaill St / Stop H</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16724,10 +16724,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486806</Easting>
-            <Northing>279039</Northing>
-            <Longitude>-0.725499819</Longitude>
-            <Latitude>52.402489435</Latitude>
+            <Easting>486811</Easting>
+            <Northing>279043</Northing>
+            <Longitude>-0.725429000</Longitude>
+            <Latitude>52.402526000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16754,18 +16754,18 @@
         <PlusbusZoneRef CreationDateTime="2006-03-06T00:00:00" ModificationDateTime="2011-04-28T09:20:11" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2025-09-16T13:49:42" Modification="revise" RevisionNumber="13" Status="active">
+    <StopPoint CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2026-12-08T13:45:25" Modification="revise" RevisionNumber="16" Status="active">
       <AtcoCode>305000181GS</AtcoCode>
       <NaptanCode>ntnamdat</NaptanCode>
       <Descriptor>
-        <CommonName>(Kettering) Pytchley Road</CommonName>
+        <CommonName>(Kettering) Bryant Road</CommonName>
         <ShortCommonName>A509</ShortCommonName>
         <Street>Pytchley Road</Street>
         <Crossing>Bryant Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2025-09-16T13:49:42" Modification="revise" RevisionNumber="10" Status="active">
+        <Descriptor CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2026-12-08T13:45:25" Modification="revise" RevisionNumber="13" Status="active">
           <CommonName>Kettering. Pytchley Rd / Southfield Girls Sch</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16776,10 +16776,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>487586</Easting>
-            <Northing>277239</Northing>
-            <Longitude>-0.714508157</Longitude>
-            <Latitude>52.386187246</Latitude>
+            <Easting>487584</Easting>
+            <Northing>277241</Northing>
+            <Longitude>-0.714537027</Longitude>
+            <Latitude>52.386203880</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16853,14 +16853,14 @@
         <PlusbusZoneRef CreationDateTime="2005-08-26T00:00:00" ModificationDateTime="2011-05-05T07:39:09" Modification="revise" RevisionNumber="3" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-09-15T09:43:32" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T13:52:46" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000181H</AtcoCode>
       <NaptanCode>ntnamdaw</NaptanCode>
       <Descriptor>
-        <CommonName>Whiteford Drive</CommonName>
+        <CommonName>(Kettering) Whiteford Drive</CommonName>
         <Street>Highfield Road</Street>
         <Crossing>The Oval</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -16870,10 +16870,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486972</Easting>
-            <Northing>277167</Northing>
-            <Longitude>-0.723545981</Longitude>
-            <Latitude>52.385633207</Latitude>
+            <Easting>486973</Easting>
+            <Northing>277170</Northing>
+            <Longitude>-0.723534000</Longitude>
+            <Latitude>52.385660000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16900,14 +16900,14 @@
         <PlusbusZoneRef CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2011-04-28T09:41:30" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-09-15T09:44:10" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T14:04:48" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000181HA</AtcoCode>
       <NaptanCode>ntnamdga</NaptanCode>
       <Descriptor>
-        <CommonName>Charles Street</CommonName>
+        <CommonName>(Kettering) Charles Street</CommonName>
         <Street>Rockingham Road</Street>
         <Crossing>Northfield Avenue</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -16916,10 +16916,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486575</Easting>
-            <Northing>279763</Northing>
-            <Longitude>-0.728707239</Longitude>
-            <Latitude>52.409028544</Latitude>
+            <Easting>486571</Easting>
+            <Northing>279765</Northing>
+            <Longitude>-0.728761000</Longitude>
+            <Latitude>52.409048000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16946,17 +16946,17 @@
         <PlusbusZoneRef CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2011-04-28T10:27:41" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-09-16T13:52:55" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T14:10:10" Modification="revise" RevisionNumber="12" Status="active">
       <AtcoCode>305000181HE</AtcoCode>
       <NaptanCode>ntnamdgd</NaptanCode>
       <Descriptor>
-        <CommonName>Science Academy</CommonName>
+        <CommonName>(Kettering) Southgate Drive</CommonName>
         <Street>Deeble Road</Street>
         <Crossing>Southgate Drive</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-09-16T13:52:55" Modification="revise" RevisionNumber="7" Status="active">
+        <Descriptor CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T14:08:35" Modification="revise" RevisionNumber="8" Status="active">
           <CommonName>Kettering. Deeble Rd / opp Henry Gotch School</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16968,10 +16968,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>488021</Easting>
-            <Northing>278472</Northing>
-            <Longitude>-0.707794786</Longitude>
-            <Latitude>52.397194913</Latitude>
+            <Easting>488013</Easting>
+            <Northing>278473</Northing>
+            <Longitude>-0.707912094</Longitude>
+            <Latitude>52.397208167</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -16998,11 +16998,11 @@
         <PlusbusZoneRef CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2011-04-28T11:05:19" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2025-09-15T09:45:46" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2026-12-08T14:14:02" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000181HF</AtcoCode>
       <NaptanCode>ntnamdgj</NaptanCode>
       <Descriptor>
-        <CommonName>Roughton Close</CommonName>
+        <CommonName>(Kettering) Roughton Close</CommonName>
         <Street>Highfield Road</Street>
         <Indicator>After</Indicator>
       </Descriptor>
@@ -17014,10 +17014,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486978</Easting>
-            <Northing>276898</Northing>
-            <Longitude>-0.723527589</Longitude>
-            <Latitude>52.383219160</Latitude>
+            <Easting>486979</Easting>
+            <Northing>276902</Northing>
+            <Longitude>-0.723511878</Longitude>
+            <Latitude>52.383253292</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -17044,17 +17044,17 @@
         <PlusbusZoneRef CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2011-04-28T09:43:16" Modification="revise" RevisionNumber="3" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-11-04T11:45:42" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T16:04:18" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000181HG</AtcoCode>
       <NaptanCode>ntnamdgm</NaptanCode>
       <Descriptor>
-        <CommonName>Science Academy</CommonName>
+        <CommonName>(Kettering) Windmill Avenue</CommonName>
         <Street>Deeble Road</Street>
         <Crossing>Windmill Avenue</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2025-11-04T11:45:43" Modification="revise" RevisionNumber="7" Status="active">
+        <Descriptor CreationDateTime="2003-05-09T00:00:00" ModificationDateTime="2026-12-08T16:04:18" Modification="revise" RevisionNumber="8" Status="active">
           <CommonName>Kettering. Deeble Rd / o/s Henry Gotch School</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -17138,13 +17138,13 @@
         <PlusbusZoneRef CreationDateTime="2005-09-08T00:00:00" ModificationDateTime="2011-04-28T09:41:57" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2025-09-15T09:47:00" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2026-12-08T16:11:12" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000181HI</AtcoCode>
       <NaptanCode>ntnamdgp</NaptanCode>
       <Descriptor>
-        <CommonName>Whiteford Drive</CommonName>
+        <CommonName>(Kettering) Whiteford Drive</CommonName>
         <Street>Highfield Road</Street>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -17154,10 +17154,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>486980</Easting>
-            <Northing>277174</Northing>
-            <Longitude>-0.723426668</Longitude>
-            <Latitude>52.385699496</Latitude>
+            <Easting>486982</Easting>
+            <Northing>277180</Northing>
+            <Longitude>-0.723395748</Longitude>
+            <Latitude>52.385751445</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -17227,14 +17227,14 @@
         <PlusbusZoneRef CreationDateTime="2006-07-04T00:00:00" ModificationDateTime="2011-05-16T14:24:47" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2025-09-15T09:48:12" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2026-12-08T16:15:01" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000181L</AtcoCode>
       <NaptanCode>ntnamdgt</NaptanCode>
       <Descriptor>
-        <CommonName>Police Station</CommonName>
+        <CommonName>(Kettering) St Peter's Avenue</CommonName>
         <Street>London Road</Street>
         <Crossing>St Peters Avenue</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0057587</NptgLocalityRef>
@@ -17274,17 +17274,17 @@
         <PlusbusZoneRef CreationDateTime="2003-11-05T00:00:00" ModificationDateTime="2011-04-28T11:08:00" Modification="revise" RevisionNumber="2" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2025-09-16T13:58:34" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2026-12-08T16:28:07" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000181LR</AtcoCode>
       <NaptanCode>ntnamdjp</NaptanCode>
       <Descriptor>
-        <CommonName>Police Station</CommonName>
+        <CommonName>(Kettering) Bowling Green Road</CommonName>
         <Street>London Road</Street>
         <Crossing>Bowling Green Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2025-08-08T12:50:35" Modification="revise" RevisionNumber="3" Status="active">
+        <Descriptor CreationDateTime="2005-08-18T00:00:00" ModificationDateTime="2026-12-08T16:28:07" Modification="revise" RevisionNumber="4" Status="active">
           <CommonName>Kettering. London Rd / o/s Police Station</CommonName>
         </Descriptor>
       </AlternativeDescriptors>
@@ -45697,7 +45697,7 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2025-10-31T09:26:29" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2026-12-07T13:42:23" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000515QR</AtcoCode>
       <NaptanCode>ntndajdj</NaptanCode>
       <Descriptor>
@@ -45705,7 +45705,7 @@
         <ShortCommonName>B669</ShortCommonName>
         <Street>Carlton Road</Street>
         <Crossing>Church Street</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049754</NptgLocalityRef>
@@ -79309,11 +79309,11 @@
         <PlusbusZoneRef CreationDateTime="2006-10-20T00:00:00" ModificationDateTime="2014-06-19T13:30:45" Modification="revise" RevisionNumber="3" Status="active">KETR</PlusbusZoneRef>
       </PlusbusZones>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2024-07-03T14:04:37" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-09T09:29:51" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>305000671B</AtcoCode>
       <NaptanCode>ntndjgwp</NaptanCode>
       <Descriptor>
-        <CommonName>Brookside</CommonName>
+        <CommonName>(Southwick) Brookside</CommonName>
         <Landmark>Brookside</Landmark>
         <Street>Bulwick Road</Street>
         <Indicator>o/s</Indicator>
@@ -79395,13 +79395,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-13T11:40:28" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T16:17:12" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000671OB</AtcoCode>
       <NaptanCode>ntndjmad</NaptanCode>
       <Descriptor>
-        <CommonName>Brookside</CommonName>
+        <CommonName>(Southwick) Brookside</CommonName>
         <Landmark>Brookside</Landmark>
-        <Street>Bulwick Road</Street>
+        <Street>Main St</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
       <Place>
@@ -79438,11 +79438,11 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-11-03T13:20:02" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T16:03:14" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000671OC</AtcoCode>
       <NaptanCode>ntndjmag</NaptanCode>
       <Descriptor>
-        <CommonName>St Mary's Church</CommonName>
+        <CommonName>(Southwick) St Mary's Church</CommonName>
         <Street>Main Street</Street>
         <Crossing>Glapthorn Road</Crossing>
         <Indicator>before</Indicator>
@@ -79481,11 +79481,11 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-01T12:27:15" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T15:51:48" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000671OS</AtcoCode>
       <NaptanCode>ntndjmaj</NaptanCode>
       <Descriptor>
-        <CommonName>Shuckburgh Arms PH</CommonName>
+        <CommonName>(Southwick) Glapthorn Rd</CommonName>
         <Street>Main Street</Street>
         <Crossing>Glapthorn Road</Crossing>
         <Indicator>before</Indicator>
@@ -79525,14 +79525,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2024-07-03T14:04:37" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T15:43:28" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000671SA</AtcoCode>
       <NaptanCode>ntndjmam</NaptanCode>
       <Descriptor>
-        <CommonName>Shuckburgh Arms PH</CommonName>
-        <Landmark>Shuckburgh Arms PH</Landmark>
+        <CommonName>(Southwick) Glapthorn Rd </CommonName>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049715</NptgLocalityRef>
@@ -79567,14 +79566,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-27T08:48:52" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T14:31:06" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000672C</AtcoCode>
       <NaptanCode>ntndjmap</NaptanCode>
       <Descriptor>
-        <CommonName>Crown Inn</CommonName>
-        <Landmark>Crown Inn</Landmark>
+        <CommonName>(Glapthorn) Main St</CommonName>
         <Street>Cotterstock Road</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before </Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049693</NptgLocalityRef>
@@ -79610,14 +79608,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-16T14:12:16" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T14:18:51" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000672CR</AtcoCode>
       <NaptanCode>ntndjmat</NaptanCode>
       <Descriptor>
-        <CommonName>Crown Inn</CommonName>
-        <Landmark>Crown Inn</Landmark>
+        <CommonName>(Glapthorn) Main St</CommonName>
         <Street>Cotterstock Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before </Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049693</NptgLocalityRef>
@@ -79922,14 +79919,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-09T12:50:34" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T12:01:25" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000674C</AtcoCode>
       <NaptanCode>ntndjmdt</NaptanCode>
       <Descriptor>
-        <CommonName>St Mary's Church</CommonName>
+        <CommonName>(Tansor) Main St</CommonName>
         <Landmark>St Mary's Church</Landmark>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049718</NptgLocalityRef>
@@ -79940,8 +79937,8 @@
             <GridType>UKOS</GridType>
             <Easting>505385</Easting>
             <Northing>290887</Northing>
-            <Longitude>-0.448776546</Longitude>
-            <Latitude>52.505705988</Latitude>
+            <Longitude>-0.448776570</Longitude>
+            <Latitude>52.505704332</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -79964,11 +79961,11 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-01T08:26:30" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T11:26:30" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000674CH</AtcoCode>
       <NaptanCode>ntndjmdw</NaptanCode>
       <Descriptor>
-        <CommonName>St Mary's Church</CommonName>
+        <CommonName>(Tansor )Main St</CommonName>
         <Street>Fotheringhay Road</Street>
         <Crossing>Main Street</Crossing>
         <Indicator>after</Indicator>
@@ -80008,12 +80005,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-01T08:28:57" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T11:00:43" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000674OC</AtcoCode>
       <NaptanCode>ntndjmga</NaptanCode>
       <Descriptor>
-        <CommonName>Elmington Cottages</CommonName>
+        <CommonName>(Elmington) Elmington Cottages</CommonName>
         <Street>A605</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>N0076718</NptgLocalityRef>
@@ -80045,7 +80043,7 @@
                 <Degrees>45</Degrees>
               </Bearing>
             </MarkedPoint>
-            <AnnotatedCoachRef CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2011-05-20T14:57:13" Modification="revise" RevisionNumber="3">
+            <AnnotatedCoachRef CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T10:57:50" Modification="revise" RevisionNumber="4">
               <CoachRef>900098094</CoachRef>
               <Name>Elmington Cottages</Name>
               <LongName>Elmington Cottages</LongName>
@@ -81969,14 +81967,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:29:22" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:27:01" Modification="revise" RevisionNumber="14" Status="active">
       <AtcoCode>305000688C</AtcoCode>
       <NaptanCode>ntnagwpw</NaptanCode>
       <Descriptor>
-        <CommonName>(Collyweston) The Collyweston Slater PH</CommonName>
+        <CommonName>(Collyweston) Back Lane</CommonName>
         <Street>Main Road</Street>
         <Crossing>High Street</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049685</NptgLocalityRef>
@@ -81987,9 +81985,9 @@
           <Translation>
             <GridType>UKOS</GridType>
             <Easting>499667</Easting>
-            <Northing>302830</Northing>
-            <Longitude>-0.529405027</Longitude>
-            <Latitude>52.614110207</Latitude>
+            <Northing>302835</Northing>
+            <Longitude>-0.529403542</Longitude>
+            <Latitude>52.614153490</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82012,14 +82010,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-10T13:03:58" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:29:14" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000688CA</AtcoCode>
       <NaptanCode>ntnagwta</NaptanCode>
       <Descriptor>
-        <CommonName>(Collyweston) The Collyweston Slater PH</CommonName>
+        <CommonName>(Collyweston) The Drift</CommonName>
         <Street>Main Road</Street>
         <Crossing>The Drove</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049685</NptgLocalityRef>
@@ -82055,7 +82053,7 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2025-09-11T11:03:07" Modification="revise" RevisionNumber="12" Status="active">
+    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2026-12-02T10:34:32" Modification="revise" RevisionNumber="14" Status="active">
       <AtcoCode>305000688MR</AtcoCode>
       <NaptanCode>ntnagwtd</NaptanCode>
       <Descriptor>
@@ -82063,7 +82061,7 @@
         <ShortCommonName>A43</ShortCommonName>
         <Street>Main Road</Street>
         <Crossing>Slate Drift</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049685</NptgLocalityRef>
@@ -82073,10 +82071,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>500332</Easting>
+            <Easting>500334</Easting>
             <Northing>303459</Northing>
-            <Longitude>-0.519396184</Longitude>
-            <Latitude>52.619635956</Latitude>
+            <Longitude>-0.519367000</Longitude>
+            <Latitude>52.619641000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82136,7 +82134,7 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:30:22" Modification="revise" RevisionNumber="15" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:38:37" Modification="revise" RevisionNumber="16" Status="active">
       <AtcoCode>305000688SD</AtcoCode>
       <NaptanCode>ntnagwtg</NaptanCode>
       <Descriptor>
@@ -82153,10 +82151,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>500041</Easting>
-            <Northing>303152</Northing>
-            <Longitude>-0.523785899</Longitude>
-            <Latitude>52.616930644</Latitude>
+            <Easting>500032</Easting>
+            <Northing>303147</Northing>
+            <Longitude>-0.523916000</Longitude>
+            <Latitude>52.616886000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82179,7 +82177,7 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-16T13:13:49" Modification="revise" RevisionNumber="12" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:43:08" Modification="revise" RevisionNumber="15" Status="active">
       <AtcoCode>305000688SR</AtcoCode>
       <NaptanCode>ntnagwtj</NaptanCode>
       <Descriptor>
@@ -82187,7 +82185,7 @@
         <ShortCommonName>A43</ShortCommonName>
         <Street>Main Road</Street>
         <Crossing>The Drove</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049685</NptgLocalityRef>
@@ -82197,10 +82195,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>500085</Easting>
-            <Northing>303173</Northing>
-            <Longitude>-0.523129892</Longitude>
-            <Latitude>52.617115894</Latitude>
+            <Easting>500095</Easting>
+            <Northing>303184</Northing>
+            <Longitude>-0.522986000</Longitude>
+            <Latitude>52.617211000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82232,14 +82230,14 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-14T10:26:01" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:51:04" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000689BB</AtcoCode>
       <NaptanCode>ntnagwtm</NaptanCode>
       <Descriptor>
-        <CommonName>(Easton on the Hill) Blue Bell PH</CommonName>
+        <CommonName>(Easton on the Hill) West Street</CommonName>
         <Street>High Street</Street>
         <Crossing>Church Street</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82249,10 +82247,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>501152</Easting>
-            <Northing>304254</Northing>
-            <Longitude>-0.507045068</Longitude>
-            <Latitude>52.626633052</Latitude>
+            <Easting>501150</Easting>
+            <Northing>304257</Northing>
+            <Longitude>-0.507074000</Longitude>
+            <Latitude>52.626663000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82275,14 +82273,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-10T13:16:07" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:55:19" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000689EA</AtcoCode>
       <NaptanCode>ntnagwtp</NaptanCode>
       <Descriptor>
-        <CommonName>Exeter Arms PH</CommonName>
+        <CommonName>(Easton on the Hill) Cliffe Road</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
-        <Indicator>before Cliffe Road</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82294,8 +82292,8 @@
             <GridType>UKOS</GridType>
             <Easting>501457</Easting>
             <Northing>304118</Northing>
-            <Longitude>-0.502582470</Longitude>
-            <Latitude>52.625349396</Latitude>
+            <Longitude>-0.502577000</Longitude>
+            <Latitude>52.625348000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82318,15 +82316,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-10T13:30:11" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T10:59:02" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000689EX</AtcoCode>
       <NaptanCode>ntnagwtw</NaptanCode>
       <Descriptor>
-        <CommonName>Exeter Arms PH</CommonName>
+        <CommonName>(Easton on the Hill) New Road</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
         <Crossing>New Town</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82336,10 +82334,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>501396</Easting>
-            <Northing>304100</Northing>
-            <Longitude>-0.503488823</Longitude>
-            <Latitude>52.625199018</Latitude>
+            <Easting>501389</Easting>
+            <Northing>304103</Northing>
+            <Longitude>-0.503594000</Longitude>
+            <Latitude>52.625227000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82363,7 +82361,7 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-16T13:18:44" Modification="revise" RevisionNumber="12" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T11:25:08" Modification="revise" RevisionNumber="15" Status="active">
       <AtcoCode>305000689OW</AtcoCode>
       <NaptanCode>ntnajada</NaptanCode>
       <Descriptor>
@@ -82371,7 +82369,7 @@
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
         <Crossing>Cliffe Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82381,10 +82379,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>500943</Easting>
-            <Northing>303875</Northing>
-            <Longitude>-0.510247284</Longitude>
-            <Latitude>52.623261325</Latitude>
+            <Easting>500945</Easting>
+            <Northing>303876</Northing>
+            <Longitude>-0.510223000</Longitude>
+            <Latitude>52.623272000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82413,14 +82411,14 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2025-10-30T14:00:20" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2026-12-02T11:28:39" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000689S</AtcoCode>
       <NaptanCode>ntnajadg</NaptanCode>
       <Descriptor>
-        <CommonName>(Easton on the Hill) Blue Bell PH</CommonName>
+        <CommonName>(Easton on the Hill) Porters Lane</CommonName>
         <Street>High Street</Street>
         <Crossing>Porters Lane</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82456,15 +82454,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-30T14:07:44" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T11:37:30" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000689SR</AtcoCode>
       <NaptanCode>ntnajadj</NaptanCode>
       <Descriptor>
-        <CommonName>(Easton on the Hill) Windmill</CommonName>
+        <CommonName>(Easton on the Hill) Deep Side</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
         <Crossing>Racecourse Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049691</NptgLocalityRef>
@@ -82733,11 +82731,11 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T15:03:33" ModificationDateTime="2024-10-02T14:56:51" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T15:03:33" ModificationDateTime="2026-12-02T11:44:04" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>305000714S</AtcoCode>
       <NaptanCode>ntnajdmg</NaptanCode>
       <Descriptor>
-        <CommonName>Oundle Road Crossroads</CommonName>
+        <CommonName>(Pilton) Stoke Doyle Road</CommonName>
         <Street>Pilton Road</Street>
         <Indicator>After</Indicator>
       </Descriptor>
@@ -82852,13 +82850,13 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T15:28:12" ModificationDateTime="2025-10-28T13:10:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T15:28:12" ModificationDateTime="2026-12-02T11:50:56" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>305000715G</AtcoCode>
       <NaptanCode>ntnajdmt</NaptanCode>
       <Descriptor>
-        <CommonName>(Wadenhoe) The Green</CommonName>
+        <CommonName>(Wadenhoe) Pudding Lane</CommonName>
         <Street>Main Street </Street>
-        <Indicator>Before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049724</NptgLocalityRef>
@@ -82871,8 +82869,8 @@
           <Translation>
             <Easting>501084</Easting>
             <Northing>283702</Northing>
-            <Longitude>-0.514296391</Longitude>
-            <Latitude>52.441943579</Latitude>
+            <Longitude>-0.514296420</Longitude>
+            <Latitude>52.441946559</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -82895,14 +82893,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T15:25:15" ModificationDateTime="2025-10-30T14:15:23" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T15:25:15" ModificationDateTime="2026-12-02T12:07:28" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>305000715GR</AtcoCode>
       <NaptanCode>ntnajdmw</NaptanCode>
       <Descriptor>
-        <CommonName>(Wadenhoe) The Green</CommonName>
+        <CommonName>(Wadenhoe) Pudding Lane</CommonName>
         <Street>Main Street </Street>
         <Crossing>Church Street</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049724</NptgLocalityRef>
@@ -82980,13 +82978,13 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T15:36:44" ModificationDateTime="2025-06-26T15:12:39" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T15:36:44" ModificationDateTime="2026-12-02T11:58:34" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>305000716OP</AtcoCode>
       <NaptanCode>ntnajdpd</NaptanCode>
       <Descriptor>
-        <CommonName>(Aldwincle) Post Office</CommonName>
+        <CommonName>(Aldwincle) Fuller Close</CommonName>
         <Street>Main Street </Street>
-        <Indicator>Outside</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049675</NptgLocalityRef>
@@ -83000,8 +82998,8 @@
           <Translation>
             <Easting>500431</Easting>
             <Northing>282157</Northing>
-            <Longitude>-0.524363619</Longitude>
-            <Latitude>52.428178846</Latitude>
+            <Longitude>-0.524363648</Longitude>
+            <Latitude>52.428181827</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -83063,14 +83061,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T15:41:56" ModificationDateTime="2025-10-30T14:11:36" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T15:41:56" ModificationDateTime="2026-12-02T12:00:36" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>305000716PO</AtcoCode>
       <NaptanCode>ntnajdpj</NaptanCode>
       <Descriptor>
-        <CommonName>(Aldwincle) Post Office</CommonName>
+        <CommonName>(Aldwincle) Cross Lane</CommonName>
         <Street>Main Street</Street>
         <Crossing>Cross Lane</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049675</NptgLocalityRef>
@@ -83694,14 +83692,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T14:48:27" ModificationDateTime="2025-10-30T15:08:56" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T14:48:27" ModificationDateTime="2026-12-02T12:18:16" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>305000734SA</AtcoCode>
       <NaptanCode>ntnajgmj</NaptanCode>
       <Descriptor>
-        <CommonName>Shuckburgh Arms PH</CommonName>
+        <CommonName>(Stoke Doyle) Church Lane</CommonName>
         <Street>Stoke Doyle Road</Street>
         <Crossing>Church Lane</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049716</NptgLocalityRef>
@@ -83736,14 +83734,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-10-02T14:50:22" ModificationDateTime="2025-10-30T15:19:09" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2024-10-02T14:50:22" ModificationDateTime="2026-12-02T12:23:33" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000734SH</AtcoCode>
       <NaptanCode>ntnajgmp</NaptanCode>
       <Descriptor>
-        <CommonName>Shuckburgh Arms PH</CommonName>
+        <CommonName>(Stoke Doyle) Church Lane</CommonName>
         <Street>Stoke Doyle Road</Street>
         <Crossing>Howe Hill</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049716</NptgLocalityRef>
@@ -83780,14 +83778,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-06-26T15:16:26" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:28:39" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000735CS</AtcoCode>
       <NaptanCode>ntnajgmt</NaptanCode>
       <Descriptor>
-        <CommonName>Chequered Skipper PH</CommonName>
+        <CommonName>(Ashton) The Green</CommonName>
         <Landmark>Chequered Skipper PH</Landmark>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049677</NptgLocalityRef>
@@ -83820,14 +83818,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-06-26T15:16:48" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:33:47" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000735OT</AtcoCode>
       <NaptanCode>ntnajgmw</NaptanCode>
       <Descriptor>
-        <CommonName>Ashton Turn</CommonName>
+        <CommonName>(Ashton) Main Street</CommonName>
         <Landmark>Ashton Turn</Landmark>
-        <Street>Oundle Road</Street>
-        <Indicator>opp</Indicator>
+        <Street>Nene Way</Street>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049677</NptgLocalityRef>
@@ -83863,14 +83861,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-28T12:44:49" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:37:07" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000735T</AtcoCode>
       <NaptanCode>ntnajgpa</NaptanCode>
       <Descriptor>
-        <CommonName>Ashton Turn</CommonName>
+        <CommonName>(Ashton) Main Street</CommonName>
         <Landmark>Ashton Turn</Landmark>
-        <Street>Oundle Road</Street>
-        <Indicator>adj</Indicator>
+        <Street>Nene Way</Street>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049677</NptgLocalityRef>
@@ -84024,14 +84022,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-30T15:23:37" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:41:25" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000738HA</AtcoCode>
       <NaptanCode>ntnajgpm</NaptanCode>
       <Descriptor>
-        <CommonName>(Gt Add'ton) Hare &amp; Hounds PH</CommonName>
+        <CommonName>(Great Addington) Ringstead Road</CommonName>
         <Street>Main Street</Street>
         <Crossing>Ringstead Road</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049694</NptgLocalityRef>
@@ -84067,14 +84065,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-14T10:27:21" Modification="revise" RevisionNumber="10" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:11:25" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000738HH</AtcoCode>
       <NaptanCode>ntnajgpt</NaptanCode>
       <Descriptor>
-        <CommonName>Hare &amp; Hounds PH</CommonName>
+        <CommonName>(Great Addington) Cranford Road</CommonName>
         <Street>Main Street</Street>
         <Crossing>Cranford Road</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049694</NptgLocalityRef>
@@ -84110,14 +84108,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:41:12" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T12:51:13" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000739B</AtcoCode>
       <NaptanCode>ntnajgpw</NaptanCode>
       <Descriptor>
-        <CommonName>(Lt Add'ton)The Bell PH</CommonName>
+        <CommonName>(Little Addington) Back Lane</CommonName>
         <Street>High Street</Street>
         <Crossing>Chapel Hill</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049704</NptgLocalityRef>
@@ -84153,14 +84151,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2025-01-09T11:42:51" ModificationDateTime="2025-10-30T15:30:09" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2025-01-09T11:42:51" ModificationDateTime="2026-12-02T13:04:06" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>305000739BI</AtcoCode>
       <NaptanCode>ntnajgta</NaptanCode>
       <Descriptor>
-        <CommonName>(Lt Add'ton) The Bell PH</CommonName>
+        <CommonName>(Little Addington) St Marys Court</CommonName>
         <Street>High Street</Street>
         <Crossing>Weekly Close</Crossing>
-        <Indicator>before </Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049704</NptgLocalityRef>
@@ -84192,13 +84190,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-30T15:47:28" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T13:18:33" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000740E</AtcoCode>
       <NaptanCode>ntnajgtd</NaptanCode>
       <Descriptor>
-        <CommonName>Village Lane End</CommonName>
+        <CommonName>(Bulwick) Stamford Road</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049702</NptgLocalityRef>
@@ -84234,13 +84233,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-30T15:50:59" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T13:21:12" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000740FE</AtcoCode>
       <NaptanCode>ntnajgtg</NaptanCode>
       <Descriptor>
-        <CommonName>Village Lane End</CommonName>
+        <CommonName>(Laxton) Main Street</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049702</NptgLocalityRef>
@@ -84276,14 +84276,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2024-07-03T14:04:37" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T13:26:32" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>305000743B</AtcoCode>
       <NaptanCode>ntnajgtp</NaptanCode>
       <Descriptor>
-        <CommonName>The Old School House</CommonName>
+        <CommonName>(Deene) Kirby Lane</CommonName>
         <Landmark>The Old School House</Landmark>
         <Street>Main Street</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -84294,8 +84294,8 @@
             <GridType>UKOS</GridType>
             <Easting>494838</Easting>
             <Northing>292739</Northing>
-            <Longitude>-0.603586641</Longitude>
-            <Latitude>52.524284561</Latitude>
+            <Longitude>-0.603586659</Longitude>
+            <Latitude>52.524282907</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -84402,14 +84402,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2024-07-03T14:04:37" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-02T13:29:38" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000743T</AtcoCode>
       <NaptanCode>ntnajgtw</NaptanCode>
       <Descriptor>
-        <CommonName>Deene Turn</CommonName>
+        <CommonName>(Deene) Deene Turn</CommonName>
         <Landmark>Deene Turn</Landmark>
         <Street>A43 Stamford Road</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -84444,13 +84444,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-30T15:54:56" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:13:28" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000743TU</AtcoCode>
       <NaptanCode>ntnajgwa</NaptanCode>
       <Descriptor>
-        <CommonName>Deene Turn</CommonName>
+        <CommonName>(Deene) Deene Turn</CommonName>
         <ShortCommonName>A43</ShortCommonName>
-        <Street>Stamford Road</Street>
+        <Street>A43 Stamford Road</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -84462,8 +84463,8 @@
             <GridType>UKOS</GridType>
             <Easting>495725</Easting>
             <Northing>292745</Northing>
-            <Longitude>-0.590515454</Longitude>
-            <Latitude>52.524183575</Latitude>
+            <Longitude>-0.590515473</Longitude>
+            <Latitude>52.524181921</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -84486,13 +84487,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-29T08:24:01" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:17:08" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000743V</AtcoCode>
       <NaptanCode>ntnajgwd</NaptanCode>
       <Descriptor>
-        <CommonName>The Old School House</CommonName>
+        <CommonName>(Deene) Kirby Lane</CommonName>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -84528,14 +84529,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-27T10:55:29" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:26:08" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000744B</AtcoCode>
       <NaptanCode>ntnajgwg</NaptanCode>
       <Descriptor>
-        <CommonName>Stafford Knot House</CommonName>
+        <CommonName>(Laxton) Horse Lane</CommonName>
         <Landmark>Stafford Knot House</Landmark>
         <Street>Main Street</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049702</NptgLocalityRef>
@@ -84571,14 +84572,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-27T09:08:03" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:29:25" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000744BS</AtcoCode>
       <NaptanCode>ntnajgwj</NaptanCode>
       <Descriptor>
-        <CommonName>Stafford Knot House</CommonName>
+        <CommonName>(Laxton) Horse Lane</CommonName>
         <Landmark>Stafford Knot House</Landmark>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049702</NptgLocalityRef>
@@ -84614,14 +84615,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2024-07-03T14:04:37" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:39:23" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>305000744G</AtcoCode>
       <NaptanCode>ntnajgwm</NaptanCode>
       <Descriptor>
-        <CommonName>Forge Cottage</CommonName>
+        <CommonName>(Laxton) Forge Cottage</CommonName>
         <Landmark>Forge Cottage</Landmark>
         <Street>Main Street</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049702</NptgLocalityRef>
@@ -84653,14 +84654,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-28T14:51:43" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:55:03" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000745OP</AtcoCode>
       <NaptanCode>ntnajgwp</NaptanCode>
       <Descriptor>
-        <CommonName>Phone Box</CommonName>
+        <CommonName>(Blatherwycke) Blatherwycke Road</CommonName>
         <Landmark>Phone Box</Landmark>
         <Street>Bulwick Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049680</NptgLocalityRef>
@@ -84696,14 +84697,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-28T13:41:05" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T11:53:53" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000745PB</AtcoCode>
       <NaptanCode>ntnajgwt</NaptanCode>
       <Descriptor>
-        <CommonName>Phone Box</CommonName>
+        <CommonName>(Blatherwycke) Blatherwycke Road</CommonName>
         <Landmark>Phone Box</Landmark>
         <Street>Bulwick Road</Street>
-        <Indicator>o/s</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049680</NptgLocalityRef>
@@ -84739,14 +84740,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-25T12:07:00" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T12:00:58" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000746C</AtcoCode>
       <NaptanCode>ntnajmad</NaptanCode>
       <Descriptor>
-        <CommonName>St Nicholas's Church</CommonName>
+        <CommonName>(Bulwick) Church Lane</CommonName>
         <Street>Main Street</Street>
         <Crossing>Church Lane</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049682</NptgLocalityRef>
@@ -84782,14 +84783,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-07T14:41:50" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T12:12:25" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000746MS</AtcoCode>
       <NaptanCode>ntnajmag</NaptanCode>
       <Descriptor>
-        <CommonName>Home Farm</CommonName>
+        <CommonName>(Bulwick) Red Lodge Road</CommonName>
         <Landmark>Home Farm</Landmark>
         <Street>Main Street</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049682</NptgLocalityRef>
@@ -84822,14 +84823,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-25T12:09:29" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T12:16:45" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000746PS</AtcoCode>
       <NaptanCode>ntnajmaj</NaptanCode>
       <Descriptor>
-        <CommonName>St Nicholas's Church</CommonName>
+        <CommonName>(Bulwick) Church Lane</CommonName>
         <Street>Main Street</Street>
         <Crossing>Red Lodge Road</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049682</NptgLocalityRef>
@@ -84841,8 +84842,8 @@
             <GridType>UKOS</GridType>
             <Easting>496211</Easting>
             <Northing>294240</Northing>
-            <Longitude>-0.582922143</Longitude>
-            <Latitude>52.537533845</Latitude>
+            <Longitude>-0.582922162</Longitude>
+            <Latitude>52.537532191</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85010,14 +85011,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-13T14:32:37" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:04:36" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000763C</AtcoCode>
       <NaptanCode>ntnajmdm</NaptanCode>
       <Descriptor>
-        <CommonName>The Old Smithy</CommonName>
+        <CommonName>(Harringworth) Gretton Road</CommonName>
         <Landmark>The Old Smithy</Landmark>
         <Street>Deene Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049696</NptgLocalityRef>
@@ -85053,14 +85054,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:04:39" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:03:04" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000763CR</AtcoCode>
       <NaptanCode>ntnajmdp</NaptanCode>
       <Descriptor>
-        <CommonName>(Harringworth) The Old Smithy</CommonName>
+        <CommonName>(Harringworth) Gretton Road</CommonName>
         <Street>Deene Road</Street>
         <Crossing>Wakerley Road</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049696</NptgLocalityRef>
@@ -85096,12 +85097,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:14:29" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T12:35:44" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000764EA</AtcoCode>
       <NaptanCode>ntnajmdt</NaptanCode>
       <Descriptor>
         <CommonName>(Wakerley) Wakerley Road</CommonName>
         <Street>Main Street</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049725</NptgLocalityRef>
@@ -85137,12 +85139,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:18:12" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:01:06" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000764EX</AtcoCode>
       <NaptanCode>ntnajmdw</NaptanCode>
       <Descriptor>
         <CommonName>(Wakerley) Wakerley Road</CommonName>
         <Street>Main Street</Street>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049725</NptgLocalityRef>
@@ -85178,14 +85181,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:26:01" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:05:32" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000764VH</AtcoCode>
       <NaptanCode>ntnajmga</NaptanCode>
       <Descriptor>
         <CommonName>(Wakerley) Wakerley Court</CommonName>
         <Street>Main Street</Street>
         <Crossing>Wakerley Road</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049725</NptgLocalityRef>
@@ -85218,13 +85221,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:34:22" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:12:56" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000770A</AtcoCode>
       <NaptanCode>ntnajmgd</NaptanCode>
       <Descriptor>
-        <CommonName>Abbey Cottage</CommonName>
+        <CommonName>(Fineshade) Fineshade Abbey</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0019296</NptgLocalityRef>
@@ -85260,13 +85264,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:46:06" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-03T13:14:45" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000770M</AtcoCode>
       <NaptanCode>ntnajmgj</NaptanCode>
       <Descriptor>
-        <CommonName>Abbey Cottage</CommonName>
+        <CommonName>(Fineshade) Fineshade Abbey</CommonName>
         <ShortCommonName>A43</ShortCommonName>
         <Street>Stamford Road</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0019296</NptgLocalityRef>
@@ -85302,14 +85307,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T09:34:58" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-08T16:23:03" Modification="revise" RevisionNumber="11" Status="active">
       <AtcoCode>305000787G</AtcoCode>
       <NaptanCode>ntnajmjg</NaptanCode>
       <Descriptor>
-        <CommonName>(Ashley) The George</CommonName>
+        <CommonName>(Ashley) Hall Lane</CommonName>
         <Street>Main Street</Street>
         <Crossing>Hall Lane</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049730</NptgLocalityRef>
@@ -85319,10 +85324,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>479536</Easting>
-            <Northing>290899</Northing>
-            <Longitude>-0.829510510</Longitude>
-            <Latitude>52.510191841</Latitude>
+            <Easting>479543</Easting>
+            <Northing>290901</Northing>
+            <Longitude>-0.829406925</Longitude>
+            <Latitude>52.510207142</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85346,13 +85351,13 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2024-09-23T12:30:19" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2026-12-04T15:17:17" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000787OG</AtcoCode>
       <NaptanCode>ntnajmjm</NaptanCode>
       <Descriptor>
-        <CommonName>(Ashley) The George</CommonName>
+        <CommonName>(Ashley) Green Lane</CommonName>
         <Street>Main Street</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049730</NptgLocalityRef>
@@ -85364,8 +85369,8 @@
             <GridType>UKOS</GridType>
             <Easting>479539</Easting>
             <Northing>290885</Northing>
-            <Longitude>-0.829469660</Longitude>
-            <Latitude>52.510065571</Latitude>
+            <Longitude>-0.829469669</Longitude>
+            <Latitude>52.510063916</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85388,14 +85393,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T08:51:00" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T15:20:03" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000787OT</AtcoCode>
       <NaptanCode>ntnajmjp</NaptanCode>
       <Descriptor>
-        <CommonName>(Ashley) Ashley Turn</CommonName>
+        <CommonName>(Ashley) Medbourne Road</CommonName>
         <Street>Weston Road</Street>
         <Crossing>Medbourne Road (B664)</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049730</NptgLocalityRef>
@@ -85431,14 +85436,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2025-10-31T08:56:28" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2004-08-12T00:00:00" ModificationDateTime="2026-12-04T15:21:42" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000787T</AtcoCode>
       <NaptanCode>ntnajmjt</NaptanCode>
       <Descriptor>
-        <CommonName>(Ashley) Ashley Turn</CommonName>
+        <CommonName>(Ashley) Medbourne Road</CommonName>
         <Street>Weston Road</Street>
         <Crossing>Medbourne Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049730</NptgLocalityRef>
@@ -85474,13 +85479,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T09:01:20" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:26:20" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000788C</AtcoCode>
       <NaptanCode>ntnajmjw</NaptanCode>
       <Descriptor>
-        <CommonName>(Weston by Welland) Mickleborough Close</CommonName>
+        <CommonName>(Weston by Welland) Valley Road</CommonName>
         <Street>Ashley Road</Street>
         <Crossing>N Lea</Crossing>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049753</NptgLocalityRef>
@@ -85492,8 +85498,8 @@
             <GridType>UKOS</GridType>
             <Easting>477884</Easting>
             <Northing>291386</Northing>
-            <Longitude>-0.853732600</Longitude>
-            <Latitude>52.514807208</Latitude>
+            <Longitude>-0.853732609</Longitude>
+            <Latitude>52.514805554</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85559,14 +85565,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:42:56" Modification="revise" RevisionNumber="11" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:16:14" Modification="revise" RevisionNumber="13" Status="active">
       <AtcoCode>305000788CR</AtcoCode>
       <NaptanCode>ntnajmpd</NaptanCode>
       <Descriptor>
-        <CommonName>(Weston by Welland) Council Houses</CommonName>
+        <CommonName>(Weston by Welland) School Farmyard</CommonName>
         <Street>Ashley Road</Street>
         <Crossing>School Farmyard</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049753</NptgLocalityRef>
@@ -85576,10 +85582,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>477931</Easting>
-            <Northing>291371</Northing>
-            <Longitude>-0.853043651</Longitude>
-            <Latitude>52.514661046</Latitude>
+            <Easting>477932</Easting>
+            <Northing>291376</Northing>
+            <Longitude>-0.853027776</Longitude>
+            <Latitude>52.514708822</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85602,15 +85608,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T09:05:06" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:22:48" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000788CU</AtcoCode>
       <NaptanCode>ntnajmpg</NaptanCode>
       <Descriptor>
-        <CommonName>(Weston by Welland) Council Houses</CommonName>
+        <CommonName>(Weston by Welland) North Lea</CommonName>
         <ShortCommonName>B664</ShortCommonName>
         <Street>Ashley Road</Street>
         <Crossing>N Lea</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049753</NptgLocalityRef>
@@ -85622,8 +85628,8 @@
             <GridType>UKOS</GridType>
             <Easting>477937</Easting>
             <Northing>291383</Northing>
-            <Longitude>-0.852952465</Longitude>
-            <Latitude>52.514772680</Latitude>
+            <Longitude>-0.852952474</Longitude>
+            <Latitude>52.514771025</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85646,15 +85652,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-09-15T09:25:51" Modification="revise" RevisionNumber="12" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:38:05" Modification="revise" RevisionNumber="14" Status="active">
       <AtcoCode>305000789T</AtcoCode>
       <NaptanCode>ntnajmpj</NaptanCode>
       <Descriptor>
-        <CommonName>(Sutton Bassett) The Queens Head Inn</CommonName>
+        <CommonName>(Sutton Bassett) Main Street</CommonName>
         <ShortCommonName>B664</ShortCommonName>
         <Street>Main Street</Street>
         <Crossing>Church of All Saints</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049749</NptgLocalityRef>
@@ -85664,10 +85670,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>477098</Easting>
-            <Northing>290255</Northing>
-            <Longitude>-0.865574330</Longitude>
-            <Latitude>52.504748553</Latitude>
+            <Easting>477099</Easting>
+            <Northing>290261</Northing>
+            <Longitude>-0.865558240</Longitude>
+            <Latitude>52.504805319</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85691,15 +85697,15 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-28T15:09:31" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:42:59" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000789TB</AtcoCode>
       <NaptanCode>ntnajmpm</NaptanCode>
       <Descriptor>
-        <CommonName>(Sutton Bassett) The Queens Head Inn</CommonName>
+        <CommonName>(Sutton Bassett) Main Street</CommonName>
         <ShortCommonName>B664</ShortCommonName>
         <Street>Main Street</Street>
         <Crossing>Dingley Lane</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049749</NptgLocalityRef>
@@ -85711,8 +85717,8 @@
             <GridType>UKOS</GridType>
             <Easting>477099</Easting>
             <Northing>290253</Northing>
-            <Longitude>-0.865560083</Longitude>
-            <Latitude>52.504735069</Latitude>
+            <Longitude>-0.865560091</Longitude>
+            <Latitude>52.504733414</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85781,7 +85787,7 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:50:25" Modification="revise" RevisionNumber="9" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-04T17:50:16" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000790DI</AtcoCode>
       <NaptanCode>ntnajmpt</NaptanCode>
       <Descriptor>
@@ -85799,10 +85805,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>477322</Easting>
+            <Easting>477324</Easting>
             <Northing>287275</Northing>
-            <Longitude>-0.862965863</Longitude>
-            <Latitude>52.477936776</Latitude>
+            <Longitude>-0.862940000</Longitude>
+            <Latitude>52.477937000</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85826,14 +85832,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-08-22T07:53:36" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-07T13:12:24" Modification="revise" RevisionNumber="10" Status="active">
       <AtcoCode>305000790V</AtcoCode>
       <NaptanCode>ntnajmpw</NaptanCode>
       <Descriptor>
-        <CommonName>Church Lane</CommonName>
+        <CommonName>(Dingley) Church Lane</CommonName>
         <Street>Church Lane</Street>
         <Crossing>Harborough Road (A427)</Crossing>
-        <Indicator>before</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049738</NptgLocalityRef>
@@ -85845,8 +85851,8 @@
             <GridType>UKOS</GridType>
             <Easting>477047</Easting>
             <Northing>287415</Northing>
-            <Longitude>-0.866981688</Longitude>
-            <Latitude>52.479233955</Latitude>
+            <Longitude>-0.866981697</Longitude>
+            <Latitude>52.479232298</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85867,15 +85873,15 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T09:09:19" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-07T13:17:33" Modification="revise" RevisionNumber="8" Status="active">
       <AtcoCode>305000790VI</AtcoCode>
       <NaptanCode>ntnajmta</NaptanCode>
       <Descriptor>
-        <CommonName>Church Lane</CommonName>
+        <CommonName>(Dingley) Church Lane</CommonName>
         <ShortCommonName>A427</ShortCommonName>
         <Street>Harborough Road</Street>
         <Crossing>Braybrooke Road</Crossing>
-        <Indicator>after</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049738</NptgLocalityRef>
@@ -85887,8 +85893,8 @@
             <GridType>UKOS</GridType>
             <Easting>477030</Easting>
             <Northing>287403</Northing>
-            <Longitude>-0.867234714</Longitude>
-            <Latitude>52.479128492</Latitude>
+            <Longitude>-0.867234723</Longitude>
+            <Latitude>52.479126836</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85908,13 +85914,14 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2025-10-31T09:16:54" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2003-12-10T00:00:00" ModificationDateTime="2026-12-07T13:23:02" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000791BT</AtcoCode>
       <NaptanCode>ntnajmtd</NaptanCode>
       <Descriptor>
-        <CommonName>Hermitage Road</CommonName>
+        <CommonName>(Brampton Ash) Hermitage Road</CommonName>
         <ShortCommonName>A427</ShortCommonName>
         <Street>Harborough Road</Street>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049731</NptgLocalityRef>
@@ -85926,8 +85933,8 @@
             <GridType>UKOS</GridType>
             <Easting>479052</Easting>
             <Northing>287549</Northing>
-            <Longitude>-0.837434663</Longitude>
-            <Latitude>52.480152062</Latitude>
+            <Longitude>-0.837434673</Longitude>
+            <Latitude>52.480150406</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85950,14 +85957,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-31T09:21:11" Modification="revise" RevisionNumber="6" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-07T13:26:34" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000791T</AtcoCode>
       <NaptanCode>ntnajmtg</NaptanCode>
       <Descriptor>
-        <CommonName>Hermitage Road</CommonName>
+        <CommonName>(Brampton Ash) Hermitage Road</CommonName>
         <ShortCommonName>A427</ShortCommonName>
         <Street>Harborough Road</Street>
-        <Indicator>before</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049731</NptgLocalityRef>
@@ -85969,8 +85976,8 @@
             <GridType>UKOS</GridType>
             <Easting>479060</Easting>
             <Northing>287536</Northing>
-            <Longitude>-0.837319974</Longitude>
-            <Latitude>52.480034059</Latitude>
+            <Longitude>-0.837319984</Longitude>
+            <Latitude>52.480032403</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -85994,14 +86001,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-23T14:46:21" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-07T13:33:59" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>305000805KL</AtcoCode>
       <NaptanCode>ntnajpaj</NaptanCode>
       <Descriptor>
-        <CommonName>Kirby Hall</CommonName>
+        <CommonName>(Deene) Kirby Hall</CommonName>
         <Landmark>Kirby Hall</Landmark>
         <Street>Kirby Lane</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -86037,14 +86044,14 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2025-10-10T06:48:57" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-06-26T00:00:00" ModificationDateTime="2026-12-07T13:38:32" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>305000805L</AtcoCode>
       <NaptanCode>ntnajpam</NaptanCode>
       <Descriptor>
-        <CommonName>Kirby Hall</CommonName>
+        <CommonName>(Deene) Kirby Hall</CommonName>
         <Landmark>Kirby Hall</Landmark>
         <Street>Kirby Lane</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>After</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049687</NptgLocalityRef>
@@ -86289,11 +86296,11 @@
       </StopAreas>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2004-08-10T00:00:00" ModificationDateTime="2025-09-01T14:01:37" Modification="revise" RevisionNumber="8" Status="active">
+    <StopPoint CreationDateTime="2004-08-10T00:00:00" ModificationDateTime="2026-12-07T15:12:34" Modification="revise" RevisionNumber="9" Status="active">
       <AtcoCode>305000819D</AtcoCode>
       <NaptanCode>ntndjmwp</NaptanCode>
       <Descriptor>
-        <CommonName>Ford Garage</CommonName>
+        <CommonName>Lovell Ct</CommonName>
         <ShortCommonName>B5348</ShortCommonName>
         <Street>Station Road</Street>
         <Crossing>A6</Crossing>
@@ -101116,13 +101123,13 @@
       </StopClassification>
       <AdministrativeAreaRef>153</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2024-08-28T12:24:48" ModificationDateTime="2024-09-23T12:47:51" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2024-08-28T12:24:48" ModificationDateTime="2026-12-02T10:44:41" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>3050CY001SW</AtcoCode>
       <NaptanCode>ntncyaas</NaptanCode>
       <Descriptor>
         <CommonName>(Collyweston) 29 Main Road</CommonName>
         <Street>Main Road</Street>
-        <Indicator>opposite</Indicator>
+        <Indicator>Before</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0049685</NptgLocalityRef>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-11-18T13:43:00" ModificationDateTime="2026-11-18T13:43:00" Modification="revise" RevisionNumber="1" FileName="553.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-08T14:49:58" ModificationDateTime="2026-12-08T14:49:58" Modification="revise" RevisionNumber="1" FileName="553.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2000-01-01T00:00:00" ModificationDateTime="2025-07-24T09:57:12" Modification="revise" RevisionNumber="6" Status="inactive">
       <AtcoCode>5530ANZ12715</AtcoCode>
@@ -27794,6 +27794,88 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>030</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-08T14:07:14" Modification="new" Status="active">
+      <AtcoCode>5530WDB47522</AtcoCode>
+      <NaptanCode>mtygjag</NaptanCode>
+      <Descriptor>
+        <CommonName xml:lang="cy">Bells Hill</CommonName>
+        <Street>Bells Hill</Street>
+      </Descriptor>
+      <AlternativeDescriptors>
+        <Descriptor CreationDateTime="2026-12-08T14:07:15">
+          <CommonName xml:lang="cy">Bells Hill</CommonName>
+          <Street>Bells Hill</Street>
+        </Descriptor>
+      </AlternativeDescriptors>
+      <Place>
+        <NptgLocalityRef>E0054368</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <Easting>307605</Easting>
+            <Northing>199644</Northing>
+            <Longitude>-3.3379875</Longitude>
+            <Latitude>51.687922</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NW</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>030</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-08T14:19:32" Modification="new" Status="active">
+      <AtcoCode>5530WDB47523</AtcoCode>
+      <NaptanCode>mtygjaj</NaptanCode>
+      <Descriptor>
+        <CommonName xml:lang="cy">Bells Hill</CommonName>
+        <Street>Bells Hill</Street>
+      </Descriptor>
+      <AlternativeDescriptors>
+        <Descriptor CreationDateTime="2026-12-08T14:19:32">
+          <CommonName xml:lang="cy">Bells Hill</CommonName>
+          <Street>Bells Hill</Street>
+        </Descriptor>
+      </AlternativeDescriptors>
+      <Place>
+        <NptgLocalityRef>E0054368</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <Easting>307634</Easting>
+            <Northing>199617</Northing>
+            <Longitude>-3.337561</Longitude>
+            <Latitude>51.687685</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
