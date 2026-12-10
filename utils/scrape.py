@@ -54,4 +54,4 @@ download('https://naptan.api.dft.gov.uk/v1/nptg/localities', session)
 print('Downloading Rail Replacement Location data')
 for format in ('csv', 'json', 'xml'):
     response = session.get(f'https://rrl.api.dft.gov.uk/v1/rail-replacement/stops/download?format={format}').json()
-download(response['downloadUrl'], session)
+    download(response['downloadUrl'], session)
