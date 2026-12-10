@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-11-24T17:24:31.885" ModificationDateTime="2026-11-24T17:24:31.885" Modification="new" RevisionNumber="0" FileName="NaPTAN240.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-09T15:48:22.182" ModificationDateTime="2026-12-09T15:48:22.182" Modification="new" RevisionNumber="0" FileName="NaPTAN240.xml" SchemaVersion="2.4" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2007-07-13T12:46:00.000" ModificationDateTime="2018-02-20T14:56:00.000" Modification="delete" RevisionNumber="10" Status="inactive">
 <AtcoCode>240004144ARR</AtcoCode>
@@ -78730,7 +78730,7 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2019-05-29T08:15:00.000" ModificationDateTime="2022-03-24T14:38:30.212" Modification="revise" RevisionNumber="1" Status="inactive">
+<StopPoint CreationDateTime="2019-05-29T08:15:00.000" ModificationDateTime="2026-12-02T13:54:42.925" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>2400109077</AtcoCode>
 <NaptanCode>kntmpamj</NaptanCode>
 <Descriptor>
@@ -78756,14 +78756,14 @@
 <StopType>BCT</StopType>
 <OnStreet>
 <Bus>
-<BusStopType>MKD</BusStopType>
+<BusStopType>CUS</BusStopType>
 <TimingStatus>TIP</TimingStatus>
-<MarkedPoint>
+<UnmarkedPoint>
 <Bearing>
 <CompassPoint>S</CompassPoint>
 <Degrees>180</Degrees>
 </Bearing>
-</MarkedPoint>
+</UnmarkedPoint>
 </Bus>
 </OnStreet>
 </StopClassification>
@@ -382627,7 +382627,7 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2025-03-17T09:09:51.053" ModificationDateTime="2025-03-17T09:09:51.053" Modification="new" RevisionNumber="0" Status="active">
+<StopPoint CreationDateTime="2025-03-17T09:09:51.053" ModificationDateTime="2026-12-09T15:35:37.520" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>2400109700</AtcoCode>
 <NaptanCode>kntjdjgw</NaptanCode>
 <Descriptor>
@@ -382641,10 +382641,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>632251</Easting>
-<Northing>142426</Northing>
-<Longitude>1.3183535</Longitude>
-<Latitude>51.1339784</Latitude>
+<Easting>632250</Easting>
+<Northing>142480</Northing>
+<Longitude>1.318373</Longitude>
+<Latitude>51.134465</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -383805,7 +383805,7 @@
 </StopAreas>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2025-10-30T11:07:34.574" ModificationDateTime="2025-10-30T11:07:34.574" Modification="new" RevisionNumber="0" Status="active">
+<StopPoint CreationDateTime="2025-10-30T11:07:34.574" ModificationDateTime="2026-12-09T15:22:18.598" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>2400109729</AtcoCode>
 <NaptanCode>kntgwjpj</NaptanCode>
 <Descriptor>
@@ -383819,10 +383819,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>619286</Easting>
-<Northing>135690</Northing>
-<Longitude>1.1292538</Longitude>
-<Latitude>51.0786063</Latitude>
+<Easting>619293</Easting>
+<Northing>135740</Northing>
+<Longitude>1.129386</Longitude>
+<Latitude>51.079053</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -383842,7 +383842,7 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2025-10-30T11:09:50.387" ModificationDateTime="2025-10-30T11:09:50.387" Modification="new" RevisionNumber="0" Status="active">
+<StopPoint CreationDateTime="2025-10-30T11:09:50.387" ModificationDateTime="2026-12-09T15:24:21.586" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>2400109730</AtcoCode>
 <NaptanCode>kntgwjpm</NaptanCode>
 <Descriptor>
@@ -383856,10 +383856,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>619281</Easting>
-<Northing>135588</Northing>
-<Longitude>1.1291115</Longitude>
-<Latitude>51.0776929</Latitude>
+<Easting>619305</Easting>
+<Northing>135756</Northing>
+<Longitude>1.129561</Longitude>
+<Latitude>51.079197</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -384798,6 +384798,76 @@
 <MarkedPoint>
 <Bearing>
 <CompassPoint>W</CompassPoint>
+</Bearing>
+</MarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>086</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-04T15:29:43.264" ModificationDateTime="2026-12-04T15:29:43.264" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>2400109752</AtcoCode>
+<NaptanCode>kntjdjta</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Perry Court</CommonName>
+<Street xml:lang="en">Ashford Road</Street>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0047300</NptgLocalityRef>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>601385</Easting>
+<Northing>159946</Northing>
+<Longitude>0.8876408</Longitude>
+<Latitude>51.3030021</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>N</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>086</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-09T15:46:00.941" ModificationDateTime="2026-12-09T15:46:00.941" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>2400A075520A</AtcoCode>
+<NaptanCode>kntjdjtd</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Officers View</CommonName>
+<Street xml:lang="en">Dover Road</Street>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0047158</NptgLocalityRef>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>632239</Easting>
+<Northing>142424</Northing>
+<Longitude>1.318181</Longitude>
+<Latitude>51.133971</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>MKD</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<MarkedPoint>
+<Bearing>
+<CompassPoint>N</CompassPoint>
 </Bearing>
 </MarkedPoint>
 </Bus>

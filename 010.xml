@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="windows-1252"?>
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" CreationDateTime="2026-11-11T22:41:36.5445013Z" ModificationDateTime="2026-11-11T22:41:36.5475098Z" Modification="new" FileName="NaPTAN010.xml" RevisionNumber="3" SchemaVersion="2.1" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" CreationDateTime="2026-12-09T14:21:43.8694968Z" ModificationDateTime="2026-12-09T14:21:43.8694968Z" Modification="new" FileName="NaPTAN010.xml" RevisionNumber="3" SchemaVersion="2.1" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
 	<StopPoints>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2019-09-13T10:41:38" Modification="new" RevisionNumber="73" Status="active">
-			<AtcoCode>0100BRP90311</AtcoCode>
-			<NaptanCode>bstgwpm</NaptanCode>
+		<StopPoint CreationDateTime="2026-04-22T00:00:00" ModificationDateTime="2026-08-11T15:51:27" Modification="new" RevisionNumber="153" Status="active">
+			<AtcoCode>010000150</AtcoCode>
+			<NaptanCode>bstptgp</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Temple Meads Stn</CommonName>
-				<ShortCommonName xml:lang="en">Temple Meads Stn</ShortCommonName>
-				<Street xml:lang="en">Victoria Street</Street>
-				<Indicator xml:lang="en">T7</Indicator>
+				<CommonName xml:lang="en">Temple Quarter Campus</CommonName>
+				<Street xml:lang="en">Feeder Road</Street>
+				<Indicator xml:lang="en">T10</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>N0077020</NptgLocalityRef>
@@ -16,10 +15,10 @@
 				<Location>
 					<Translation>
 						<GridType>UKOS</GridType>
-						<Easting>359403</Easting>
-						<Northing>172513</Northing>
-						<Longitude>-2.5856</Longitude>
-						<Latitude>51.45014</Latitude>
+						<Easting>359953</Easting>
+						<Northing>172314</Northing>
+						<Longitude>-2.57766</Longitude>
+						<Latitude>51.44839</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -31,55 +30,14 @@
 						<TimingStatus>OTH</TimingStatus>
 						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>NW</CompassPoint>
+								<CompassPoint>E</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9128632Z" ModificationDateTime="2026-11-11T22:41:50.9128632Z">010G0002</StopAreaRef>
-			</StopAreas>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2019-08-06T00:00:00" ModificationDateTime="2025-04-17T09:38:46" Modification="new" RevisionNumber="120" Status="active">
-			<AtcoCode>010000056</AtcoCode>
-			<NaptanCode>bstpjgw</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Temple Meads Stn</CommonName>
-				<ShortCommonName xml:lang="en">Temple Meads Stn</ShortCommonName>
-				<Street xml:lang="en">Temple Gate</Street>
-				<Indicator xml:lang="en">T2</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>N0077020</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>359452</Easting>
-						<Northing>172461</Northing>
-						<Longitude>-2.58489</Longitude>
-						<Latitude>51.44967</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>N</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9208643Z" ModificationDateTime="2026-11-11T22:41:50.9208643Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4633043Z" ModificationDateTime="2026-12-09T14:21:55.4633043Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -120,7 +78,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9248557Z" ModificationDateTime="2026-11-11T22:41:50.9248557Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4633043Z" ModificationDateTime="2026-12-09T14:21:55.4633043Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -161,17 +119,18 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9288633Z" ModificationDateTime="2026-11-11T22:41:50.9288633Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4789441Z" ModificationDateTime="2026-12-09T14:21:55.4789441Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2026-04-22T00:00:00" ModificationDateTime="2026-08-11T15:51:27" Modification="new" RevisionNumber="153" Status="active">
-			<AtcoCode>010000150</AtcoCode>
-			<NaptanCode>bstptgp</NaptanCode>
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2019-09-13T10:41:38" Modification="new" RevisionNumber="73" Status="active">
+			<AtcoCode>0100BRP90311</AtcoCode>
+			<NaptanCode>bstgwpm</NaptanCode>
 			<Descriptor>
-				<CommonName xml:lang="en">Temple Quarter Campus</CommonName>
-				<Street xml:lang="en">Feeder Road</Street>
-				<Indicator xml:lang="en">T10</Indicator>
+				<CommonName xml:lang="en">Temple Meads Stn</CommonName>
+				<ShortCommonName xml:lang="en">Temple Meads Stn</ShortCommonName>
+				<Street xml:lang="en">Victoria Street</Street>
+				<Indicator xml:lang="en">T7</Indicator>
 			</Descriptor>
 			<Place>
 				<NptgLocalityRef>N0077020</NptgLocalityRef>
@@ -179,10 +138,10 @@
 				<Location>
 					<Translation>
 						<GridType>UKOS</GridType>
-						<Easting>359953</Easting>
-						<Northing>172314</Northing>
-						<Longitude>-2.57766</Longitude>
-						<Latitude>51.44839</Latitude>
+						<Easting>359403</Easting>
+						<Northing>172513</Northing>
+						<Longitude>-2.5856</Longitude>
+						<Latitude>51.45014</Latitude>
 					</Translation>
 				</Location>
 			</Place>
@@ -194,14 +153,55 @@
 						<TimingStatus>OTH</TimingStatus>
 						<MarkedPoint>
 							<Bearing>
-								<CompassPoint>E</CompassPoint>
+								<CompassPoint>NW</CompassPoint>
 							</Bearing>
 						</MarkedPoint>
 					</Bus>
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9328648Z" ModificationDateTime="2026-11-11T22:41:50.9328648Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4789441Z" ModificationDateTime="2026-12-09T14:21:55.4789441Z">010G0002</StopAreaRef>
+			</StopAreas>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2019-08-06T00:00:00" ModificationDateTime="2025-04-17T09:38:46" Modification="new" RevisionNumber="120" Status="active">
+			<AtcoCode>010000056</AtcoCode>
+			<NaptanCode>bstpjgw</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Temple Meads Stn</CommonName>
+				<ShortCommonName xml:lang="en">Temple Meads Stn</ShortCommonName>
+				<Street xml:lang="en">Temple Gate</Street>
+				<Indicator xml:lang="en">T2</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>N0077020</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>359452</Easting>
+						<Northing>172461</Northing>
+						<Longitude>-2.58489</Longitude>
+						<Latitude>51.44967</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>N</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<StopAreas>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4789441Z" ModificationDateTime="2026-12-09T14:21:55.4789441Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -242,7 +242,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9368629Z" ModificationDateTime="2026-11-11T22:41:50.9368629Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4789441Z" ModificationDateTime="2026-12-09T14:21:55.4789441Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -283,7 +283,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9408556Z" ModificationDateTime="2026-11-11T22:41:50.9408556Z">010G0002</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.4945586Z" ModificationDateTime="2026-12-09T14:21:55.4945586Z">010G0002</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -323,7 +323,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9638548Z" ModificationDateTime="2026-11-11T22:41:50.9638548Z">010G0003</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.5101771Z" ModificationDateTime="2026-12-09T14:21:55.5101771Z">010G0003</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -363,7 +363,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9678667Z" ModificationDateTime="2026-11-11T22:41:50.9678667Z">010G0003</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.5101771Z" ModificationDateTime="2026-12-09T14:21:55.5101771Z">010G0003</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -403,7 +403,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.9888643Z" ModificationDateTime="2026-11-11T22:41:50.9888643Z">010G0004</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.541431Z" ModificationDateTime="2026-12-09T14:21:55.541431Z">010G0004</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -443,7 +443,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:50.996863Z" ModificationDateTime="2026-11-11T22:41:50.996863Z">010G0004</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.541431Z" ModificationDateTime="2026-12-09T14:21:55.541431Z">010G0004</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -483,7 +483,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0008633Z" ModificationDateTime="2026-11-11T22:41:51.0008633Z">010G0004</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.541431Z" ModificationDateTime="2026-12-09T14:21:55.541431Z">010G0004</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -523,7 +523,7 @@
 				</OnStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0048611Z" ModificationDateTime="2026-11-11T22:41:51.0048611Z">010G0004</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.541431Z" ModificationDateTime="2026-12-09T14:21:55.541431Z">010G0004</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -555,7 +555,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0288631Z" ModificationDateTime="2026-11-11T22:41:51.0288631Z">910GASHYDN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.5726779Z" ModificationDateTime="2026-12-09T14:21:55.5726779Z">910GASHYDN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -587,7 +587,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0448565Z" ModificationDateTime="2026-11-11T22:41:51.0448565Z">910GAVONMTH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.588311Z" ModificationDateTime="2026-12-09T14:21:55.588311Z">910GAVONMTH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -619,7 +619,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0478631Z" ModificationDateTime="2026-11-11T22:41:51.0478631Z">910GAVONMTH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.588311Z" ModificationDateTime="2026-12-09T14:21:55.588311Z">910GAVONMTH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -651,7 +651,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0638646Z" ModificationDateTime="2026-11-11T22:41:51.0638646Z">910GBDMNSTR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6039276Z" ModificationDateTime="2026-12-09T14:21:55.6039276Z">910GBDMNSTR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -683,7 +683,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0808639Z" ModificationDateTime="2026-11-11T22:41:51.0808639Z">910GBRSTLTM</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6195517Z" ModificationDateTime="2026-12-09T14:21:55.6195517Z">910GBRSTLTM</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -715,7 +715,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0968562Z" ModificationDateTime="2026-11-11T22:41:51.0968562Z">910GCLFDOWN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6351773Z" ModificationDateTime="2026-12-09T14:21:55.6351773Z">910GCLFDOWN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -747,7 +747,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.0998647Z" ModificationDateTime="2026-11-11T22:41:51.0998647Z">910GCLFDOWN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6351773Z" ModificationDateTime="2026-12-09T14:21:55.6351773Z">910GCLFDOWN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -779,7 +779,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.10287Z" ModificationDateTime="2026-11-11T22:41:51.10287Z">910GCLFDOWN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6351773Z" ModificationDateTime="2026-12-09T14:21:55.6351773Z">910GCLFDOWN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -811,7 +811,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1178573Z" ModificationDateTime="2026-11-11T22:41:51.1178573Z">910GLAWRNCH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6508014Z" ModificationDateTime="2026-12-09T14:21:55.6508014Z">910GLAWRNCH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -843,7 +843,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1208572Z" ModificationDateTime="2026-11-11T22:41:51.1208572Z">910GLAWRNCH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6508014Z" ModificationDateTime="2026-12-09T14:21:55.6508014Z">910GLAWRNCH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -875,7 +875,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1238637Z" ModificationDateTime="2026-11-11T22:41:51.1238637Z">910GLAWRNCH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6508014Z" ModificationDateTime="2026-12-09T14:21:55.6508014Z">910GLAWRNCH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -907,7 +907,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1398647Z" ModificationDateTime="2026-11-11T22:41:51.1398647Z">910GMONPELR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6664329Z" ModificationDateTime="2026-12-09T14:21:55.6664329Z">910GMONPELR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -939,7 +939,39 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1418642Z" ModificationDateTime="2026-11-11T22:41:51.1418642Z">910GMONPELR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6820502Z" ModificationDateTime="2026-12-09T14:21:55.6820502Z">910GMONPELR</StopAreaRef>
+			</StopAreas>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2026-09-29T00:00:00" ModificationDateTime="2026-12-09T12:21:22" Modification="new" RevisionNumber="36" Status="active">
+			<AtcoCode>0100NRHFILT0</AtcoCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Bristol Brabazon Rail Station</CommonName>
+				<Indicator xml:lang="en">Entrance</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0053705</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>359862</Easting>
+						<Northing>180017</Northing>
+						<Longitude>-2.57985</Longitude>
+						<Latitude>51.51764</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>RSE</StopType>
+				<OffStreet>
+					<Rail>
+						<Entrance />
+					</Rail>
+				</OffStreet>
+			</StopClassification>
+			<StopAreas>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.6976769Z" ModificationDateTime="2026-12-09T14:21:55.6976769Z">910GNRHFILT</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -971,7 +1003,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1588666Z" ModificationDateTime="2026-11-11T22:41:51.1588666Z">910GPARSNST</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7133011Z" ModificationDateTime="2026-12-09T14:21:55.7133011Z">910GPARSNST</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1003,7 +1035,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.173857Z" ModificationDateTime="2026-11-11T22:41:51.173857Z">910GPATCHWY</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7289272Z" ModificationDateTime="2026-12-09T14:21:55.7289272Z">910GPATCHWY</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1035,7 +1067,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.1898644Z" ModificationDateTime="2026-11-11T22:41:51.1898644Z">910GPTWYPR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7445565Z" ModificationDateTime="2026-12-09T14:21:55.7445565Z">910GPTWYPR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1067,7 +1099,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.191865Z" ModificationDateTime="2026-11-11T22:41:51.191865Z">910GPTWYPR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7445565Z" ModificationDateTime="2026-12-09T14:21:55.7445565Z">910GPTWYPR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1099,7 +1131,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2078645Z" ModificationDateTime="2026-11-11T22:41:51.2078645Z">910GREDLAND</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7601785Z" ModificationDateTime="2026-12-09T14:21:55.7601785Z">910GREDLAND</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1131,7 +1163,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2238645Z" ModificationDateTime="2026-11-11T22:41:51.2238645Z">910GSADWRD</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7758197Z" ModificationDateTime="2026-12-09T14:21:55.7758197Z">910GSADWRD</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1163,7 +1195,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2388646Z" ModificationDateTime="2026-11-11T22:41:51.2388646Z">910GSEMILLS</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.7914379Z" ModificationDateTime="2026-12-09T14:21:55.7914379Z">910GSEMILLS</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1195,7 +1227,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2538656Z" ModificationDateTime="2026-11-11T22:41:51.2538656Z">910GSHAMPTN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8070541Z" ModificationDateTime="2026-12-09T14:21:55.8070541Z">910GSHAMPTN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1227,7 +1259,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2708575Z" ModificationDateTime="2026-11-11T22:41:51.2708575Z">910GSTPLTNR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8226777Z" ModificationDateTime="2026-12-09T14:21:55.8226777Z">910GSTPLTNR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1259,7 +1291,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2738603Z" ModificationDateTime="2026-11-11T22:41:51.2738603Z">910GSTPLTNR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8226777Z" ModificationDateTime="2026-12-09T14:21:55.8226777Z">910GSTPLTNR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1291,7 +1323,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2768573Z" ModificationDateTime="2026-11-11T22:41:51.2768573Z">910GSTPLTNR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8226777Z" ModificationDateTime="2026-12-09T14:21:55.8226777Z">910GSTPLTNR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1323,7 +1355,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2798565Z" ModificationDateTime="2026-11-11T22:41:51.2798565Z">910GSTPLTNR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8226777Z" ModificationDateTime="2026-12-09T14:21:55.8226777Z">910GSTPLTNR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1355,7 +1387,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.2968628Z" ModificationDateTime="2026-11-11T22:41:51.2968628Z">930GARN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8383025Z" ModificationDateTime="2026-12-09T14:21:55.8383025Z">930GARN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1387,7 +1419,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.312858Z" ModificationDateTime="2026-11-11T22:41:51.312858Z">930GBCC</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8539288Z" ModificationDateTime="2026-12-09T14:21:55.8539288Z">930GBCC</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1419,7 +1451,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.3288562Z" ModificationDateTime="2026-11-11T22:41:51.3288562Z">930GBHB</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.8695524Z" ModificationDateTime="2026-12-09T14:21:55.8695524Z">930GBHB</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1451,7 +1483,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="delete" Status="inactive" CreationDateTime="2026-11-11T22:41:51.346868Z" ModificationDateTime="2026-11-11T22:41:51.346868Z">930GBRA</StopAreaRef>
+				<StopAreaRef Modification="delete" Status="inactive" CreationDateTime="2026-12-09T14:21:55.8851809Z" ModificationDateTime="2026-12-09T14:21:55.8851809Z">930GBRA</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1483,7 +1515,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.3628573Z" ModificationDateTime="2026-11-11T22:41:51.3628573Z">930GBRC</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9008025Z" ModificationDateTime="2026-12-09T14:21:55.9008025Z">930GBRC</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1515,7 +1547,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.3788586Z" ModificationDateTime="2026-11-11T22:41:51.3788586Z">930GBRD</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9164308Z" ModificationDateTime="2026-12-09T14:21:55.9164308Z">930GBRD</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1547,7 +1579,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.3818639Z" ModificationDateTime="2026-11-11T22:41:51.3818639Z">930GBRE</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9164308Z" ModificationDateTime="2026-12-09T14:21:55.9164308Z">930GBRE</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1579,7 +1611,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.3988667Z" ModificationDateTime="2026-11-11T22:41:51.3988667Z">930GBRF</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9320637Z" ModificationDateTime="2026-12-09T14:21:55.9320637Z">930GBRF</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1611,7 +1643,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.4158582Z" ModificationDateTime="2026-11-11T22:41:51.4158582Z">930GBRG</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9476793Z" ModificationDateTime="2026-12-09T14:21:55.9476793Z">930GBRG</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1643,7 +1675,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.431866Z" ModificationDateTime="2026-11-11T22:41:51.431866Z">930GBRH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9633018Z" ModificationDateTime="2026-12-09T14:21:55.9633018Z">930GBRH</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1675,7 +1707,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.4348666Z" ModificationDateTime="2026-11-11T22:41:51.4348666Z">930GBRL</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9633018Z" ModificationDateTime="2026-12-09T14:21:55.9633018Z">930GBRL</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1707,7 +1739,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.4508666Z" ModificationDateTime="2026-11-11T22:41:51.4508666Z">930GBRM</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9789291Z" ModificationDateTime="2026-12-09T14:21:55.9789291Z">930GBRM</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1739,7 +1771,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.4668578Z" ModificationDateTime="2026-11-11T22:41:51.4668578Z">930GBRN</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:55.9945562Z" ModificationDateTime="2026-12-09T14:21:55.9945562Z">930GBRN</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1771,7 +1803,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="delete" Status="inactive" CreationDateTime="2026-11-11T22:41:51.4838657Z" ModificationDateTime="2026-11-11T22:41:51.4838657Z">930GBRP</StopAreaRef>
+				<StopAreaRef Modification="delete" Status="inactive" CreationDateTime="2026-12-09T14:21:56.010176Z" ModificationDateTime="2026-12-09T14:21:56.010176Z">930GBRP</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1803,7 +1835,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.4998808Z" ModificationDateTime="2026-11-11T22:41:51.4998808Z">930GBRQ</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.0258027Z" ModificationDateTime="2026-12-09T14:21:56.0258027Z">930GBRQ</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1835,7 +1867,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5158682Z" ModificationDateTime="2026-11-11T22:41:51.5158682Z">930GBRR</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.0414305Z" ModificationDateTime="2026-12-09T14:21:56.0414305Z">930GBRR</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1867,7 +1899,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5318581Z" ModificationDateTime="2026-11-11T22:41:51.5318581Z">930GBRS</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.0570545Z" ModificationDateTime="2026-12-09T14:21:56.0570545Z">930GBRS</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1899,7 +1931,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5478658Z" ModificationDateTime="2026-11-11T22:41:51.5478658Z">930GBRT</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.0726789Z" ModificationDateTime="2026-12-09T14:21:56.0726789Z">930GBRT</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1931,7 +1963,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5648659Z" ModificationDateTime="2026-11-11T22:41:51.5648659Z">930GBRW</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.0883046Z" ModificationDateTime="2026-12-09T14:21:56.0883046Z">930GBRW</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1963,7 +1995,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5808659Z" ModificationDateTime="2026-11-11T22:41:51.5808659Z">930GGAS</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1039294Z" ModificationDateTime="2026-12-09T14:21:56.1039294Z">930GGAS</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -1995,7 +2027,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5838668Z" ModificationDateTime="2026-11-11T22:41:51.5838668Z">930GHNV</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1039294Z" ModificationDateTime="2026-12-09T14:21:56.1039294Z">930GHNV</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -2027,7 +2059,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.5998683Z" ModificationDateTime="2026-11-11T22:41:51.5998683Z">930GNLF</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1195542Z" ModificationDateTime="2026-12-09T14:21:56.1195542Z">930GNLF</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -2059,7 +2091,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.6158655Z" ModificationDateTime="2026-11-11T22:41:51.6158655Z">930GOST</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1351795Z" ModificationDateTime="2026-12-09T14:21:56.1351795Z">930GOST</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -2091,7 +2123,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.631868Z" ModificationDateTime="2026-11-11T22:41:51.631868Z">930GSTP</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1508038Z" ModificationDateTime="2026-12-09T14:21:56.1508038Z">930GSTP</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -2123,82 +2155,8 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:51.6468696Z" ModificationDateTime="2026-11-11T22:41:51.6468696Z">930GWWH</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:21:56.1664304Z" ModificationDateTime="2026-12-09T14:21:56.1664304Z">930GWWH</StopAreaRef>
 			</StopAreas>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2017-10-03T13:41:39" Modification="new" RevisionNumber="14" Status="active">
-			<AtcoCode>0100BRP90100</AtcoCode>
-			<NaptanCode>bstjmjw</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Narroways Road</CommonName>
-				<Street xml:lang="en">Glenfrome Road</Street>
-				<Indicator xml:lang="en">SW-bound</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035600</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>360458</Easting>
-						<Northing>174994</Northing>
-						<Longitude>-2.5707</Longitude>
-						<Latitude>51.47252</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>SW</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2017-10-03T13:42:07" Modification="new" RevisionNumber="14" Status="active">
-			<AtcoCode>0100BRP90098</AtcoCode>
-			<NaptanCode>bstjmjp</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Narroways Road</CommonName>
-				<Street xml:lang="en">Glenfrome Road</Street>
-				<Indicator xml:lang="en">NE-bound</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035600</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>360452</Easting>
-						<Northing>175006</Northing>
-						<Longitude>-2.57079</Longitude>
-						<Latitude>51.47263</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>NE</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
 		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2017-08-10T16:52:33" Modification="new" RevisionNumber="10" Status="active">
@@ -13962,7 +13920,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-06-30T15:14:19" Modification="delete" RevisionNumber="63" Status="inactive">
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-12-03T10:42:56" Modification="delete" RevisionNumber="69" Status="inactive">
 			<AtcoCode>0100BRP90405</AtcoCode>
 			<NaptanCode>bstgtga</NaptanCode>
 			<Descriptor>
@@ -13999,7 +13957,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-06-30T15:15:21" Modification="delete" RevisionNumber="65" Status="inactive">
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-12-03T10:42:27" Modification="delete" RevisionNumber="71" Status="inactive">
 			<AtcoCode>0100BRP90409</AtcoCode>
 			<NaptanCode>bstgtgt</NaptanCode>
 			<Descriptor>
@@ -14036,7 +13994,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-07-01T00:00:00" ModificationDateTime="2026-06-30T15:15:44" Modification="delete" RevisionNumber="61" Status="inactive">
+		<StopPoint CreationDateTime="2009-07-01T00:00:00" ModificationDateTime="2026-12-03T10:42:43" Modification="delete" RevisionNumber="67" Status="inactive">
 			<AtcoCode>0100BRP90408</AtcoCode>
 			<NaptanCode>bstgtjd</NaptanCode>
 			<Descriptor>
@@ -16069,7 +16027,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2018-07-05T12:41:14" Modification="new" RevisionNumber="32" Status="active">
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-12-03T10:40:08" Modification="delete" RevisionNumber="69" Status="inactive">
 			<AtcoCode>0100BRP90388</AtcoCode>
 			<NaptanCode>bstgmwt</NaptanCode>
 			<Descriptor>
@@ -16106,7 +16064,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2018-07-05T12:36:21" Modification="new" RevisionNumber="32" Status="active">
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-12-03T10:40:30" Modification="delete" RevisionNumber="69" Status="inactive">
 			<AtcoCode>0100BRP90386</AtcoCode>
 			<NaptanCode>bstgpdw</NaptanCode>
 			<Descriptor>
@@ -16143,7 +16101,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-07-01T00:00:00" ModificationDateTime="2018-07-05T12:47:41" Modification="new" RevisionNumber="34" Status="active">
+		<StopPoint CreationDateTime="2009-07-01T00:00:00" ModificationDateTime="2026-12-03T10:39:52" Modification="delete" RevisionNumber="71" Status="inactive">
 			<AtcoCode>0100BRP90396</AtcoCode>
 			<NaptanCode>bstgmjm</NaptanCode>
 			<Descriptor>
@@ -16180,7 +16138,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2018-07-05T12:38:42" Modification="new" RevisionNumber="28" Status="active">
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2026-12-03T10:40:19" Modification="delete" RevisionNumber="65" Status="inactive">
 			<AtcoCode>0100BRP90387</AtcoCode>
 			<NaptanCode>bstgpam</NaptanCode>
 			<Descriptor>
@@ -25568,7 +25526,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7544967Z" ModificationDateTime="2026-11-11T22:41:56.7544967Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9633275Z" ModificationDateTime="2026-12-09T14:22:00.9633275Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25602,7 +25560,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7594961Z" ModificationDateTime="2026-11-11T22:41:56.7594961Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9633275Z" ModificationDateTime="2026-12-09T14:22:00.9633275Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25636,7 +25594,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7634931Z" ModificationDateTime="2026-11-11T22:41:56.7634931Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9633275Z" ModificationDateTime="2026-12-09T14:22:00.9633275Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25670,7 +25628,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7674952Z" ModificationDateTime="2026-11-11T22:41:56.7674952Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9789522Z" ModificationDateTime="2026-12-09T14:22:00.9789522Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25704,7 +25662,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7704954Z" ModificationDateTime="2026-11-11T22:41:56.7704954Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9789522Z" ModificationDateTime="2026-12-09T14:22:00.9789522Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25738,7 +25696,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7744977Z" ModificationDateTime="2026-11-11T22:41:56.7744977Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9789522Z" ModificationDateTime="2026-12-09T14:22:00.9789522Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25772,7 +25730,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7784925Z" ModificationDateTime="2026-11-11T22:41:56.7784925Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9789522Z" ModificationDateTime="2026-12-09T14:22:00.9789522Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25806,7 +25764,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7824959Z" ModificationDateTime="2026-11-11T22:41:56.7824959Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9789522Z" ModificationDateTime="2026-12-09T14:22:00.9789522Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25840,7 +25798,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7854884Z" ModificationDateTime="2026-11-11T22:41:56.7854884Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9945778Z" ModificationDateTime="2026-12-09T14:22:00.9945778Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25874,7 +25832,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7894888Z" ModificationDateTime="2026-11-11T22:41:56.7894888Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9945778Z" ModificationDateTime="2026-12-09T14:22:00.9945778Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25908,7 +25866,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7944887Z" ModificationDateTime="2026-11-11T22:41:56.7944887Z">010G0001</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9945778Z" ModificationDateTime="2026-12-09T14:22:00.9945778Z">010G0001</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25942,7 +25900,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8014969Z" ModificationDateTime="2026-11-11T22:41:56.8014969Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0102135Z" ModificationDateTime="2026-12-09T14:22:01.0102135Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -25976,7 +25934,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8054896Z" ModificationDateTime="2026-11-11T22:41:56.8054896Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0102135Z" ModificationDateTime="2026-12-09T14:22:01.0102135Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26010,7 +25968,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.809497Z" ModificationDateTime="2026-11-11T22:41:56.809497Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0102135Z" ModificationDateTime="2026-12-09T14:22:01.0102135Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26044,7 +26002,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8124883Z" ModificationDateTime="2026-11-11T22:41:56.8124883Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0102135Z" ModificationDateTime="2026-12-09T14:22:01.0102135Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26078,7 +26036,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8164967Z" ModificationDateTime="2026-11-11T22:41:56.8164967Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0102135Z" ModificationDateTime="2026-12-09T14:22:01.0102135Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26112,7 +26070,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8194961Z" ModificationDateTime="2026-11-11T22:41:56.8194961Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0258296Z" ModificationDateTime="2026-12-09T14:22:01.0258296Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26146,7 +26104,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.8234886Z" ModificationDateTime="2026-11-11T22:41:56.8234886Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0258296Z" ModificationDateTime="2026-12-09T14:22:01.0258296Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -26180,7 +26138,7 @@
 				</OffStreet>
 			</StopClassification>
 			<StopAreas>
-				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.827489Z" ModificationDateTime="2026-11-11T22:41:56.827489Z">010G0005</StopAreaRef>
+				<StopAreaRef Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:01.0258296Z" ModificationDateTime="2026-12-09T14:22:01.0258296Z">010G0005</StopAreaRef>
 			</StopAreas>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
@@ -34250,7 +34208,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:49:00" Modification="new" RevisionNumber="31" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:39:45" Modification="delete" RevisionNumber="67" Status="inactive">
 			<AtcoCode>0100BRA10786</AtcoCode>
 			<NaptanCode>bstgtwt</NaptanCode>
 			<Descriptor>
@@ -34287,7 +34245,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:49:15" Modification="new" RevisionNumber="41" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:40:05" Modification="delete" RevisionNumber="77" Status="inactive">
 			<AtcoCode>0100BRA10785</AtcoCode>
 			<NaptanCode>bstgtwg</NaptanCode>
 			<Descriptor>
@@ -34324,7 +34282,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:49:08" Modification="new" RevisionNumber="31" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:39:56" Modification="delete" RevisionNumber="67" Status="inactive">
 			<AtcoCode>0100BRA10784</AtcoCode>
 			<NaptanCode>bstgtwa</NaptanCode>
 			<Descriptor>
@@ -53146,154 +53104,6 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:21:46" Modification="new" RevisionNumber="21" Status="active">
-			<AtcoCode>010000011</AtcoCode>
-			<NaptanCode>bstpgmj</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Transport Hub</CommonName>
-				<Street xml:lang="en">Parrys Lane</Street>
-				<Indicator xml:lang="en">1</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035653</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>356672</Easting>
-						<Northing>175878</Northing>
-						<Longitude>-2.62531</Longitude>
-						<Latitude>51.48019</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>SW</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:22:10" Modification="new" RevisionNumber="21" Status="active">
-			<AtcoCode>010000013</AtcoCode>
-			<NaptanCode>bstpgmt</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Transport Hub</CommonName>
-				<Street xml:lang="en">Parry Lane</Street>
-				<Indicator xml:lang="en">3</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035653</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>356675</Easting>
-						<Northing>175919</Northing>
-						<Longitude>-2.62528</Longitude>
-						<Latitude>51.48056</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>NE</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:22:23" Modification="new" RevisionNumber="21" Status="active">
-			<AtcoCode>010000014</AtcoCode>
-			<NaptanCode>bstpgmw</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Transport Hub</CommonName>
-				<Street xml:lang="en">Parrys Lane</Street>
-				<Indicator xml:lang="en">4</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035653</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>356683</Easting>
-						<Northing>175911</Northing>
-						<Longitude>-2.62516</Longitude>
-						<Latitude>51.48049</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>NE</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
-		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:21:58" Modification="new" RevisionNumber="23" Status="active">
-			<AtcoCode>010000012</AtcoCode>
-			<NaptanCode>bstpgmp</NaptanCode>
-			<Descriptor>
-				<CommonName xml:lang="en">Transport Hub</CommonName>
-				<Street xml:lang="en">Parrys Lane</Street>
-				<Indicator xml:lang="en">2</Indicator>
-			</Descriptor>
-			<Place>
-				<NptgLocalityRef>E0035653</NptgLocalityRef>
-				<LocalityCentre>false</LocalityCentre>
-				<Location>
-					<Translation>
-						<GridType>UKOS</GridType>
-						<Easting>356685</Easting>
-						<Northing>175892</Northing>
-						<Longitude>-2.62513</Longitude>
-						<Latitude>51.48032</Latitude>
-					</Translation>
-				</Location>
-			</Place>
-			<StopClassification>
-				<StopType>BCT</StopType>
-				<OnStreet>
-					<Bus>
-						<BusStopType>MKD</BusStopType>
-						<TimingStatus>OTH</TimingStatus>
-						<MarkedPoint>
-							<Bearing>
-								<CompassPoint>SW</CompassPoint>
-							</Bearing>
-						</MarkedPoint>
-					</Bus>
-				</OnStreet>
-			</StopClassification>
-			<AdministrativeAreaRef>009</AdministrativeAreaRef>
-		</StopPoint>
 		<StopPoint CreationDateTime="2014-03-14T00:00:00" ModificationDateTime="2023-12-13T15:43:10" Modification="new" RevisionNumber="92" Status="active">
 			<AtcoCode>010000016</AtcoCode>
 			<NaptanCode>bstpgpd</NaptanCode>
@@ -54734,7 +54544,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:47:51" Modification="new" RevisionNumber="37" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:17:32" Modification="delete" RevisionNumber="69" Status="inactive">
 			<AtcoCode>0100BRP90404</AtcoCode>
 			<NaptanCode>bstgpgm</NaptanCode>
 			<Descriptor>
@@ -54771,7 +54581,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:47:43" Modification="new" RevisionNumber="38" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:17:01" Modification="delete" RevisionNumber="70" Status="inactive">
 			<AtcoCode>0100BRP90402</AtcoCode>
 			<NaptanCode>bstgpda</NaptanCode>
 			<Descriptor>
@@ -54808,7 +54618,7 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2020-07-21T10:47:34" Modification="new" RevisionNumber="40" Status="active">
+		<StopPoint CreationDateTime="2009-08-25T00:00:00" ModificationDateTime="2026-12-04T09:14:48" Modification="delete" RevisionNumber="72" Status="inactive">
 			<AtcoCode>0100BRP90399</AtcoCode>
 			<NaptanCode>bstgmwg</NaptanCode>
 			<Descriptor>
@@ -54845,11 +54655,12 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
-		<StopPoint CreationDateTime="2022-06-14T00:00:00" ModificationDateTime="2022-06-14T20:14:09" Modification="new" RevisionNumber="65" Status="active">
+		<StopPoint CreationDateTime="2022-06-14T00:00:00" ModificationDateTime="2026-12-04T09:17:57" Modification="delete" RevisionNumber="98" Status="inactive">
 			<AtcoCode>010000076</AtcoCode>
 			<NaptanCode>bstpjtw</NaptanCode>
 			<Descriptor>
 				<CommonName xml:lang="en">The Horsefair</CommonName>
+				<Street xml:lang="en">The Horsefair</Street>
 				<Indicator xml:lang="en">B20</Indicator>
 			</Descriptor>
 			<Place>
@@ -58761,6 +58572,154 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
+		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:21:46" Modification="new" RevisionNumber="21" Status="active">
+			<AtcoCode>010000011</AtcoCode>
+			<NaptanCode>bstpgmj</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Transport Hub</CommonName>
+				<Street xml:lang="en">Parrys Lane</Street>
+				<Indicator xml:lang="en">1</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035653</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>356672</Easting>
+						<Northing>175878</Northing>
+						<Longitude>-2.62531</Longitude>
+						<Latitude>51.48019</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>SW</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:22:10" Modification="new" RevisionNumber="21" Status="active">
+			<AtcoCode>010000013</AtcoCode>
+			<NaptanCode>bstpgmt</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Transport Hub</CommonName>
+				<Street xml:lang="en">Parry Lane</Street>
+				<Indicator xml:lang="en">3</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035653</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>356675</Easting>
+						<Northing>175919</Northing>
+						<Longitude>-2.62528</Longitude>
+						<Latitude>51.48056</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>NE</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:22:23" Modification="new" RevisionNumber="21" Status="active">
+			<AtcoCode>010000014</AtcoCode>
+			<NaptanCode>bstpgmw</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Transport Hub</CommonName>
+				<Street xml:lang="en">Parrys Lane</Street>
+				<Indicator xml:lang="en">4</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035653</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>356683</Easting>
+						<Northing>175911</Northing>
+						<Longitude>-2.62516</Longitude>
+						<Latitude>51.48049</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>NE</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2017-08-10T00:00:00" ModificationDateTime="2017-08-10T12:21:58" Modification="new" RevisionNumber="23" Status="active">
+			<AtcoCode>010000012</AtcoCode>
+			<NaptanCode>bstpgmp</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Transport Hub</CommonName>
+				<Street xml:lang="en">Parrys Lane</Street>
+				<Indicator xml:lang="en">2</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035653</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>356685</Easting>
+						<Northing>175892</Northing>
+						<Longitude>-2.62513</Longitude>
+						<Latitude>51.48032</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>SW</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
 		<StopPoint CreationDateTime="2003-06-12T00:00:00" ModificationDateTime="2021-08-18T15:26:18" Modification="new" RevisionNumber="22" Status="active">
 			<AtcoCode>0100BRP90197</AtcoCode>
 			<NaptanCode>bstmwmg</NaptanCode>
@@ -61869,20 +61828,94 @@
 			</StopClassification>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 		</StopPoint>
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2017-10-03T13:41:39" Modification="new" RevisionNumber="14" Status="active">
+			<AtcoCode>0100BRP90100</AtcoCode>
+			<NaptanCode>bstjmjw</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Narroways Road</CommonName>
+				<Street xml:lang="en">Glenfrome Road</Street>
+				<Indicator xml:lang="en">SW-bound</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035600</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>360458</Easting>
+						<Northing>174994</Northing>
+						<Longitude>-2.5707</Longitude>
+						<Latitude>51.47252</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>SW</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
+		<StopPoint CreationDateTime="2009-02-05T00:00:00" ModificationDateTime="2017-10-03T13:42:07" Modification="new" RevisionNumber="14" Status="active">
+			<AtcoCode>0100BRP90098</AtcoCode>
+			<NaptanCode>bstjmjp</NaptanCode>
+			<Descriptor>
+				<CommonName xml:lang="en">Narroways Road</CommonName>
+				<Street xml:lang="en">Glenfrome Road</Street>
+				<Indicator xml:lang="en">NE-bound</Indicator>
+			</Descriptor>
+			<Place>
+				<NptgLocalityRef>E0035600</NptgLocalityRef>
+				<LocalityCentre>false</LocalityCentre>
+				<Location>
+					<Translation>
+						<GridType>UKOS</GridType>
+						<Easting>360452</Easting>
+						<Northing>175006</Northing>
+						<Longitude>-2.57079</Longitude>
+						<Latitude>51.47263</Latitude>
+					</Translation>
+				</Location>
+			</Place>
+			<StopClassification>
+				<StopType>BCT</StopType>
+				<OnStreet>
+					<Bus>
+						<BusStopType>MKD</BusStopType>
+						<TimingStatus>OTH</TimingStatus>
+						<MarkedPoint>
+							<Bearing>
+								<CompassPoint>NE</CompassPoint>
+							</Bearing>
+						</MarkedPoint>
+					</Bus>
+				</OnStreet>
+			</StopClassification>
+			<AdministrativeAreaRef>009</AdministrativeAreaRef>
+		</StopPoint>
 	</StopPoints>
 	<StopAreas>
-		<StopArea CreationDateTime="2020-11-26T00:00:00" ModificationDateTime="2026-04-16T15:32:35" Modification="new" RevisionNumber="389" Status="active">
+		<StopArea CreationDateTime="2026-04-22T00:00:00" ModificationDateTime="2026-09-08T18:32:44" Modification="new" RevisionNumber="282" Status="active">
 			<StopAreaCode>010G0002</StopAreaCode>
-			<Name xml:lang="en">Temple Meads Station</Name>
+			<Name xml:lang="en">Temple Quarter Campus</Name>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
 			<StopAreaType>GBCS</StopAreaType>
 			<Location>
 				<Translation>
 					<GridType>UKOS</GridType>
-					<Easting>359444</Easting>
-					<Northing>172498</Northing>
-					<Longitude>-2.58501</Longitude>
-					<Latitude>51.45001</Latitude>
+					<Easting>359953</Easting>
+					<Northing>172314</Northing>
+					<Longitude>-2.57766</Longitude>
+					<Latitude>51.44839</Latitude>
 				</Translation>
 			</Location>
 		</StopArea>
@@ -61916,7 +61949,7 @@
 				</Translation>
 			</Location>
 		</StopArea>
-		<StopArea Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7344958Z" ModificationDateTime="2025-02-07T10:08:36">
+		<StopArea Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9477023Z" ModificationDateTime="2025-02-07T10:08:36">
 			<StopAreaCode>010G0001</StopAreaCode>
 			<Name xml:lang="en">Bristol Bus Station</Name>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
@@ -61931,7 +61964,7 @@
 				</Translation>
 			</Location>
 		</StopArea>
-		<StopArea Modification="new" Status="active" CreationDateTime="2026-11-11T22:41:56.7944887Z" ModificationDateTime="2025-02-07T10:08:37">
+		<StopArea Modification="new" Status="active" CreationDateTime="2026-12-09T14:22:00.9945778Z" ModificationDateTime="2025-02-07T10:08:37">
 			<StopAreaCode>010G0005</StopAreaCode>
 			<Name xml:lang="en">Bristol Bus Station</Name>
 			<AdministrativeAreaRef>009</AdministrativeAreaRef>
