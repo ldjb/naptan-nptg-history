@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-11-24T11:33:58" ModificationDateTime="2026-11-24T11:33:58" Modification="revise" RevisionNumber="1" FileName="523.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-10T11:52:58" ModificationDateTime="2026-12-10T11:52:58" Modification="revise" RevisionNumber="1" FileName="523.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2014-03-04T14:06:20" ModificationDateTime="2025-07-10T08:44:26" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>5230ABRYSTH0</AtcoCode>
@@ -4132,23 +4132,24 @@
       <AtcoCode>5230AWD71048</AtcoCode>
       <NaptanCode>cejdapd</NaptanCode>
       <Descriptor>
-        <CommonName>New Cross Turn</CommonName>
+        <CommonName xml:lang="cy">New Cross Turn</CommonName>
         <Street>B4340</Street>
         <Indicator>before</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:30">
-          <CommonName xml:lang="CY">Tro New Cross</CommonName>
+          <CommonName xml:lang="cy">Tro New Cross</CommonName>
+          <Street>B4340</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054130</NptgLocalityRef>
+        <NptgLocalityRef>E0036423</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>263936</Easting>
-            <Northing>275720</Northing>
+            <Easting>263935</Easting>
+            <Northing>275721</Northing>
             <Longitude>-3.999645515</Longitude>
             <Latitude>52.362605846</Latitude>
           </Translation>
@@ -5905,7 +5906,7 @@
       <NaptanCode>cejadtj</NaptanCode>
       <Descriptor>
         <CommonName xml:lang="cy">Aberystwyth University</CommonName>
-        <ShortCommonName>University Campus</ShortCommonName>
+        <ShortCommonName>University</ShortCommonName>
         <Landmark>Aberystwyth University</Landmark>
         <Street>Grounds</Street>
         <Indicator>in</Indicator>
@@ -5913,7 +5914,8 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:17">
           <CommonName xml:lang="cy">Prifysgol Aberystwyth</CommonName>
-          <Street>Prifysgol Aberystwyth</Street>
+          <ShortCommonName>Prifysgol</ShortCommonName>
+          <Street>Grounds</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
@@ -6045,8 +6047,8 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>259598</Easting>
-            <Northing>281984</Northing>
+            <Easting>259597</Easting>
+            <Northing>281986</Northing>
             <Longitude>-4.065937127</Longitude>
             <Latitude>52.417790029</Latitude>
           </Translation>
@@ -6268,15 +6270,17 @@
       <AtcoCode>5230AWD71092</AtcoCode>
       <NaptanCode>cejadwd</NaptanCode>
       <Descriptor>
-        <CommonName>Aberystwyth Bus Station Stand 2</CommonName>
-        <ShortCommonName>Aberystwyth Station</ShortCommonName>
+        <CommonName xml:lang="cy">Aberystwyth Bus Station Stand 2</CommonName>
+        <ShortCommonName>Station</ShortCommonName>
         <Landmark>Aberystwyth Bus Station</Landmark>
         <Street>Alexandra Road</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:56">
-          <CommonName xml:lang="CY">Gorsaf Bws Aberystwyth 2</CommonName>
+          <CommonName xml:lang="cy">Gorsaf Bws Aberystwyth 2</CommonName>
+          <ShortCommonName>Gorsaf</ShortCommonName>
+          <Street>Alexandra Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
@@ -8026,23 +8030,24 @@
       <AtcoCode>5230AWD71628</AtcoCode>
       <NaptanCode>cejawmd</NaptanCode>
       <Descriptor>
-        <CommonName>Cornel Ofan Turn</CommonName>
+        <CommonName xml:lang="cy">Cornel Ofan Turn</CommonName>
         <Street>B4576</Street>
         <Indicator>before</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:29">
-          <CommonName xml:lang="CY">Tro Cornal Ofan</CommonName>
+          <CommonName xml:lang="cy">Tro Cornal Ofan</CommonName>
+          <Street>B4576</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075499</NptgLocalityRef>
+        <NptgLocalityRef>E0054127</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>258736</Easting>
-            <Northing>272838</Northing>
+            <Easting>258735</Easting>
+            <Northing>272839</Northing>
             <Longitude>-4.074747321</Longitude>
             <Latitude>52.33539607</Latitude>
           </Translation>
@@ -8624,25 +8629,27 @@
       <AtcoCode>5230AWD71643</AtcoCode>
       <NaptanCode>cejagdj</NaptanCode>
       <Descriptor>
-        <CommonName>Penuwch Primary School</CommonName>
-        <ShortCommonName>Penuwch Primary</ShortCommonName>
+        <CommonName xml:lang="cy">Penuwch Primary School</CommonName>
+        <ShortCommonName>Primary School</ShortCommonName>
         <Landmark>Penuwch Primary School</Landmark>
         <Street>B4577</Street>
         <Indicator>before</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:37">
-          <CommonName xml:lang="CY">Ysgol Gynradd Penuwch</CommonName>
+          <CommonName xml:lang="cy">Ysgol Gynradd Penuwch</CommonName>
+          <ShortCommonName>Ysgol Gynradd</ShortCommonName>
+          <Street>B4577</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036266</NptgLocalityRef>
+        <NptgLocalityRef>E0036462</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>259243</Easting>
-            <Northing>262816</Northing>
+            <Easting>259242</Easting>
+            <Northing>262817</Northing>
             <Longitude>-4.06312204</Longitude>
             <Latitude>52.245482224</Latitude>
           </Translation>
@@ -8843,14 +8850,15 @@
       <AtcoCode>5230AWD71648</AtcoCode>
       <NaptanCode>cejdjpt</NaptanCode>
       <Descriptor>
-        <CommonName>Post Office</CommonName>
+        <CommonName xml:lang="cy">Post Office</CommonName>
         <Landmark>Penllwyn Post Office</Landmark>
         <Street>A44</Street>
         <Indicator>opp Post Box</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:23">
-          <CommonName xml:lang="CY">Swyddfa bost</CommonName>
+          <CommonName xml:lang="cy">Swyddfa'r Post</CommonName>
+          <Street>A44</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
@@ -8963,8 +8971,8 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>265193</Easting>
-            <Northing>280354</Northing>
+            <Easting>265192</Easting>
+            <Northing>280355</Northing>
             <Longitude>-3.983062339</Longitude>
             <Latitude>52.404553051</Latitude>
           </Translation>
@@ -18297,23 +18305,24 @@
       <AtcoCode>5230CGX16273</AtcoCode>
       <NaptanCode>cejadwg</NaptanCode>
       <Descriptor>
-        <CommonName>Blaenant</CommonName>
+        <CommonName xml:lang="cy">Blaenant</CommonName>
         <Street>B4571</Street>
         <Indicator>nr</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:32">
-          <CommonName xml:lang="CY">Blaenant</CommonName>
+          <CommonName xml:lang="cy">Blaenant</CommonName>
+          <Street>B4571</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036259</NptgLocalityRef>
+        <NptgLocalityRef>E0036288</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>232166</Easting>
-            <Northing>242560</Northing>
+            <Easting>232164</Easting>
+            <Northing>242562</Northing>
             <Longitude>-4.449360463</Longitude>
             <Latitude>52.055948525</Latitude>
           </Translation>
@@ -23051,23 +23060,24 @@
       <AtcoCode>5230CGX16415</AtcoCode>
       <NaptanCode>cejdapg</NaptanCode>
       <Descriptor>
-        <CommonName>New Cross Turn</CommonName>
+        <CommonName xml:lang="cy">New Cross Turn</CommonName>
         <Street>B4340</Street>
         <Indicator>after</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:30">
-          <CommonName xml:lang="CY">Tro New Cross</CommonName>
+          <CommonName xml:lang="cy">Tro New Cross</CommonName>
+          <Street>B4340</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054130</NptgLocalityRef>
+        <NptgLocalityRef>E0036423</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>263924</Easting>
-            <Northing>275724</Northing>
+            <Easting>263923</Easting>
+            <Northing>275725</Northing>
             <Longitude>-3.999823257</Longitude>
             <Latitude>52.362638805</Latitude>
           </Translation>
@@ -23310,23 +23320,24 @@
       <AtcoCode>5230CGX16425</AtcoCode>
       <NaptanCode>cejdpmg</NaptanCode>
       <Descriptor>
-        <CommonName>Pont Creuddyn</CommonName>
+        <CommonName xml:lang="cy">Pont Creuddyn</CommonName>
         <Street>A482</Street>
         <Indicator>after</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:15">
-          <CommonName xml:lang="CY">Pont Creuddyn</CommonName>
+          <CommonName xml:lang="cy">Pont Creuddyn</CommonName>
+          <Street>A482</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075537</NptgLocalityRef>
+        <NptgLocalityRef>E0036504</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>255121</Easting>
-            <Northing>252566</Northing>
+            <Easting>255120</Easting>
+            <Northing>252568</Northing>
             <Longitude>-4.11906923</Longitude>
             <Latitude>52.152330073</Latitude>
           </Translation>
@@ -24680,23 +24691,24 @@
       <AtcoCode>5230CGX16464</AtcoCode>
       <NaptanCode>cejawma</NaptanCode>
       <Descriptor>
-        <CommonName>Cornal Ofan Turn</CommonName>
+        <CommonName xml:lang="cy">Cornal Ofan Turn</CommonName>
         <Street>B4576</Street>
         <Indicator>after</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:29">
-          <CommonName xml:lang="CY">Tro Cornal Ofan</CommonName>
+          <CommonName xml:lang="cy">Tro Cornal Ofan</CommonName>
+          <Street>B4576</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075499</NptgLocalityRef>
+        <NptgLocalityRef>E0054127</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>258729</Easting>
-            <Northing>272837</Northing>
+            <Easting>258728</Easting>
+            <Northing>272838</Northing>
             <Longitude>-4.074849568</Longitude>
             <Latitude>52.335385282</Latitude>
           </Translation>
@@ -24852,25 +24864,27 @@
       <NaptanCode>cejdpgd</NaptanCode>
       <PlateCode>N/A</PlateCode>
       <Descriptor>
-        <CommonName>Cross Inn Post Office Q</CommonName>
-        <ShortCommonName>Cross Inn Post Office Q</ShortCommonName>
+        <CommonName xml:lang="cy">Cross Inn Post Office Q</CommonName>
+        <ShortCommonName>Post Office Q</ShortCommonName>
         <Landmark>Rhos-yr-Hafod PH</Landmark>
         <Street>B4577</Street>
         <Indicator>not in use</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:26">
-          <CommonName xml:lang="CY">Swyddfa bost Cross Inn</CommonName>
+          <CommonName xml:lang="cy">Swyddfa'r Post Cross Inn</CommonName>
+          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
+          <Street>B4577</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036481</NptgLocalityRef>
+        <NptgLocalityRef>E0036420</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>254396</Easting>
-            <Northing>264128</Northing>
+            <Easting>254395</Easting>
+            <Northing>264129</Northing>
             <Longitude>-4.13463216</Longitude>
             <Latitude>52.256007986</Latitude>
           </Translation>
@@ -26470,7 +26484,7 @@
       <AtcoCode>5230CGX16529</AtcoCode>
       <NaptanCode>cejdwmd</NaptanCode>
       <Descriptor>
-        <CommonName>Temple Farm</CommonName>
+        <CommonName xml:lang="cy">Temple Farm</CommonName>
         <ShortCommonName>St John`s Church</ShortCommonName>
         <Landmark>St John`s Church</Landmark>
         <Street>A4120</Street>
@@ -26478,17 +26492,19 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:52">
-          <CommonName xml:lang="CY">Fferm Temple</CommonName>
+          <CommonName xml:lang="cy">Fferm Temple</CommonName>
+          <ShortCommonName>St John`s Church</ShortCommonName>
+          <Street>A4120</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036335</NptgLocalityRef>
+        <NptgLocalityRef>E0036526</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>275315</Easting>
-            <Northing>279063</Northing>
+            <Easting>275313</Easting>
+            <Northing>279064</Northing>
             <Longitude>-3.833887271</Longitude>
             <Latitude>52.39535383</Latitude>
           </Translation>
@@ -30690,23 +30706,26 @@
       <AtcoCode>5230WDB22916</AtcoCode>
       <NaptanCode>cejgatd</NaptanCode>
       <Descriptor>
-        <CommonName>Mwnt Beach Car Park</CommonName>
+        <CommonName xml:lang="cy">Mwnt Beach Car Park</CommonName>
+        <ShortCommonName>Car Park</ShortCommonName>
         <Street>Mwnt Beach Road</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:05">
-          <CommonName xml:lang="CY">Maes Parcio Traeth Mwnt</CommonName>
+          <CommonName xml:lang="cy">Maes Parcio Traeth Mwnt</CommonName>
+          <ShortCommonName>Maes Parcio</ShortCommonName>
+          <Street>Mwnt Beach Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036381</NptgLocalityRef>
+        <NptgLocalityRef>E0054147</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>219482</Easting>
-            <Northing>251875</Northing>
+            <Easting>219480</Easting>
+            <Northing>251877</Northing>
             <Longitude>-4.639097616</Longitude>
             <Latitude>52.135620901</Latitude>
           </Translation>
@@ -30783,23 +30802,26 @@
       <AtcoCode>5230WDB22918</AtcoCode>
       <NaptanCode>cejgatj</NaptanCode>
       <Descriptor>
-        <CommonName>Cwmtudu Car Park</CommonName>
+        <CommonName xml:lang="cy">Cwmtudu Car Park</CommonName>
+        <ShortCommonName>Car Park</ShortCommonName>
         <Street>Main Road</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:05">
-          <CommonName xml:lang="CY">Maes Parcio Cwmtudu</CommonName>
+          <CommonName xml:lang="cy">Maes Parcio Cwmtudu</CommonName>
+          <ShortCommonName>Maes Parcio</ShortCommonName>
+          <Street>Main Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054139</NptgLocalityRef>
+        <NptgLocalityRef>E0036419</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>235577</Easting>
-            <Northing>257467</Northing>
+            <Easting>235575</Easting>
+            <Northing>257468</Northing>
             <Longitude>-4.40686273</Longitude>
             <Latitude>52.190869891</Latitude>
           </Translation>
@@ -31361,7 +31383,7 @@
       <AtcoCode>5230WDB23424</AtcoCode>
       <NaptanCode>cejgdam</NaptanCode>
       <Descriptor>
-        <CommonName>Temple Farm</CommonName>
+        <CommonName xml:lang="cy">Temple Farm</CommonName>
         <ShortCommonName>St John`s Church</ShortCommonName>
         <Landmark>St John`s Church</Landmark>
         <Street>A4120</Street>
@@ -31369,17 +31391,19 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:52">
-          <CommonName xml:lang="CY">Fferm Temple</CommonName>
+          <CommonName xml:lang="cy">Fferm Temple</CommonName>
+          <ShortCommonName>St John`s Church</ShortCommonName>
+          <Street>A4120</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036335</NptgLocalityRef>
+        <NptgLocalityRef>E0036526</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>275325</Easting>
-            <Northing>279063</Northing>
+            <Easting>275323</Easting>
+            <Northing>279064</Northing>
             <Longitude>-3.833740383</Longitude>
             <Latitude>52.395356109</Latitude>
           </Translation>
@@ -35308,23 +35332,24 @@
       <AtcoCode>5230WDB48212</AtcoCode>
       <NaptanCode>cejgjta</NaptanCode>
       <Descriptor>
-        <CommonName>Berthrys Village</CommonName>
+        <CommonName xml:lang="cy">Berthrys Village</CommonName>
         <Street>Grounds</Street>
         <Indicator>not in use</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:13">
-          <CommonName xml:lang="CY">Pentref Berthrys</CommonName>
+          <CommonName xml:lang="cy">Pentref Berthrys</CommonName>
+          <Street>Grounds</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054132</NptgLocalityRef>
+        <NptgLocalityRef>E0036272</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>256453</Easting>
-            <Northing>274203</Northing>
+            <Easting>256452</Easting>
+            <Northing>274204</Northing>
             <Longitude>-4.108814663</Longitude>
             <Latitude>52.347066721</Latitude>
           </Translation>
@@ -37932,18 +37957,19 @@
       <AtcoCode>5230WDB48326</AtcoCode>
       <NaptanCode>cejgmwj</NaptanCode>
       <Descriptor>
-        <CommonName>George Borrow Hotel</CommonName>
+        <CommonName xml:lang="cy">George Borrow Hotel</CommonName>
         <Landmark>George Borrow Hotel</Landmark>
         <Street>A44</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:55">
-          <CommonName xml:lang="CY">George Borrow Hotel</CommonName>
+          <CommonName xml:lang="cy">George Borrow Hotel</CommonName>
+          <Street>A44</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075530</NptgLocalityRef>
+        <NptgLocalityRef>E0036272</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2014-01-14T06:01:09" ModificationDateTime="2014-01-14T06:01:09" RevisionNumber="0">E0036527</NptgLocalityRef>
           <NptgLocalityRef CreationDateTime="2014-01-14T06:01:09" ModificationDateTime="2014-01-14T06:01:09" RevisionNumber="0">E0036344</NptgLocalityRef>
@@ -38009,8 +38035,8 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>274663</Easting>
-            <Northing>280566</Northing>
+            <Easting>274661</Easting>
+            <Northing>280567</Northing>
             <Longitude>-3.844027481</Longitude>
             <Latitude>52.408710297</Latitude>
           </Translation>
@@ -38036,18 +38062,19 @@
       <AtcoCode>5230WDB48327</AtcoCode>
       <NaptanCode>cejgmwm</NaptanCode>
       <Descriptor>
-        <CommonName>George Borrow Hotel</CommonName>
+        <CommonName xml:lang="cy">George Borrow Hotel</CommonName>
         <Landmark>George Borrow Hotel</Landmark>
         <Street>A44</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:06:55">
-          <CommonName xml:lang="CY">George Borrow Hotel</CommonName>
+          <CommonName xml:lang="cy">George Borrow Hotel</CommonName>
+          <Street>A44</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075530</NptgLocalityRef>
+        <NptgLocalityRef>E0036272</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2014-01-14T06:01:09" ModificationDateTime="2014-01-14T06:01:09" RevisionNumber="0">E0040985</NptgLocalityRef>
           <NptgLocalityRef CreationDateTime="2014-01-14T06:01:09" ModificationDateTime="2014-01-14T06:01:09" RevisionNumber="0">E0036367</NptgLocalityRef>
@@ -38113,8 +38140,8 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>274655</Easting>
-            <Northing>280568</Northing>
+            <Easting>274653</Easting>
+            <Northing>280569</Northing>
             <Longitude>-3.844145776</Longitude>
             <Latitude>52.408726435</Latitude>
           </Translation>
@@ -39785,18 +39812,21 @@
       <AtcoCode>5230WDB48364</AtcoCode>
       <NaptanCode>cejgpma</NaptanCode>
       <Descriptor>
-        <CommonName>Llanerchaeron South</CommonName>
+        <CommonName xml:lang="cy">Llanerchaeron South</CommonName>
+        <ShortCommonName>Llanerchaeron</ShortCommonName>
         <Landmark>junction</Landmark>
         <Street>A482</Street>
         <Indicator>junct</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T16:07:03">
-          <CommonName xml:lang="CY">Llanerchaeron</CommonName>
+          <CommonName xml:lang="cy">De Llanerchaeron</CommonName>
+          <ShortCommonName>Llanerchaeron</ShortCommonName>
+          <Street>A482</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054101</NptgLocalityRef>
+        <NptgLocalityRef>E0054109</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -40635,7 +40665,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036502</NptgLocalityRef>
+        <NptgLocalityRef>N0075464</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -40685,7 +40715,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0036280</NptgLocalityRef>
+        <NptgLocalityRef>N0075464</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -40926,6 +40956,47 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>013</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-10T10:19:19" ModificationDateTime="2026-12-10T10:22:06" Modification="new" Status="active">
+      <AtcoCode>5230WDB48388</AtcoCode>
+      <NaptanCode>cejgtdg</NaptanCode>
+      <Descriptor>
+        <CommonName xml:lang="cy">Aberystwyth Hugh Owen Library</CommonName>
+        <Street>Grounds</Street>
+      </Descriptor>
+      <AlternativeDescriptors>
+        <Descriptor CreationDateTime="2026-12-10T10:19:20">
+          <CommonName xml:lang="cy">Llyfrgell Hugh Owen Aberystwyth</CommonName>
+          <Street>Grounds</Street>
+        </Descriptor>
+      </AlternativeDescriptors>
+      <Place>
+        <NptgLocalityRef>E0054103</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <Easting>259679</Easting>
+            <Northing>281880</Northing>
+            <Longitude>-4.064694</Longitude>
+            <Latitude>52.416861</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
