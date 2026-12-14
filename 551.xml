@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-10-29T14:09:02" ModificationDateTime="2026-10-29T14:09:02" Modification="revise" RevisionNumber="1" FileName="551.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-14T15:35:34" ModificationDateTime="2026-12-14T15:35:34" Modification="revise" RevisionNumber="1" FileName="551.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2000-01-01T00:00:00" ModificationDateTime="2025-06-17T13:01:32" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>5510ANZ12854</AtcoCode>
@@ -8721,7 +8721,7 @@
       <AtcoCode>5510AWA12738</AtcoCode>
       <NaptanCode>breatgp</NaptanCode>
       <Descriptor>
-        <CommonName>Police Headquarters</CommonName>
+        <CommonName xml:lang="cy">Police Headquarters</CommonName>
         <Landmark>South Wales Police HQ</Landmark>
         <Street>Cowbridge Road</Street>
         <Crossing>St James` Rise</Crossing>
@@ -8729,12 +8729,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:52:55">
-          <CommonName xml:lang="CY">Pencadlys yr Heddlu</CommonName>
+          <CommonName xml:lang="cy">Pencadlys yr Heddlu</CommonName>
           <Street>Cowbridge Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035513</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -24360,7 +24360,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>E0035487</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2018-10-17T16:16:17" ModificationDateTime="2018-10-17T16:16:17" Modification="new">E0053952</NptgLocalityRef>
         </MainNptgLocalities>
@@ -25045,7 +25045,7 @@
       <AtcoCode>5510AWA13112</AtcoCode>
       <NaptanCode>bregjmd</NaptanCode>
       <Descriptor>
-        <CommonName>Princess of Wales Hospital</CommonName>
+        <CommonName xml:lang="cy">Princess of Wales Hospital</CommonName>
         <ShortCommonName>Princess of Wales</ShortCommonName>
         <Landmark>Princess of Wales Hospital</Landmark>
         <Street>Coity Road</Street>
@@ -25054,12 +25054,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:53:08">
-          <CommonName xml:lang="CY">Ysbyty Tywysoges Cymru</CommonName>
+          <CommonName xml:lang="cy">Ysbyty Tywysoges Cymru</CommonName>
           <Street>Coity Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>E0035470</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -27342,7 +27342,7 @@
       <AtcoCode>5510AWA13157</AtcoCode>
       <NaptanCode>breagjp</NaptanCode>
       <Descriptor>
-        <CommonName>Police Headquarters</CommonName>
+        <CommonName xml:lang="cy">Police Headquarters</CommonName>
         <Landmark>South Wales Police HQ</Landmark>
         <Street>Cowbridge Road</Street>
         <Crossing>St James` Rise</Crossing>
@@ -27350,12 +27350,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:52:55">
-          <CommonName xml:lang="CY">Pencadlys yr Heddlu</CommonName>
+          <CommonName xml:lang="cy">Pencadlys yr Heddlu</CommonName>
           <Street>Cowbridge Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035513</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2018-10-18T12:44:11" ModificationDateTime="2018-10-18T12:44:11" Modification="new">E0053952</NptgLocalityRef>
         </MainNptgLocalities>
@@ -42923,13 +42923,13 @@
       <AtcoCode>5510WDB47590</AtcoCode>
       <NaptanCode>brejtwg</NaptanCode>
       <Descriptor>
-        <CommonName>Pen y fai</CommonName>
+        <CommonName xml:lang="cy">Pen y fai</CommonName>
         <Street>Bridgend Road</Street>
         <Indicator>at</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:52:54">
-          <CommonName xml:lang="CY">Pen y fai</CommonName>
+          <CommonName xml:lang="cy">Pen y fai</CommonName>
           <Street>Bridgend Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -44995,17 +44995,18 @@
       <AtcoCode>5510WDB47638</AtcoCode>
       <NaptanCode>bremadj</NaptanCode>
       <Descriptor>
-        <CommonName>Gate Road</CommonName>
+        <CommonName xml:lang="cy">Gate Road</CommonName>
         <Street>Kingsway</Street>
+        <Indicator>before</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-08-20T12:15:39">
-          <CommonName xml:lang="EN">Gate Road</CommonName>
+          <CommonName xml:lang="cy">Gate Road</CommonName>
           <Street>Kingsway</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45045,17 +45046,18 @@
       <AtcoCode>5510WDB47639</AtcoCode>
       <NaptanCode>bremadm</NaptanCode>
       <Descriptor>
-        <CommonName>Bridgend Ind Est</CommonName>
+        <CommonName xml:lang="cy">Bridgend Ind Est</CommonName>
         <Street>Kingsway</Street>
+        <Indicator>in</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:53:11">
-          <CommonName xml:lang="CY">Ystad Penybont</CommonName>
+          <CommonName xml:lang="cy">Ystad Penybont</CommonName>
           <Street>Kingsway</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45095,17 +45097,18 @@
       <AtcoCode>5510WDB47640</AtcoCode>
       <NaptanCode>bremadp</NaptanCode>
       <Descriptor>
-        <CommonName>Sony Gate</CommonName>
+        <CommonName xml:lang="cy">Sony Gate</CommonName>
         <Street>Kingsway</Street>
+        <Indicator>at</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:52:37">
-          <CommonName xml:lang="CY">Gat Sony</CommonName>
+          <CommonName xml:lang="cy">Gat Sony</CommonName>
           <Street>Kingsway</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45145,17 +45148,17 @@
       <AtcoCode>5510WDB47641</AtcoCode>
       <NaptanCode>bremadt</NaptanCode>
       <Descriptor>
-        <CommonName>Sony Gate</CommonName>
+        <CommonName xml:lang="cy">Sony Gate</CommonName>
         <Street>Kingsway</Street>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:52:37">
-          <CommonName xml:lang="CY">Gat Sony</CommonName>
+          <CommonName xml:lang="cy">Gat Sony</CommonName>
           <Street>Kingsway</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45238,17 +45241,17 @@
       <AtcoCode>5510WDB47643</AtcoCode>
       <NaptanCode>bremaga</NaptanCode>
       <Descriptor>
-        <CommonName>Bridgend Ind Est</CommonName>
+        <CommonName xml:lang="cy">Bridgend Ind Est</CommonName>
         <Street>Western Avenue</Street>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:53:11">
-          <CommonName xml:lang="CY">Ystad Penybont</CommonName>
+          <CommonName xml:lang="cy">Ystad Penybont</CommonName>
           <Street>Western Avenue</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45288,17 +45291,18 @@
       <AtcoCode>5510WDB47644</AtcoCode>
       <NaptanCode>bremagd</NaptanCode>
       <Descriptor>
-        <CommonName>Lansing Linde</CommonName>
+        <CommonName xml:lang="cy">Lansing Linde</CommonName>
         <Street>Western Avenue</Street>
+        <Indicator>o/s Children's Nursery</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-08-20T12:35:26">
-          <CommonName xml:lang="EN">Lansing Linde</CommonName>
+          <CommonName xml:lang="cy">Lansing Linde</CommonName>
           <Street>Western Avenue</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081070</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -45516,7 +45520,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053952</NptgLocalityRef>
+        <NptgLocalityRef>N0081074</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>

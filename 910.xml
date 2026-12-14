@@ -154522,7 +154522,7 @@
       </StopAreas>
       <AdministrativeAreaRef>110</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2010-06-07T11:40:00" ModificationDateTime="2010-06-07T11:42:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2010-06-07T11:40:00" ModificationDateTime="2026-12-14T11:00:00" Modification="revise" RevisionNumber="3" Status="inactive">
       <AtcoCode>9100NEWXGEL</AtcoCode>
       <Descriptor>
         <CommonName>New Cross Gate ELL Rail Station</CommonName>
@@ -154546,7 +154546,7 @@
         <OffStreet>
           <Rail>
             <AccessArea />
-            <AnnotatedRailRef CreationDateTime="2010-06-07T18:22:28" ModificationDateTime="2010-06-07T18:22:28" Modification="new" RevisionNumber="0">
+            <AnnotatedRailRef CreationDateTime="2010-06-07T18:22:28" ModificationDateTime="2026-12-14T11:00:00" Modification="revise" RevisionNumber="1">
               <TiplocRef>NEWXGEL</TiplocRef>
               <CrsRef>NXG</CrsRef>
               <StationName>New Cross Gate ELL Rail Station</StationName>
@@ -154560,7 +154560,7 @@
         </OffStreet>
       </StopClassification>
       <StopAreas>
-        <StopAreaRef CreationDateTime="2010-06-07T11:42:00" ModificationDateTime="2010-06-07T11:42:00" Modification="new" RevisionNumber="0" Status="active">910GNEWXGEL</StopAreaRef>
+        <StopAreaRef CreationDateTime="2010-06-07T11:42:00" ModificationDateTime="2026-12-14T11:00:00" Modification="revise" RevisionNumber="2" Status="inactive">910GNEWXGEL</StopAreaRef>
       </StopAreas>
       <AdministrativeAreaRef>110</AdministrativeAreaRef>
     </StopPoint>
@@ -158107,7 +158107,7 @@
       </StopAreas>
       <AdministrativeAreaRef>110</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2010-06-07T11:40:00" ModificationDateTime="2010-06-07T11:41:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2010-06-07T11:40:00" ModificationDateTime="2026-12-14T11:00:00" Modification="revise" RevisionNumber="2" Status="inactive">
       <AtcoCode>9100NWCRELL</AtcoCode>
       <Descriptor>
         <CommonName>New Cross ELL Rail Station</CommonName>
@@ -252203,6 +252203,48 @@
       </StopAreas>
       <AdministrativeAreaRef>110</AdministrativeAreaRef>
     </StopPoint>
+	    <StopPoint CreationDateTime="2026-12-14T11:00:00" ModificationDateTime="2026-12-14T11:00:00" Modification="new" RevisionNumber="0" Status="active">
+      <AtcoCode>9100BUTETWN</AtcoCode>
+      <Descriptor>
+        <CommonName>Butetown Rail Station</CommonName>
+        <Street>Lloyd George Ave</Street>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0053997</NptgLocalityRef>
+        <LocalityCentre>1</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>318787</Easting>
+            <Northing>175547</Northing>
+            <Longitude>-3.170684</Longitude>
+            <Latitude>51.473040</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>RLY</StopType>
+        <OffStreet>
+          <Rail>
+            <AccessArea />
+            <AnnotatedRailRef CreationDateTime="2026-12-14T11:00:00" ModificationDateTime="2026-12-14T11:00:00" Modification="new" RevisionNumber="0">
+              <TiplocRef>BUTETWN</TiplocRef>
+              <CrsRef>BUN</CrsRef>
+              <StationName>Butetown Rail Station</StationName>
+              <Location>
+                <GridType>UKOS</GridType>
+                <Easting>318787</Easting>
+                <Northing>175547</Northing>
+              </Location>
+            </AnnotatedRailRef>
+          </Rail>
+        </OffStreet>
+      </StopClassification>
+      <StopAreas>
+        <StopAreaRef CreationDateTime="2026-12-14T11:00:00" ModificationDateTime="2026-12-14T11:00:00" Modification="new" RevisionNumber="0" Status="active">910GBUTETWN</StopAreaRef>
+      </StopAreas>
+      <AdministrativeAreaRef>110</AdministrativeAreaRef>
+    </StopPoint>
   </StopPoints>
   <StopAreas>
     <StopArea CreationDateTime="2006-09-11T15:42:00" ModificationDateTime="2006-09-11T00:00:00" Modification="new" RevisionNumber="0" Status="active">
@@ -278081,7 +278123,7 @@
         </Translation>
       </Location>
     </StopArea>
-    <StopArea CreationDateTime="2010-06-07T11:42:00" ModificationDateTime="2010-06-07T11:42:00" Modification="new" RevisionNumber="0" Status="active">
+    <StopArea CreationDateTime="2010-06-07T11:42:00" ModificationDateTime="2026-12-14T11:00:00" Modification="revise" RevisionNumber="1" Status="inactive">
       <StopAreaCode>910GNEWXGEL</StopAreaCode>
       <Name>New Cross Gate ELL Rail Station</Name>
       <AdministrativeAreaRef>110</AdministrativeAreaRef>
@@ -293402,6 +293444,36 @@
           <Latitude>55.887100</Latitude>
         </Translation>
       </Location>
+    </StopArea>
+	<StopArea CreationDateTime="2026-12-14T11:00:00" ModificationDateTime="2026-12-14T11:00:00" Modification="new" RevisionNumber="0" Status="active">
+      <StopAreaCode>910GBUTETWN</StopAreaCode>
+      <Name>Butetown Rail Station</Name>
+      <AdministrativeAreaRef>110</AdministrativeAreaRef>
+      <StopAreaType>GRLS</StopAreaType>
+      <Location>
+        <Translation>
+          <GridType>UKOS</GridType>
+          <Easting>318787</Easting>
+          <Northing>175547</Northing>
+          <Longitude>-3.170684</Longitude>
+          <Latitude>51.473040</Latitude>
+        </Translation>
+      </Location>
+    </StopArea>
+   <StopArea CreationDateTime="2026-12-14T11:00:00" ModificationDateTime="2026-12-14T11:00:00" Modification="new" RevisionNumber="0" Status="active">
+     <StopAreaCode>910GASHYDN</StopAreaCode>
+     <Name>Ashley Down Railway Station</Name>
+     <AdministrativeAreaRef>110</AdministrativeAreaRef>
+     <StopAreaType>GRLS</StopAreaType>
+     <Location>
+       <Translation>
+         <GridType>UKOS</GridType>
+         <Easting>360047</Easting>
+         <Northing>175690</Northing>
+         <Longitude>-2.5767</Longitude>
+         <Latitude>51.47875</Latitude>
+       </Translation>
+     </Location>
     </StopArea>
     </StopAreas>
 </NaPTAN>

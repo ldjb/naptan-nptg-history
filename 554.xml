@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-10-29T14:14:50" ModificationDateTime="2026-10-29T14:14:50" Modification="revise" RevisionNumber="1" FileName="554.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-14T15:40:23" ModificationDateTime="2026-12-14T15:40:23" Modification="revise" RevisionNumber="1" FileName="554.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2019-05-02T15:10:29" ModificationDateTime="2024-04-26T15:55:49" Modification="revise" RevisionNumber="3" Status="inactive">
       <AtcoCode>5540480091</AtcoCode>
@@ -405,7 +405,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-09-18T15:18:37">
           <CommonName xml:lang="cy">Bar Byrbrydau Pen y Mynydd</CommonName>
-          <ShortCommonName>Bar Byrbrydau</ShortCommonName>
           <Street>Heol Watford</Street>
           <Indicator>ger</Indicator>
         </Descriptor>
@@ -1797,7 +1796,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-02T20:33:07">
           <CommonName xml:lang="cy">Spar Rhodfa Llanfabon</CommonName>
-          <ShortCommonName>Spar</ShortCommonName>
           <Street>Rhodfa Llanfabon</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -3441,7 +3439,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T21:23:30">
           <CommonName xml:lang="cy">Cyffordd Ty'n-y-coed-cae</CommonName>
-          <ShortCommonName>Cyffordd</ShortCommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -3492,7 +3489,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T21:21:33">
           <CommonName xml:lang="cy">Cyffordd Ty'n-y-coed-cae</CommonName>
-          <ShortCommonName>Cyffordd</ShortCommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -5888,7 +5884,7 @@
       <AtcoCode>5540AWA12200</AtcoCode>
       <NaptanCode>cpydtpj</NaptanCode>
       <Descriptor>
-        <CommonName>Brookside Close</CommonName>
+        <CommonName xml:lang="cy">Brookside Close</CommonName>
         <Landmark>Station View</Landmark>
         <Street>St Cenydd Road</Street>
         <Crossing>Brookside Close</Crossing>
@@ -5896,17 +5892,18 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T20:54:49">
-          <CommonName>Clos Glan-y-nant</CommonName>
+          <CommonName xml:lang="cy">Clos Glan-y-nant</CommonName>
+          <Street>St Cenydd Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053976</NptgLocalityRef>
+        <NptgLocalityRef>N0061397</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>314052</Easting>
-            <Northing>187871</Northing>
+            <Easting>314049</Easting>
+            <Northing>187866</Northing>
             <Longitude>-3.241895923</Longitude>
             <Latitude>51.583073299</Latitude>
           </Translation>
@@ -5936,7 +5933,7 @@
       <AtcoCode>5540AWA12201</AtcoCode>
       <NaptanCode>cpydtpm</NaptanCode>
       <Descriptor>
-        <CommonName>Brookside Close</CommonName>
+        <CommonName xml:lang="cy">Brookside Close</CommonName>
         <Landmark>Station View</Landmark>
         <Street>St Cenydd Road</Street>
         <Crossing>Brookside Close</Crossing>
@@ -5944,11 +5941,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T20:54:30">
-          <CommonName>Clos Glan-y-nant</CommonName>
+          <CommonName xml:lang="cy">Clos Glan-y-nant</CommonName>
+          <Street>St Cenydd Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053976</NptgLocalityRef>
+        <NptgLocalityRef>N0061397</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -10200,7 +10198,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T17:44:27">
           <CommonName xml:lang="cy">Teras Trem y Gogledd</CommonName>
-          <ShortCommonName>Southern Street</ShortCommonName>
           <Street>Brynau Raod</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -10251,7 +10248,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T17:44:25">
           <CommonName xml:lang="cy">Teras Trem y Gogledd</CommonName>
-          <ShortCommonName>Southern Street</ShortCommonName>
           <Street>North View Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -12064,7 +12060,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-09T17:29:10">
           <CommonName xml:lang="cy">Fflatiau Heol y Celyn</CommonName>
-          <ShortCommonName>Fflatiau</ShortCommonName>
           <Street>Holly Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -13871,7 +13866,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-12T22:15:39">
           <CommonName xml:lang="cy">Clwb Golff Tredegar a Rhymni</CommonName>
-          <ShortCommonName>Clwb Golff</ShortCommonName>
           <Street>B4256</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -13926,7 +13920,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-12T22:15:37">
           <CommonName xml:lang="cy">Clwb Golff Tredegar a Rhymni</CommonName>
-          <ShortCommonName>Clwb Golff</ShortCommonName>
           <Street>B4256</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -14072,7 +14065,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T20:36:53">
           <CommonName xml:lang="cy">Bryn yr Ysgol Fwyngloddio</CommonName>
-          <ShortCommonName>Ysgol Fwyngloddio</ShortCommonName>
           <Street>Main Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -14300,7 +14292,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T11:24:07">
           <CommonName xml:lang="cy">Eglwys y Bedyddwyr Beulah</CommonName>
-          <ShortCommonName>Eglwys y Bedyddwyr</ShortCommonName>
           <Street>North Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -14348,7 +14339,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T11:24:57">
           <CommonName xml:lang="cy">Eglwys y Bedyddwyr Beulah</CommonName>
-          <ShortCommonName>Eglwys y Bedyddwyr</ShortCommonName>
           <Street>North Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -14535,7 +14525,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T21:23:25">
           <CommonName xml:lang="cy">Bythynnod Cefn-y-pant</CommonName>
-          <ShortCommonName>Bythynnod</ShortCommonName>
           <Street>Pant Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -15273,7 +15262,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T19:07:25">
           <CommonName xml:lang="cy">Croesfan Pontymister</CommonName>
-          <ShortCommonName>Cylchfan</ShortCommonName>
           <Street>Commercial Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -15321,7 +15309,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T19:07:17">
           <CommonName xml:lang="cy">Croesfan Pontymister</CommonName>
-          <ShortCommonName>Cylchfan</ShortCommonName>
           <Street>Commercial Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -15459,7 +15446,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T20:29:35">
           <CommonName xml:lang="cy">Eglwys y Bedyddwyr Moriah</CommonName>
-          <ShortCommonName>Eglwys y Bedyddwyr</ShortCommonName>
           <Street>Tredegar Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16302,7 +16288,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T21:52:12">
           <CommonName xml:lang="cy">Ffordd y Maenordy Canol</CommonName>
-          <ShortCommonName>Ffordd y Maenordy</ShortCommonName>
           <Street>Manor Way</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -16349,7 +16334,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T21:52:15">
           <CommonName xml:lang="cy">Ffordd y Maenordy Canol</CommonName>
-          <ShortCommonName>Ffordd y Maenordy</ShortCommonName>
           <Street>Manor Way</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -17466,7 +17450,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-09T17:29:08">
           <CommonName xml:lang="cy">Fflatiau Heol y Celyn</CommonName>
-          <ShortCommonName>Fflatiau</ShortCommonName>
           <Street>Holly Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -19917,7 +19900,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:57:52">
           <CommonName xml:lang="cy">Swyddfa'r Post Ynysddu</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>Stryd Fawr</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -20498,7 +20480,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-09T17:29:15">
           <CommonName xml:lang="cy">Bythynnod Ochr-y-bryn</CommonName>
-          <ShortCommonName>Bythynnod</ShortCommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -24145,7 +24126,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-14T19:27:13">
           <CommonName xml:lang="cy">Filâu Maes y Ffynnon</CommonName>
-          <ShortCommonName>Filâu</ShortCommonName>
           <Street>Mill Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -24681,7 +24661,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T20:54:02">
           <CommonName xml:lang="cy">Byngalos Trem y Parc</CommonName>
-          <ShortCommonName>Byngalos</ShortCommonName>
           <Street>Oakdale Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -24728,7 +24707,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T20:54:00">
           <CommonName xml:lang="cy">Byngalos Trem y Parc</CommonName>
-          <ShortCommonName>Byngalos</ShortCommonName>
           <Street>Oakdale Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -24873,7 +24851,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T17:33:29">
           <CommonName xml:lang="cy">Swyddfa'r Post Penmaen</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>Oakdale Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -24921,7 +24898,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T17:33:50">
           <CommonName xml:lang="cy">Swyddfa'r Post Penmaen</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>B4251</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -25104,7 +25080,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:15:52">
           <CommonName xml:lang="cy">Eglwys Bresbyteraidd</CommonName>
-          <ShortCommonName>Eglwys</ShortCommonName>
           <Street>Penmaen Avenue</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -25152,7 +25127,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:15:49">
           <CommonName xml:lang="cy">Eglwys Bresbyteraidd</CommonName>
-          <ShortCommonName>Eglwys</ShortCommonName>
           <Street>Penmaen Avenue</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -26048,7 +26022,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:55:50">
           <CommonName xml:lang="cy">Addison Street Middle</CommonName>
-          <ShortCommonName>Addison Street</ShortCommonName>
           <Street>Addison Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -30625,7 +30598,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:57:49">
           <CommonName xml:lang="cy">Swyddfa'r Post Trinant</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>Pentwyn Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -30673,7 +30645,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:57:47">
           <CommonName xml:lang="cy">Swyddfa'r Post Trinant</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>Pentwyn Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -31924,7 +31895,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T18:57:46">
           <CommonName xml:lang="cy">Swyddfa'r Post Llanfach</CommonName>
-          <ShortCommonName>Swyddfa'r Post</ShortCommonName>
           <Street>Twyn Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -32115,7 +32085,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T20:47:22">
           <CommonName xml:lang="cy">Swyddfeydd Dwr Cymru</CommonName>
-          <ShortCommonName>Dwr Cymru</ShortCommonName>
           <Street>Pentwyn Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -32162,7 +32131,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T20:38:33">
           <CommonName xml:lang="cy">Swyddfeydd Dwr Cymru</CommonName>
-          <ShortCommonName>Dwr Cymru</ShortCommonName>
           <Street>Pentwyn Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -33632,7 +33600,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-02T22:27:28">
           <CommonName xml:lang="cy">Teras y Fonesig Tyler</CommonName>
-          <ShortCommonName>Hill Street</ShortCommonName>
           <Street>Hill Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -35471,7 +35438,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T11:39:36">
           <CommonName xml:lang="cy">Gwaelod y Brynhyfryd</CommonName>
-          <ShortCommonName>Brynhyfryd</ShortCommonName>
           <Street>Brynhyfryd</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -35518,7 +35484,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-22T11:40:11">
           <CommonName xml:lang="cy">Gwaelod y Brynhyfryd</CommonName>
-          <ShortCommonName>Brynhyfryd</ShortCommonName>
           <Street>Fochriw Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -36418,18 +36383,19 @@
       <AtcoCode>5540AWB34197</AtcoCode>
       <NaptanCode>cpydmat</NaptanCode>
       <Descriptor>
-        <CommonName>Parc Cwm Darran</CommonName>
+        <CommonName xml:lang="cy">Parc Cwm Darran</CommonName>
         <Landmark>Parc Cwm Darren Caravan Park</Landmark>
         <Street>Ogilvie Terrace</Street>
         <Indicator>o/s</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T21:23:19">
-          <CommonName xml:lang="CY">Parc Cwm Darran</CommonName>
+          <CommonName xml:lang="cy">Parc Cwm Darran</CommonName>
+          <Street>Ogilvie Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035717</NptgLocalityRef>
+        <NptgLocalityRef>E0035753</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -36462,18 +36428,19 @@
       <AtcoCode>5540AWB34198</AtcoCode>
       <NaptanCode>cpydmaw</NaptanCode>
       <Descriptor>
-        <CommonName>Parc Cwm Darran</CommonName>
+        <CommonName xml:lang="cy">Parc Cwm Darran</CommonName>
         <Landmark>Parc Cwm Darran Caravan Park</Landmark>
         <Street>Ogilvie Terrace</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T21:23:30">
-          <CommonName xml:lang="CY">Parc Cwm Darran</CommonName>
+          <CommonName xml:lang="cy">Parc Cwm Darran</CommonName>
+          <Street>Ogilvie Terrace</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035717</NptgLocalityRef>
+        <NptgLocalityRef>E0035753</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -38653,7 +38620,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:42:45">
           <CommonName xml:lang="cy">Garej Heol Bedwellte</CommonName>
-          <ShortCommonName>Garej</ShortCommonName>
           <Street>Heol Bedwellte</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -39714,7 +39680,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:56:08">
           <CommonName xml:lang="cy">Inactive Hanbury Square</CommonName>
-          <ShortCommonName>Hanbury Square Q</ShortCommonName>
           <Street>Cardiff Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -39761,7 +39726,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:56:08">
           <CommonName xml:lang="cy">Inactive Hanbury Square</CommonName>
-          <ShortCommonName>Hanbury Square Q</ShortCommonName>
           <Street>Cardiff Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -39808,7 +39772,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:56:08">
           <CommonName xml:lang="cy">Inactive Hanbury Square</CommonName>
-          <ShortCommonName>Hanbury Square Q</ShortCommonName>
           <Street>Cardiff Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -40437,7 +40400,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-05T20:42:23">
           <CommonName xml:lang="cy">Llys y Sycamorwydden</CommonName>
-          <ShortCommonName>Western Drive</ShortCommonName>
           <Street>Western Drive</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -41305,7 +41267,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:27:31">
           <CommonName xml:lang="cy">Stryd y Berllan-lwyd</CommonName>
-          <ShortCommonName>The Square</ShortCommonName>
           <Street>Pengam Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -43153,7 +43114,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-26T22:22:05">
           <CommonName xml:lang="cy">Llyfrgell Ystrad Mynach</CommonName>
-          <ShortCommonName>Llyfrgell</ShortCommonName>
           <Street>Bedwlwyn Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -43538,7 +43498,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-09T19:55:09">
           <CommonName xml:lang="cy">Coedlan y Ddraenen Wen</CommonName>
-          <ShortCommonName>Gelligaer Road</ShortCommonName>
           <Street>Gelligaer Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -43585,7 +43544,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-09T19:34:20">
           <CommonName xml:lang="cy">Coedlan y Ddraenen Wen</CommonName>
-          <ShortCommonName>Gelligaer Road</ShortCommonName>
           <Street>Gelligaer Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -51522,7 +51480,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:55:13">
           <CommonName xml:lang="cy">Gorsaf Reilffordd Risca a Pontymister</CommonName>
-          <ShortCommonName>Gorsaf Reilffordd</ShortCommonName>
           <Street>Park Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -51561,7 +51518,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:55:13">
           <CommonName xml:lang="cy">Gorsaf Reilffordd Risca a Pontymister</CommonName>
-          <ShortCommonName>Gorsaf Reilffordd</ShortCommonName>
           <Street>Mill Street</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -52557,7 +52513,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-14T19:27:16">
           <CommonName xml:lang="cy">Teras Maes-y-ffynnon</CommonName>
-          <ShortCommonName>Heol Caerffili</ShortCommonName>
           <Street>Heol Caerffili</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -53193,7 +53148,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:51:49">
           <CommonName xml:lang="cy">Meddygfa Heol Maes-yr-onnen</CommonName>
-          <ShortCommonName>Meddygfa</ShortCommonName>
           <Street>Heol Maes-yr-onnen</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -53248,7 +53202,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:51:47">
           <CommonName xml:lang="cy">Meddygfa Heol Maes-yr-onnen</CommonName>
-          <ShortCommonName>Meddygfa</ShortCommonName>
           <Street>Ashfield Road Surgery</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -55432,7 +55385,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:51:54">
           <CommonName xml:lang="cy">Lôn Heol Maes-yr-onnen</CommonName>
-          <ShortCommonName>Park Road</ShortCommonName>
           <Street>Park Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -55479,7 +55431,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:51:51">
           <CommonName xml:lang="cy">Lôn Heol Maes-yr-onnen</CommonName>
-          <ShortCommonName>Park Road</ShortCommonName>
           <Street>Park Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -55823,7 +55774,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T17:31:23">
           <CommonName xml:lang="cy">Cilgant Fferm y Rhiw</CommonName>
-          <ShortCommonName>Treowen Road</ShortCommonName>
           <Street>Treowen Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -56617,7 +56567,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-05T21:28:05">
           <CommonName xml:lang="cy">Grisiau Stryd Stanley</CommonName>
-          <ShortCommonName>Grisiau</ShortCommonName>
           <Street>Stryd Fawr</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -57812,7 +57761,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:42:35">
           <CommonName xml:lang="cy">Canolfan Hamdden Bedwas</CommonName>
-          <ShortCommonName>Canolfan Hamdden</ShortCommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -57862,7 +57810,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-04-30T21:42:37">
           <CommonName xml:lang="cy">Canolfan Hamdden Bedwas</CommonName>
-          <ShortCommonName>Canolfan Hamdden</ShortCommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -59443,7 +59390,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T17:46:02">
           <CommonName xml:lang="cy">Gorsaf Ystrad Mynach</CommonName>
-          <ShortCommonName>Gorsaf</ShortCommonName>
           <Street>Nelson Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -59491,7 +59437,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-02-05T17:46:07">
           <CommonName xml:lang="cy">Gorsaf Ystrad Mynach</CommonName>
-          <ShortCommonName>Gorsaf</ShortCommonName>
           <Street>Nelson Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -59581,14 +59526,15 @@
       <AtcoCode>5540WDB47665</AtcoCode>
       <NaptanCode>cpyjpag</NaptanCode>
       <Descriptor>
-        <CommonName>Tesco Car Park</CommonName>
+        <CommonName xml:lang="cy">Tesco Car Park</CommonName>
         <Landmark>Tesco Caerphilly</Landmark>
         <Street>Parc Pontypandy</Street>
         <Indicator>at</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-05T19:55:23">
-          <CommonName xml:lang="CY">Tesco</CommonName>
+          <CommonName xml:lang="cy">Maes Parcio Tesco</CommonName>
+          <Street>Parc Pontypandy</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
@@ -60335,7 +60281,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-19T19:49:33">
           <CommonName xml:lang="cy">Bythynnod Pen-y-waun</CommonName>
-          <ShortCommonName>Bythynnod</ShortCommonName>
           <Street>Heol y Bedw-Hirion</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -61275,7 +61220,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-03-26T22:06:56">
           <CommonName xml:lang="cy">Llwybyr Maes-yr-Onen</CommonName>
-          <ShortCommonName>Llwybyr</ShortCommonName>
           <Street>Bwl Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -62557,8 +62501,8 @@
       <Place>
         <NptgLocalityRef>E0053986</NptgLocalityRef>
         <AlternativeNptgLocalities>
-          <NptgLocalityRef ModificationDateTime="2019-01-22T17:04:33" Modification="new">E0053986</NptgLocalityRef>
           <NptgLocalityRef ModificationDateTime="2019-01-22T17:04:33" Modification="new">N0078571</NptgLocalityRef>
+          <NptgLocalityRef ModificationDateTime="2019-01-22T17:04:33" Modification="new">E0053986</NptgLocalityRef>
         </AlternativeNptgLocalities>
         <LocalityCentre>false</LocalityCentre>
         <Location>
@@ -62664,7 +62608,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-25T11:29:02">
           <CommonName xml:lang="cy">Teras Maes y Ffynnon</CommonName>
-          <ShortCommonName>Heol Caerffili</ShortCommonName>
           <Street>Heol Caerffili</Street>
           <Indicator>Ar</Indicator>
         </Descriptor>
@@ -62718,7 +62661,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-01-25T11:50:23">
           <CommonName xml:lang="cy">Grisiau'r Ddôl Uchaf</CommonName>
-          <ShortCommonName>Grisiau</ShortCommonName>
           <Street>Dôl Uchaf</Street>
         </Descriptor>
       </AlternativeDescriptors>
@@ -63328,7 +63270,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2019-10-03T14:39:26">
           <CommonName xml:lang="cy">Bar Byrbrydau Pen y Mynydd</CommonName>
-          <ShortCommonName>Bar Byrbrydau</ShortCommonName>
           <Street>Heol Watford</Street>
           <Indicator>ger</Indicator>
         </Descriptor>
@@ -63977,13 +63918,13 @@
       <AtcoCode>5540WDB48109</AtcoCode>
       <NaptanCode>cpyjwjd</NaptanCode>
       <Descriptor>
-        <CommonName>Yard Coal Rise</CommonName>
+        <CommonName xml:lang="cy">Coal Yard Rise</CommonName>
         <Street>Yard Coal Rise</Street>
         <Indicator>at</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2021-06-08T15:09:38">
-          <CommonName>Rhiw Iard-y-glo</CommonName>
+          <CommonName xml:lang="cy">Rhiw Iard-y-glo</CommonName>
           <Street>Rhiw Iard-y-glo</Street>
           <Indicator>Dwyrain</Indicator>
         </Descriptor>
@@ -64021,13 +63962,14 @@
       <AtcoCode>5540WDB48110</AtcoCode>
       <NaptanCode>cpyjwjg</NaptanCode>
       <Descriptor>
-        <CommonName>Yard Coal Rise</CommonName>
+        <CommonName xml:lang="cy">Coal Yard Rise</CommonName>
         <Landmark>Yard Coal Rise</Landmark>
+        <Street>Coal Yard Rise</Street>
         <Indicator>at</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2021-06-08T15:51:58">
-          <CommonName>Rhiw Iard-y-glo</CommonName>
+          <CommonName xml:lang="cy">Rhiw Iard-y-glo</CommonName>
           <Street>Rhiw Iard-y-glo</Street>
           <Indicator>Gorllewin</Indicator>
         </Descriptor>
@@ -64216,7 +64158,6 @@
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-04-26T15:54:53">
           <CommonName xml:lang="cy">Canolfan Hamdden Risca</CommonName>
-          <ShortCommonName>Canolfan Hamdden</ShortCommonName>
           <Street>Pontymason Lane</Street>
         </Descriptor>
       </AlternativeDescriptors>
