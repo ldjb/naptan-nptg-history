@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-08T14:29:44.635" ModificationDateTime="2026-12-08T14:29:44.635" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-15T15:23:15.332" ModificationDateTime="2026-12-15T15:23:15.332" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2013-05-13T12:00:00.000" ModificationDateTime="2025-11-05T11:48:52.000" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>3200YNA96813</AtcoCode>
@@ -77767,6 +77767,88 @@
 <UnmarkedPoint>
 <Bearing>
 <CompassPoint>SE</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>092</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2003-11-17T12:00:00.000" ModificationDateTime="2026-12-15T15:21:55.226" Modification="revise" RevisionNumber="3" Status="active">
+<AtcoCode>3200YNA01832</AtcoCode>
+<NaptanCode>32001832</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Craft</CommonName>
+<ShortCommonName xml:lang="en">Barden Craft</ShortCommonName>
+<Landmark xml:lang="en">Stoney Bank</Landmark>
+<Street xml:lang="en">B6160</Street>
+<Indicator xml:lang="en">adj</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0048869</NptgLocalityRef>
+<Suburb>Barden</Suburb>
+<Town>Craven</Town>
+<LocalityCentre>0</LocalityCentre>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>405035</Easting>
+<Northing>457530</Northing>
+<Longitude>-1.924655</Longitude>
+<Latitude>54.01377</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>MKD</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<MarkedPoint>
+<Bearing>
+<CompassPoint>N</CompassPoint>
+</Bearing>
+</MarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>092</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2003-11-17T12:00:00.000" ModificationDateTime="2026-12-15T15:22:24.586" Modification="revise" RevisionNumber="2" Status="active">
+<AtcoCode>3200YNA01833</AtcoCode>
+<NaptanCode>32001833</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Craft</CommonName>
+<ShortCommonName xml:lang="en">Barden Craft</ShortCommonName>
+<Landmark xml:lang="en">Stoney Bank</Landmark>
+<Street xml:lang="en">B6160</Street>
+<Indicator xml:lang="en">opp</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0048869</NptgLocalityRef>
+<Suburb>Barden</Suburb>
+<Town>Craven</Town>
+<LocalityCentre>0</LocalityCentre>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>405041</Easting>
+<Northing>457535</Northing>
+<Longitude>-1.924563</Longitude>
+<Latitude>54.013815</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>S</CompassPoint>
 </Bearing>
 </UnmarkedPoint>
 </Bus>

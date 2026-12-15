@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-10-29T14:15:23" ModificationDateTime="2026-10-29T14:15:23" Modification="revise" RevisionNumber="1" FileName="571.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-14T16:05:03" ModificationDateTime="2026-12-14T16:05:03" Modification="revise" RevisionNumber="1" FileName="571.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2000-01-01T00:00:00" ModificationDateTime="2025-08-20T14:38:21" Modification="revise" RevisionNumber="6" Status="active">
       <AtcoCode>5710AWA10030</AtcoCode>
@@ -1538,19 +1538,19 @@
       <NaptanCode>cdipdaj</NaptanCode>
       <PlateCode>5601 0014</PlateCode>
       <Descriptor>
-        <CommonName>Mount Pleasant Avenue</CommonName>
+        <CommonName xml:lang="cy">Mount Pleasant Avenue</CommonName>
         <Street>Newport Road</Street>
         <Crossing>Mount Pleasant Avenue</Crossing>
         <Indicator>after</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:49:20">
-          <CommonName xml:lang="CY">Rhodfa Bryn Hyfryd</CommonName>
+          <CommonName xml:lang="cy">Rhodfa Bryn Hyfryd</CommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054022</NptgLocalityRef>
+        <NptgLocalityRef>E0054012</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -1882,19 +1882,19 @@
       <NaptanCode>cdijga</NaptanCode>
       <PlateCode>5601 0621</PlateCode>
       <Descriptor>
-        <CommonName>The Mount</CommonName>
+        <CommonName xml:lang="cy">The Mount</CommonName>
         <Street>Newport Road</Street>
         <Crossing>Old Hill</Crossing>
         <Indicator>nr</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:49:49">
-          <CommonName xml:lang="CY">Y Mount</CommonName>
+          <CommonName xml:lang="cy">Y Mount</CommonName>
           <Street>Newport Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054022</NptgLocalityRef>
+        <NptgLocalityRef>E0054012</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -14694,19 +14694,19 @@
       <NaptanCode>cdiapta</NaptanCode>
       <PlateCode>5601 0309</PlateCode>
       <Descriptor>
-        <CommonName>Cefn Coed Crescent</CommonName>
+        <CommonName xml:lang="cy">Cefn Coed Crescent</CommonName>
         <Street>Cyn-coed Road</Street>
         <Crossing>Ffordd Bodlyn</Crossing>
         <Indicator>after</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:48:32">
-          <CommonName xml:lang="CY">Cilgant Cefn Coed</CommonName>
+          <CommonName xml:lang="cy">Cilgant Cefn Coed</CommonName>
           <Street>Cyn-coed Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054002</NptgLocalityRef>
+        <NptgLocalityRef>E0035850</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -14756,7 +14756,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054002</NptgLocalityRef>
+        <NptgLocalityRef>E0035850</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -43267,7 +43267,7 @@
       <AtcoCode>5710AWA11191</AtcoCode>
       <NaptanCode>cdijwdg</NaptanCode>
       <Descriptor>
-        <CommonName>Radyr Primary School</CommonName>
+        <CommonName xml:lang="cy">Bryn Deri Primary School</CommonName>
         <Landmark>Radyr Primary School</Landmark>
         <Street>Cae`r Graig</Street>
         <Crossing>Craig Castell</Crossing>
@@ -43275,7 +43275,8 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2023-11-16T14:55:52">
-          <CommonName>Ysgol Gynradd Radur</CommonName>
+          <CommonName xml:lang="cy">Ysgol Gynradd Bryn Deri</CommonName>
+          <Street>Cae`r Graig</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
@@ -48873,7 +48874,7 @@
       <AtcoCode>5710AWA11320</AtcoCode>
       <NaptanCode>cdiajtd</NaptanCode>
       <Descriptor>
-        <CommonName>Ely Bridge</CommonName>
+        <CommonName xml:lang="cy">Ely Bridge</CommonName>
         <Landmark>Esso Garage</Landmark>
         <Street>Cowbridge Road East</Street>
         <Crossing>Aldsworth Road</Crossing>
@@ -48881,11 +48882,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:48:48">
-          <CommonName xml:lang="CY">Bont Trelái</CommonName>
+          <CommonName xml:lang="cy">Bont Trelái</CommonName>
+          <Street>Cowbridge Road East</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053999</NptgLocalityRef>
+        <NptgLocalityRef>E0035868</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -48934,7 +48936,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053999</NptgLocalityRef>
+        <NptgLocalityRef>E0035868</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -49322,7 +49324,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053999</NptgLocalityRef>
+        <NptgLocalityRef>E0035868</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -49359,7 +49361,7 @@
       <NaptanCode>cdiajta</NaptanCode>
       <PlateCode>5601 0334</PlateCode>
       <Descriptor>
-        <CommonName>Ely Bridge</CommonName>
+        <CommonName xml:lang="cy">Ely Bridge</CommonName>
         <Landmark>Bowshers Garage</Landmark>
         <Street>Cowbridge Road East</Street>
         <Crossing>Alldsworth Road</Crossing>
@@ -49367,11 +49369,12 @@
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:48:48">
-          <CommonName xml:lang="CY">Bont Trelái</CommonName>
+          <CommonName xml:lang="cy">Bont Trelái</CommonName>
+          <Street>Cowbridge Road East</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053999</NptgLocalityRef>
+        <NptgLocalityRef>E0035868</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -53911,18 +53914,19 @@
       <AtcoCode>5710AWA11427</AtcoCode>
       <NaptanCode>cdiawga</NaptanCode>
       <Descriptor>
-        <CommonName>Romilly Road</CommonName>
+        <CommonName xml:lang="cy">Romilly Road</CommonName>
         <Street>Llandaff Road</Street>
         <Crossing>Llanfair Road</Crossing>
         <Indicator>nr</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2024-01-02T15:49:36">
-          <CommonName xml:lang="CY">Heol Romilly</CommonName>
+          <CommonName xml:lang="cy">Heol Romilly</CommonName>
+          <Street>Llandaff Road</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035815</NptgLocalityRef>
+        <NptgLocalityRef>E0035852</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -56826,19 +56830,19 @@
       <NaptanCode>cdidmdt</NaptanCode>
       <PlateCode>5601 0240</PlateCode>
       <Descriptor>
-        <CommonName>Cowbridge Road</CommonName>
+        <CommonName xml:lang="cy">Cowbridge Road</CommonName>
         <Street>Cowbridge Road West</Street>
         <Crossing>Michaelston Road</Crossing>
         <Indicator>o/s B&amp;Q</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2023-11-16T11:32:51">
-          <CommonName xml:lang="CY">Heol Bontfaen</CommonName>
+          <CommonName xml:lang="cy">Heol Bontfaen</CommonName>
           <Street>Cowbridge Road West</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0053998</NptgLocalityRef>
+        <NptgLocalityRef>E0035843</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -56875,19 +56879,19 @@
       <NaptanCode>cdidmdw</NaptanCode>
       <PlateCode>5601 0025</PlateCode>
       <Descriptor>
-        <CommonName>Cowbridge Road</CommonName>
+        <CommonName xml:lang="cy">Cowbridge Road</CommonName>
         <Street>Cowbridge Road West</Street>
         <Crossing>Michaelston Road</Crossing>
         <Indicator>opp B&amp;Q</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2023-11-16T11:33:17">
-          <CommonName xml:lang="CY">Heol Bontfaen</CommonName>
+          <CommonName xml:lang="cy">Heol Bontfaen</CommonName>
           <Street>Cowbridge Road West</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0075390</NptgLocalityRef>
+        <NptgLocalityRef>E0035843</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -58850,7 +58854,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035843</NptgLocalityRef>
+        <NptgLocalityRef>N0075390</NptgLocalityRef>
         <LocalityCentre>true</LocalityCentre>
         <Location>
           <Translation>
@@ -76165,8 +76169,9 @@
     </StopPoint>
     <StopPoint CreationDateTime="2014-03-04T12:01:11" ModificationDateTime="2025-09-16T08:25:47" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>5710RADYR0</AtcoCode>
+      <NaptanCode>RADYR</NaptanCode>
       <Descriptor>
-        <CommonName xml:lang="cy">Radur Rail Station</CommonName>
+        <CommonName xml:lang="cy">Radyr Rail Station</CommonName>
         <Street>Station Road</Street>
         <Indicator>Main Entrance</Indicator>
       </Descriptor>
@@ -76204,8 +76209,9 @@
     </StopPoint>
     <StopPoint CreationDateTime="2014-03-04T12:01:43" ModificationDateTime="2025-09-16T08:26:59" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>5710RADYR1</AtcoCode>
+      <NaptanCode>RADYR1</NaptanCode>
       <Descriptor>
-        <CommonName xml:lang="cy">Radur Rail Station</CommonName>
+        <CommonName xml:lang="cy">Radyr Rail Station</CommonName>
         <Street>Station Road</Street>
         <Indicator>East Entrance</Indicator>
       </Descriptor>
@@ -87397,7 +87403,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0078138</NptgLocalityRef>
+        <NptgLocalityRef>N0081064</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -88518,18 +88524,18 @@
       <AtcoCode>5710WDB48514</AtcoCode>
       <NaptanCode>cditwgt</NaptanCode>
       <Descriptor>
-        <CommonName>Foreshore Road</CommonName>
+        <CommonName xml:lang="cy">Foreshore Road</CommonName>
         <Street>Grounds</Street>
         <Indicator>in</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-09-17T10:52:11">
-          <CommonName xml:lang="EN">Foreshore Road</CommonName>
+          <CommonName xml:lang="cy">Foreshore Road</CommonName>
           <Street>Grounds</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>N0078138</NptgLocalityRef>
+        <NptgLocalityRef>E0035825</NptgLocalityRef>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
@@ -89676,18 +89682,18 @@
       <AtcoCode>5710WDB48542</AtcoCode>
       <NaptanCode>cditwtw</NaptanCode>
       <Descriptor>
-        <CommonName>Heol Booths 2</CommonName>
+        <CommonName xml:lang="cy">Heol Booths 2</CommonName>
         <Street>Heol Booths</Street>
         <Indicator>nr</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-09-17T11:20:19">
-          <CommonName xml:lang="EN">Heol Booths 2</CommonName>
+          <CommonName xml:lang="cy">Heol Booths 2</CommonName>
           <Street>Heol Booths</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035837</NptgLocalityRef>
+        <NptgLocalityRef>N0080986</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2022-12-22T18:07:22" ModificationDateTime="2022-12-22T18:07:22" Modification="new">E0054013</NptgLocalityRef>
         </MainNptgLocalities>
@@ -89892,18 +89898,18 @@
       <AtcoCode>5710WDB48546</AtcoCode>
       <NaptanCode>cdiwadm</NaptanCode>
       <Descriptor>
-        <CommonName>Heol Booths 1</CommonName>
+        <CommonName xml:lang="cy">Heol Booths 1</CommonName>
         <Street>Heol Booths</Street>
         <Indicator>nr</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-09-17T11:22:58">
-          <CommonName xml:lang="EN">Heol Booths 1</CommonName>
+          <CommonName xml:lang="cy">Heol Booths 1</CommonName>
           <Street>Heol Booths</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054013</NptgLocalityRef>
+        <NptgLocalityRef>N0080986</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2022-12-23T09:52:28" ModificationDateTime="2022-12-23T09:52:28" Modification="new">E0054013</NptgLocalityRef>
         </MainNptgLocalities>
@@ -89946,17 +89952,17 @@
       <AtcoCode>5710WDB48547</AtcoCode>
       <NaptanCode>cdiwadt</NaptanCode>
       <Descriptor>
-        <CommonName>Mortimer Avenue</CommonName>
+        <CommonName xml:lang="cy">Mortimer Avenue</CommonName>
         <Street>Mortimer Avenue</Street>
       </Descriptor>
       <AlternativeDescriptors>
         <Descriptor CreationDateTime="2025-09-17T11:23:42">
-          <CommonName xml:lang="EN">Mortimer Avenue</CommonName>
+          <CommonName xml:lang="cy">Mortimer Avenue</CommonName>
           <Street>Mortimer Avenue</Street>
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0054013</NptgLocalityRef>
+        <NptgLocalityRef>N0080986</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2023-05-05T16:45:17" ModificationDateTime="2023-05-05T16:45:17" Modification="new">E0054013</NptgLocalityRef>
         </MainNptgLocalities>
@@ -91169,7 +91175,7 @@
         </Descriptor>
       </AlternativeDescriptors>
       <Place>
-        <NptgLocalityRef>E0035853</NptgLocalityRef>
+        <NptgLocalityRef>N0078190</NptgLocalityRef>
         <MainNptgLocalities>
           <NptgLocalityRef CreationDateTime="2024-02-23T16:57:56" ModificationDateTime="2024-02-23T16:57:56" Modification="new">E0035853</NptgLocalityRef>
         </MainNptgLocalities>

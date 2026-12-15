@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-14T15:12:46" ModificationDateTime="2026-12-14T15:12:46" Modification="revise" RevisionNumber="1" FileName="540.xml" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" SchemaVersion="2.4" CreationDateTime="2026-12-15T10:24:22" ModificationDateTime="2026-12-15T10:24:22" Modification="revise" RevisionNumber="1" FileName="540.xml" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2025-06-19T08:54:34" ModificationDateTime="2025-06-19T08:57:32" Modification="revise" RevisionNumber="2" Status="inactive">
       <AtcoCode>54000000WD48</AtcoCode>
@@ -14193,6 +14193,47 @@
             <MarkedPoint>
               <Bearing>
                 <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>020</AdministrativeAreaRef>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-15T10:15:15" Modification="new" Status="active">
+      <AtcoCode>5400AWD70809</AtcoCode>
+      <NaptanCode>gwnwdpg</NaptanCode>
+      <Descriptor>
+        <CommonName xml:lang="cy">Pontio</CommonName>
+        <Street>Deiniol Road</Street>
+      </Descriptor>
+      <AlternativeDescriptors>
+        <Descriptor CreationDateTime="2026-12-15T10:15:16">
+          <CommonName xml:lang="cy">Pontio</CommonName>
+          <Street>Ffordd Deiniol</Street>
+        </Descriptor>
+      </AlternativeDescriptors>
+      <Place>
+        <NptgLocalityRef>E0054265</NptgLocalityRef>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <Easting>257975</Easting>
+            <Northing>372176</Northing>
+            <Longitude>-4.1290272</Longitude>
+            <Latitude>53.227582</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
