@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-15T15:23:15.332" ModificationDateTime="2026-12-15T15:23:15.332" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-16T15:10:46.259" ModificationDateTime="2026-12-16T15:10:46.259" Modification="new" RevisionNumber="0" FileName="NaPTAN320.xml" SchemaVersion="2.1" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2013-05-13T12:00:00.000" ModificationDateTime="2025-11-05T11:48:52.000" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>3200YNA96813</AtcoCode>
@@ -142092,15 +142092,15 @@
 <PlusbusZoneRef CreationDateTime="2003-11-17T12:00:00.000" ModificationDateTime="2011-05-18T12:00:00.000" Modification="new" RevisionNumber="0" Status="active">HAGT</PlusbusZoneRef>
 </PlusbusZones>
 </StopPoint>
-<StopPoint CreationDateTime="2003-11-17T12:00:00.000" ModificationDateTime="2025-06-18T15:05:30.001" Modification="revise" RevisionNumber="1" Status="active">
+<StopPoint CreationDateTime="2003-11-17T12:00:00.000" ModificationDateTime="2026-12-16T15:00:46.693" Modification="revise" RevisionNumber="2" Status="active">
 <AtcoCode>3200YND20610</AtcoCode>
 <NaptanCode>32020610</NaptanCode>
 <Descriptor>
 <CommonName xml:lang="en">Albany Road</CommonName>
 <ShortCommonName xml:lang="en">King Edwards Dr Pos</ShortCommonName>
 <Landmark xml:lang="en">Burke Street</Landmark>
-<Street xml:lang="en">King Edward's Drive</Street>
-<Indicator xml:lang="en">W-bound</Indicator>
+<Street xml:lang="en">King Edwards Drive</Street>
+<Indicator xml:lang="en">adj</Indicator>
 </Descriptor>
 <Place>
 <NptgLocalityRef>E0018628</NptgLocalityRef>
@@ -142110,10 +142110,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>430723</Easting>
-<Northing>456797</Northing>
-<Longitude>-1.532733</Longitude>
-<Latitude>54.006298</Latitude>
+<Easting>430718</Easting>
+<Northing>456798</Northing>
+<Longitude>-1.532814</Longitude>
+<Latitude>54.00631</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -142125,7 +142125,7 @@
 <TimingStatus>OTH</TimingStatus>
 <MarkedPoint>
 <Bearing>
-<CompassPoint>W</CompassPoint>
+<CompassPoint>NE</CompassPoint>
 </Bearing>
 </MarkedPoint>
 </Bus>
