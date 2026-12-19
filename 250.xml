@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <!--Created by Omnibus OmniFLAG (4.0.84.0)-->
-<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-07T14:59:03.1475474Z" ModificationDateTime="2026-12-07T14:59:03.1475474Z" Modification="new" RevisionNumber="1" FileName="250.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
+<NaPTAN xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-18T16:05:44.5896678Z" ModificationDateTime="2026-12-18T16:05:44.5896678Z" Modification="new" RevisionNumber="1" FileName="250.xml" SchemaVersion="2.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.naptan.org.uk/">
   <StopPoints>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2011-01-13T10:26:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>250000358</AtcoCode>
@@ -33915,7 +33915,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2019-01-17T10:16:04" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-08T09:20:40" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>250012382</AtcoCode>
       <NaptanCode>lanajdad</NaptanCode>
       <Descriptor>
@@ -33924,14 +33924,6 @@
         <Street>Lowgill Lane</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-17T13:07:00" Modification="revise" RevisionNumber="1" Status="active">
-          <CommonName>Ivan Farm</CommonName>
-          <Landmark>Ivan Farm</Landmark>
-          <Street>Lowgill Lane</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0015988</NptgLocalityRef>
         <Suburb>Lowgill</Suburb>
@@ -33951,18 +33943,26 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>MKD</BusStopType>
+            <BusStopType>CUS</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <MarkedPoint>
+            <UnmarkedPoint>
               <Bearing>
                 <CompassPoint>S</CompassPoint>
                 <Degrees>315</Degrees>
               </Bearing>
-            </MarkedPoint>
+            </UnmarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-08T09:20:40" ModificationDateTime="2026-12-08T09:20:40" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-08</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-05T11:22:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>25001239</AtcoCode>
@@ -34852,7 +34852,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-05T12:16:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-10T21:53:51" Modification="revise" RevisionNumber="2" Status="inactive">
       <AtcoCode>25001246</AtcoCode>
       <NaptanCode>lanajdjt</NaptanCode>
       <Descriptor>
@@ -34862,7 +34862,7 @@
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-05T12:16:00" Modification="revise" RevisionNumber="1" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-10T21:53:52" Modification="revise" RevisionNumber="2" Status="active">
           <CommonName>Langshaw Drive</CommonName>
           <Landmark>Langshaw Drive</Landmark>
           <Street>Langshaw Drive</Street>
@@ -34900,6 +34900,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:53:52" ModificationDateTime="2026-12-10T21:53:52" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Suspended />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2012-04-18T14:30:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>250012460</AtcoCode>
@@ -38811,23 +38819,14 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-03T12:43:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-09T12:57:19" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>25001266</AtcoCode>
       <NaptanCode>lanajmad</NaptanCode>
       <Descriptor>
-        <CommonName>Post Office</CommonName>
-        <Landmark>Auction Mart</Landmark>
+        <CommonName>White Bull</CommonName>
         <Street>Main Street</Street>
-        <Indicator>by</Indicator>
+        <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-03T12:43:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Post Office</CommonName>
-          <Landmark>Auction Mart</Landmark>
-          <Street>Main Street</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0047501</NptgLocalityRef>
         <Suburb>Gisburn</Suburb>
@@ -38859,6 +38858,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-09T12:57:19" ModificationDateTime="2026-12-09T12:57:19" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-09</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-11T09:56:00" Modification="revise" RevisionNumber="1" Status="active">
       <AtcoCode>250012664</AtcoCode>
@@ -46322,7 +46329,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-08-27T09:57:00" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-16T21:56:55" Modification="revise" RevisionNumber="12" Status="active">
       <AtcoCode>25001306</AtcoCode>
       <NaptanCode>lanajwat</NaptanCode>
       <Descriptor>
@@ -46332,7 +46339,7 @@
         <Indicator>opp</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-08-27T09:57:00" Modification="revise" RevisionNumber="3" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-16T21:42:13" Modification="revise" RevisionNumber="4" Status="active">
           <CommonName>Spread Eagle</CommonName>
           <Landmark>Spread Eagle</Landmark>
           <Street>Sawley Road</Street>
@@ -46347,10 +46354,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>377682</Easting>
-            <Northing>446590</Northing>
-            <Longitude>-2.341259803</Longitude>
-            <Latitude>53.914968487</Latitude>
+            <Easting>377675</Easting>
+            <Northing>446588</Northing>
+            <Longitude>-2.341366224</Longitude>
+            <Latitude>53.914950209</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -46362,13 +46369,21 @@
             <TimingStatus>TIP</TimingStatus>
             <UnmarkedPoint>
               <Bearing>
-                <CompassPoint>S</CompassPoint>
+                <CompassPoint>W</CompassPoint>
               </Bearing>
             </UnmarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-16T21:42:13" ModificationDateTime="2026-12-16T21:42:13" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-16</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-09-20T11:30:00" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>250013061</AtcoCode>
@@ -49109,7 +49124,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-18T08:44:00" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-08T09:30:06" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>250013341</AtcoCode>
       <NaptanCode>lanamagw</NaptanCode>
       <Descriptor>
@@ -49119,7 +49134,7 @@
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-18T08:44:00" Modification="revise" RevisionNumber="1" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-08T09:30:06" Modification="revise" RevisionNumber="2" Status="active">
           <CommonName>Hawthorn House</CommonName>
           <Landmark>Hawthorn House</Landmark>
           <Street>Lowgill Lane</Street>
@@ -49145,14 +49160,14 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>MKD</BusStopType>
+            <BusStopType>CUS</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <MarkedPoint>
+            <UnmarkedPoint>
               <Bearing>
                 <CompassPoint>S</CompassPoint>
                 <Degrees>180</Degrees>
               </Bearing>
-            </MarkedPoint>
+            </UnmarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
@@ -58338,23 +58353,14 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-04-15T14:27:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-15T10:32:19" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>25001431</AtcoCode>
       <NaptanCode>lanampgt</NaptanCode>
       <Descriptor>
-        <CommonName>Royal Hotel</CommonName>
-        <Landmark>Royal Hotel</Landmark>
+        <CommonName>Cowpe Road</CommonName>
         <Street>Bacup Road</Street>
         <Indicator>opp</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-04-15T14:27:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>Royal Hotel</CommonName>
-          <Landmark>Royal Hotel</Landmark>
-          <Street>Bacup Road</Street>
-          <Indicator>opp</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016403</NptgLocalityRef>
         <Suburb>Waterfoot (Lancs)</Suburb>
@@ -58386,6 +58392,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-15T10:32:19" ModificationDateTime="2026-12-15T10:32:19" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-15</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-02-03T09:08:58" Modification="revise" RevisionNumber="4" Status="inactive">
       <AtcoCode>250014312</AtcoCode>
@@ -74593,7 +74607,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2020-04-29T12:42:38" Modification="revise" RevisionNumber="4" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-08T11:08:13" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>250015492</AtcoCode>
       <NaptanCode>lanapmjt</NaptanCode>
       <Descriptor>
@@ -74603,7 +74617,7 @@
         <Indicator>by</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2013-09-04T12:34:00" Modification="revise" RevisionNumber="3" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-08T11:08:13" Modification="revise" RevisionNumber="4" Status="active">
           <CommonName>Spen Farm</CommonName>
           <Landmark>Spen Farm</Landmark>
           <Street>Lowgill Lane</Street>
@@ -74633,8 +74647,7 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>S</CompassPoint>
-                <Degrees>180</Degrees>
+                <CompassPoint>SE</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
@@ -78516,23 +78529,15 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-17T13:08:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-18T16:04:34" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>250015729</AtcoCode>
       <NaptanCode>lanapwdg</NaptanCode>
       <Descriptor>
-        <CommonName>The Sally House</CommonName>
-        <Landmark>The Sally House</Landmark>
+        <CommonName>Memorial</CommonName>
+        <ShortCommonName>Memorial</ShortCommonName>
         <Street>Lowgill Lane</Street>
         <Indicator>by</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-17T13:08:00" Modification="revise" RevisionNumber="2" Status="active">
-          <CommonName>The Sally House</CommonName>
-          <Landmark>The Sally House</Landmark>
-          <Street>Lowgill Lane</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0015988</NptgLocalityRef>
         <Suburb>Lowgill</Suburb>
@@ -78552,18 +78557,25 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>MKD</BusStopType>
+            <BusStopType>CUS</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <MarkedPoint>
+            <UnmarkedPoint>
               <Bearing>
-                <CompassPoint>SE</CompassPoint>
-                <Degrees>135</Degrees>
+                <CompassPoint>S</CompassPoint>
               </Bearing>
-            </MarkedPoint>
+            </UnmarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-08T09:18:53" ModificationDateTime="2026-12-08T09:19:29" Modification="revise" RevisionNumber="1">
+          <DateRange>
+            <StartDate>2026-12-07</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-01-15T08:27:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>25001573</AtcoCode>
@@ -240020,17 +240032,16 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-14T12:13:00" Modification="revise" RevisionNumber="2" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-10T21:59:38" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2500IMG2328</AtcoCode>
       <NaptanCode>langapwm</NaptanCode>
       <Descriptor>
         <CommonName>Standen Road</CommonName>
-        <Landmark>Standen Road</Landmark>
         <Street>Standen Road</Street>
-        <Indicator>by</Indicator>
+        <Indicator>h&amp;r</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-14T12:13:00" Modification="revise" RevisionNumber="2" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-10T21:59:38" Modification="revise" RevisionNumber="3" Status="active">
           <CommonName>Standen Road</CommonName>
           <Landmark>Standen Road</Landmark>
           <Street>Standen Road</Street>
@@ -240040,15 +240051,15 @@
       <Place>
         <NptgLocalityRef>E0016198</NptgLocalityRef>
         <Suburb>Peel Park</Suburb>
-        <Town>Ribble Valley</Town>
+        <Town>Clitheroe</Town>
         <LocalityCentre>false</LocalityCentre>
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>374858</Easting>
-            <Northing>441302</Northing>
-            <Longitude>-2.383816039</Longitude>
-            <Latitude>53.867316555</Latitude>
+            <Easting>374773</Easting>
+            <Northing>441330</Northing>
+            <Longitude>-2.385110829</Longitude>
+            <Latitude>53.867559543</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -240056,18 +240067,44 @@
         <StopType>BCT</StopType>
         <OnStreet>
           <Bus>
-            <BusStopType>MKD</BusStopType>
+            <BusStopType>HAR</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <MarkedPoint>
+            <HailAndRideSection CreationDateTime="2026-12-10T21:59:38" ModificationDateTime="2026-12-10T21:59:38" Modification="new">
+              <StartPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374892</Easting>
+                  <Northing>441293</Northing>
+                  <Longitude>-2.383298199</Longitude>
+                  <Latitude>53.867232797</Latitude>
+                </Translation>
+              </StartPoint>
+              <EndPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374629</Easting>
+                  <Northing>441468</Northing>
+                  <Longitude>-2.387312046</Longitude>
+                  <Latitude>53.868792787</Latitude>
+                </Translation>
+              </EndPoint>
               <Bearing>
-                <CompassPoint>W</CompassPoint>
+                <CompassPoint>NW</CompassPoint>
                 <Degrees>270</Degrees>
               </Bearing>
-            </MarkedPoint>
+            </HailAndRideSection>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:59:38" ModificationDateTime="2026-12-10T21:59:38" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-05-05T11:01:00" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2500IMG2329</AtcoCode>
@@ -255320,7 +255357,7 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2020-04-24T13:54:33" Modification="revise" RevisionNumber="5" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-15T09:03:53" Modification="revise" RevisionNumber="7" Status="active">
       <AtcoCode>2500IMG2697</AtcoCode>
       <NaptanCode>langdtaw</NaptanCode>
       <Descriptor>
@@ -255330,7 +255367,7 @@
         <Indicator>opp</Indicator>
       </Descriptor>
       <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2010-06-03T10:25:00" Modification="revise" RevisionNumber="3" Status="active">
+        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-15T09:03:44" Modification="revise" RevisionNumber="4" Status="active">
           <CommonName>Bradshaw Street</CommonName>
           <Landmark>Bradshaw Street</Landmark>
           <Street>Lloyd Close</Street>
@@ -255360,14 +255397,21 @@
             <TimingStatus>TIP</TimingStatus>
             <MarkedPoint>
               <Bearing>
-                <CompassPoint>N</CompassPoint>
-                <Degrees>225</Degrees>
+                <CompassPoint>NW</CompassPoint>
               </Bearing>
             </MarkedPoint>
           </Bus>
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-15T09:03:53" ModificationDateTime="2026-12-15T09:03:53" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-15</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2022-05-05T09:36:04" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2500IMG2698</AtcoCode>
@@ -365724,22 +365768,13 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2021-04-22T09:15:38" Modification="revise" RevisionNumber="7" Status="active">
+    <StopPoint CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2026-12-10T21:40:46" Modification="revise" RevisionNumber="12" Status="active">
       <AtcoCode>2500LAA15872</AtcoCode>
       <Descriptor>
-        <CommonName>Claremont Ave</CommonName>
-        <Landmark>Hereford Drive</Landmark>
+        <CommonName>Claremont Avenue</CommonName>
         <Street>Claremont Avenue</Street>
-        <Indicator>by</Indicator>
+        <Indicator>h&amp;r</Indicator>
       </Descriptor>
-      <AlternativeDescriptors>
-        <Descriptor CreationDateTime="2006-08-24T00:00:00" ModificationDateTime="2015-09-30T11:10:00" Modification="revise" RevisionNumber="4" Status="active">
-          <CommonName>Claremont Ave</CommonName>
-          <Landmark>Hereford Drive</Landmark>
-          <Street>Claremont Avenue</Street>
-          <Indicator>by</Indicator>
-        </Descriptor>
-      </AlternativeDescriptors>
       <Place>
         <NptgLocalityRef>E0016198</NptgLocalityRef>
         <Suburb>Peel Park</Suburb>
@@ -365748,10 +365783,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>374957</Easting>
-            <Northing>441106</Northing>
-            <Longitude>-2.382294520</Longitude>
-            <Latitude>53.865559783</Latitude>
+            <Easting>374952</Easting>
+            <Northing>441096</Northing>
+            <Longitude>-2.382369652</Longitude>
+            <Latitude>53.865465142</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -365761,21 +365796,21 @@
           <Bus>
             <BusStopType>HAR</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <HailAndRideSection CreationDateTime="2021-04-22T09:14:02" ModificationDateTime="2021-04-22T09:15:38" Modification="revise" RevisionNumber="1">
+            <HailAndRideSection CreationDateTime="2021-04-22T09:14:02" ModificationDateTime="2026-12-10T21:40:46" Modification="revise" RevisionNumber="5">
               <StartPoint>
                 <Translation>
-                  <Easting>375003</Easting>
-                  <Northing>441164</Northing>
-                  <Longitude>-2.381599719</Longitude>
-                  <Latitude>53.866078772</Latitude>
+                  <Easting>375055</Easting>
+                  <Northing>441228</Northing>
+                  <Longitude>-2.380814230</Longitude>
+                  <Latitude>53.866656495</Latitude>
                 </Translation>
               </StartPoint>
               <EndPoint>
                 <Translation>
-                  <Easting>374896</Easting>
-                  <Northing>441106</Northing>
-                  <Longitude>-2.383222002</Longitude>
-                  <Latitude>53.865552300</Latitude>
+                  <Easting>374956</Easting>
+                  <Northing>441105</Northing>
+                  <Longitude>-2.382309566</Longitude>
+                  <Latitude>53.865546224</Latitude>
                 </Translation>
               </EndPoint>
               <Bearing>
@@ -365786,6 +365821,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T16:18:24" ModificationDateTime="2026-12-10T16:18:24" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2006-07-07T00:00:00" ModificationDateTime="2022-10-11T07:44:07" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2500LAA15875</AtcoCode>
@@ -393107,15 +393150,13 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2012-04-27T07:52:00" ModificationDateTime="2020-09-03T14:30:04" Modification="revise" RevisionNumber="1" Status="active">
+    <StopPoint CreationDateTime="2012-04-27T07:52:00" ModificationDateTime="2026-12-10T22:01:51" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2500LAA16456</AtcoCode>
       <NaptanCode>lanpajtm</NaptanCode>
       <Descriptor>
-        <CommonName>Eastmoor Drive</CommonName>
-        <ShortCommonName>Eastmoor Drive</ShortCommonName>
-        <Landmark>Eastmoor Drive</Landmark>
+        <CommonName>Standen Road</CommonName>
         <Street>Standen Road</Street>
-        <Indicator>opp</Indicator>
+        <Indicator>h&amp;r</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0016198</NptgLocalityRef>
@@ -393125,10 +393166,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>374649</Easting>
-            <Northing>441471</Northing>
-            <Longitude>-2.387008232</Longitude>
-            <Latitude>53.868825254</Latitude>
+            <Easting>374758</Easting>
+            <Northing>441370</Northing>
+            <Longitude>-2.385342234</Longitude>
+            <Latitude>53.867918317</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -393138,23 +393179,23 @@
           <Bus>
             <BusStopType>HAR</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <HailAndRideSection CreationDateTime="2012-04-27T07:52:00" ModificationDateTime="2020-09-03T14:30:04" Modification="revise" RevisionNumber="1">
+            <HailAndRideSection CreationDateTime="2012-04-27T07:52:00" ModificationDateTime="2026-12-10T22:01:51" Modification="revise" RevisionNumber="3">
               <StartPoint>
                 <Translation>
                   <GridType>UKOS</GridType>
                   <Easting>374635</Easting>
-                  <Northing>441498</Northing>
-                  <Longitude>-2.387223295</Longitude>
-                  <Latitude>53.869062711</Latitude>
+                  <Northing>441477</Northing>
+                  <Longitude>-2.387221551</Longitude>
+                  <Latitude>53.868873971</Latitude>
                 </Translation>
               </StartPoint>
               <EndPoint>
                 <Translation>
                   <GridType>UKOS</GridType>
-                  <Easting>374722</Easting>
-                  <Northing>441428</Northing>
-                  <Longitude>-2.385894478</Longitude>
-                  <Latitude>53.868437840</Latitude>
+                  <Easting>374892</Easting>
+                  <Northing>441303</Northing>
+                  <Longitude>-2.383299022</Longitude>
+                  <Latitude>53.867322673</Latitude>
                 </Translation>
               </EndPoint>
               <Bearing>
@@ -393165,16 +393206,22 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T22:01:51" ModificationDateTime="2026-12-10T22:01:51" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2012-04-27T07:55:00" ModificationDateTime="2020-09-03T14:29:58" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2012-04-27T07:55:00" ModificationDateTime="2026-12-10T21:43:09" Modification="revise" RevisionNumber="5" Status="active">
       <AtcoCode>2500LAA16457</AtcoCode>
       <NaptanCode>lanpajtp</NaptanCode>
       <Descriptor>
         <CommonName>Peel Park Avenue</CommonName>
-        <ShortCommonName>Peel Park Avenue</ShortCommonName>
-        <Landmark>Peel Park Avenue</Landmark>
         <Street>Peel Park Avenue</Street>
-        <Indicator>adj</Indicator>
+        <Indicator>h&amp;r</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0016198</NptgLocalityRef>
@@ -393184,10 +393231,10 @@
         <Location>
           <Translation>
             <GridType>UKOS</GridType>
-            <Easting>374866</Easting>
-            <Northing>441204</Northing>
-            <Longitude>-2.383686321</Longitude>
-            <Latitude>53.866436154</Latitude>
+            <Easting>374872</Easting>
+            <Northing>441197</Northing>
+            <Longitude>-2.383594430</Longitude>
+            <Latitude>53.866369010</Latitude>
           </Translation>
         </Location>
       </Place>
@@ -393197,23 +393244,23 @@
           <Bus>
             <BusStopType>HAR</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <HailAndRideSection CreationDateTime="2012-04-27T07:55:00" ModificationDateTime="2020-09-03T14:29:59" Modification="revise" RevisionNumber="3">
+            <HailAndRideSection CreationDateTime="2012-04-27T07:55:00" ModificationDateTime="2026-12-10T21:43:09" Modification="revise" RevisionNumber="4">
               <StartPoint>
                 <Translation>
                   <GridType>UKOS</GridType>
-                  <Easting>374925</Easting>
-                  <Northing>441326</Northing>
-                  <Longitude>-2.382799095</Longitude>
-                  <Latitude>53.867530992</Latitude>
+                  <Easting>374909</Easting>
+                  <Northing>441285</Northing>
+                  <Longitude>-2.383039032</Longitude>
+                  <Latitude>53.867161721</Latitude>
                 </Translation>
               </StartPoint>
               <EndPoint>
                 <Translation>
                   <GridType>UKOS</GridType>
-                  <Easting>374820</Easting>
-                  <Northing>441125</Northing>
-                  <Longitude>-2.384379216</Longitude>
-                  <Latitude>53.865719368</Latitude>
+                  <Easting>374834</Easting>
+                  <Northing>441151</Northing>
+                  <Longitude>-2.384168475</Longitude>
+                  <Latitude>53.865953729</Latitude>
                 </Translation>
               </EndPoint>
               <Bearing>
@@ -393224,6 +393271,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:43:09" ModificationDateTime="2026-12-10T21:43:09" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2012-04-30T13:23:00" ModificationDateTime="2022-06-17T10:57:16" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2500LAA16458</AtcoCode>
@@ -403147,14 +403202,12 @@
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
     </StopPoint>
-    <StopPoint CreationDateTime="2017-08-20T07:41:16" ModificationDateTime="2021-04-22T09:18:00" Modification="revise" RevisionNumber="3" Status="active">
+    <StopPoint CreationDateTime="2017-08-20T07:41:16" ModificationDateTime="2026-12-10T21:39:38" Modification="revise" RevisionNumber="4" Status="active">
       <AtcoCode>2500LAA16688</AtcoCode>
       <Descriptor>
-        <CommonName xml:lang="en">Highfield Road</CommonName>
-        <ShortCommonName>Highfield Road</ShortCommonName>
-        <Landmark>Highfield Road</Landmark>
+        <CommonName>Peel Park Avenue</CommonName>
         <Street>Peel Park Avenue</Street>
-        <Indicator>by</Indicator>
+        <Indicator>h&amp;r</Indicator>
       </Descriptor>
       <Place>
         <NptgLocalityRef>E0016198</NptgLocalityRef>
@@ -403176,21 +403229,23 @@
           <Bus>
             <BusStopType>HAR</BusStopType>
             <TimingStatus>TIP</TimingStatus>
-            <HailAndRideSection CreationDateTime="2021-04-22T09:18:00" ModificationDateTime="2021-04-22T09:18:00" Modification="new">
+            <HailAndRideSection CreationDateTime="2021-04-22T09:18:00" ModificationDateTime="2026-12-10T21:39:39" Modification="revise" RevisionNumber="1">
               <StartPoint>
                 <Translation>
-                  <Easting>374883</Easting>
-                  <Northing>441163</Northing>
-                  <Longitude>-2.383424366</Longitude>
-                  <Latitude>53.866063965</Latitude>
+                  <GridType>UKOS</GridType>
+                  <Easting>374828</Easting>
+                  <Northing>441153</Northing>
+                  <Longitude>-2.384259876</Longitude>
+                  <Latitude>53.865971412</Latitude>
                 </Translation>
               </StartPoint>
               <EndPoint>
                 <Translation>
-                  <Easting>374888</Easting>
-                  <Northing>441261</Northing>
-                  <Longitude>-2.383356394</Longitude>
-                  <Latitude>53.866944998</Latitude>
+                  <GridType>UKOS</GridType>
+                  <Easting>374899</Easting>
+                  <Northing>441282</Northing>
+                  <Longitude>-2.383190850</Longitude>
+                  <Latitude>53.867134273</Latitude>
                 </Translation>
               </EndPoint>
               <Bearing>
@@ -403201,6 +403256,14 @@
         </OnStreet>
       </StopClassification>
       <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:39:39" ModificationDateTime="2026-12-10T21:39:39" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
     </StopPoint>
     <StopPoint CreationDateTime="2017-08-31T10:56:36" ModificationDateTime="2020-09-03T15:20:33" Modification="revise" RevisionNumber="3" Status="active">
       <AtcoCode>2500LAA16689</AtcoCode>
@@ -421158,8 +421221,9 @@
         </StopValidity>
       </StopAvailability>
     </StopPoint>
-    <StopPoint CreationDateTime="2026-12-07T14:51:19" ModificationDateTime="2026-12-07T14:46:46" Modification="new" Status="active">
+    <StopPoint CreationDateTime="2026-12-07T14:51:19" ModificationDateTime="2026-12-07T15:15:25" Modification="revise" RevisionNumber="2" Status="active">
       <AtcoCode>2500LAA17139</AtcoCode>
+      <NaptanCode>lanpdtmg</NaptanCode>
       <Descriptor>
         <CommonName>Hassock Avenue</CommonName>
         <ShortCommonName>Hassock Avenue</ShortCommonName>
@@ -421200,6 +421264,338 @@
         <StopValidity CreationDateTime="2026-12-07T14:51:19" ModificationDateTime="2026-12-07T14:51:19" Modification="new">
           <DateRange>
             <StartDate>2026-12-07</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-10T16:33:38" ModificationDateTime="2026-12-10T21:51:35" Modification="revise" RevisionNumber="4" Status="active">
+      <AtcoCode>2500LAA17140</AtcoCode>
+      <Descriptor>
+        <CommonName>Claremont Avenue</CommonName>
+        <Street>Claremont Avenue</Street>
+        <Indicator>h&amp;r</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016198</NptgLocalityRef>
+        <Suburb>Peel Park</Suburb>
+        <Town>Clitheroe</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>374941</Easting>
+            <Northing>441116</Northing>
+            <Longitude>-2.382538557</Longitude>
+            <Latitude>53.865644361</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>HAR</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <HailAndRideSection CreationDateTime="2026-12-10T16:33:38" ModificationDateTime="2026-12-10T21:51:35" Modification="revise" RevisionNumber="4">
+              <StartPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374839</Easting>
+                  <Northing>441142</Northing>
+                  <Longitude>-2.384091703</Longitude>
+                  <Latitude>53.865873083</Latitude>
+                </Translation>
+              </StartPoint>
+              <EndPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>375056</Easting>
+                  <Northing>441246</Northing>
+                  <Longitude>-2.380800494</Longitude>
+                  <Latitude>53.866818321</Latitude>
+                </Translation>
+              </EndPoint>
+              <Bearing>
+                <CompassPoint>NE</CompassPoint>
+              </Bearing>
+            </HailAndRideSection>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T16:33:38" ModificationDateTime="2026-12-10T16:33:38" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-10T21:46:51" ModificationDateTime="2026-12-10T21:50:47" Modification="revise" RevisionNumber="2" Status="active">
+      <AtcoCode>2500LAA17141</AtcoCode>
+      <Descriptor>
+        <CommonName>Bolland Prospect</CommonName>
+        <Street>Bolland Prospect</Street>
+        <Indicator>h&amp;r</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016198</NptgLocalityRef>
+        <Suburb>Peel Park</Suburb>
+        <Town>Clitheroe</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>374828</Easting>
+            <Northing>441495</Northing>
+            <Longitude>-2.384288066</Longitude>
+            <Latitude>53.869045187</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>HAR</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <HailAndRideSection CreationDateTime="2026-12-10T21:46:51" ModificationDateTime="2026-12-10T21:50:47" Modification="revise" RevisionNumber="2">
+              <StartPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374670</Easting>
+                  <Northing>441564</Northing>
+                  <Longitude>-2.386696520</Longitude>
+                  <Latitude>53.869657613</Latitude>
+                </Translation>
+              </StartPoint>
+              <EndPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374951</Easting>
+                  <Northing>441375</Northing>
+                  <Longitude>-2.382407742</Longitude>
+                  <Latitude>53.867972648</Latitude>
+                </Translation>
+              </EndPoint>
+              <Bearing>
+                <CompassPoint>SE</CompassPoint>
+              </Bearing>
+            </HailAndRideSection>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:46:51" ModificationDateTime="2026-12-10T21:46:51" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-10T21:49:58" ModificationDateTime="2026-12-10T21:50:19" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2500LAA17142</AtcoCode>
+      <Descriptor>
+        <CommonName>Bolland Prospect</CommonName>
+        <Street>Bolland Prospect</Street>
+        <Indicator>h&amp;r</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016198</NptgLocalityRef>
+        <Suburb>Peel Park</Suburb>
+        <Town>Clitheroe</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>374815</Easting>
+            <Northing>441474</Northing>
+            <Longitude>-2.384484027</Longitude>
+            <Latitude>53.868855813</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>HAR</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <HailAndRideSection CreationDateTime="2026-12-10T21:49:58" ModificationDateTime="2026-12-10T21:50:19" Modification="revise" RevisionNumber="1">
+              <StartPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374942</Easting>
+                  <Northing>441374</Northing>
+                  <Longitude>-2.382544521</Longitude>
+                  <Latitude>53.867963224</Latitude>
+                </Translation>
+              </StartPoint>
+              <EndPoint>
+                <Translation>
+                  <GridType>UKOS</GridType>
+                  <Easting>374670</Easting>
+                  <Northing>441555</Northing>
+                  <Longitude>-2.386695773</Longitude>
+                  <Latitude>53.869576724</Latitude>
+                </Translation>
+              </EndPoint>
+              <Bearing>
+                <CompassPoint>NW</CompassPoint>
+              </Bearing>
+            </HailAndRideSection>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-10T21:49:58" ModificationDateTime="2026-12-10T21:49:58" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-10</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-14T19:46:38" ModificationDateTime="2026-12-14T19:47:22" Modification="revise" RevisionNumber="1" Status="active">
+      <AtcoCode>2500LAA17143</AtcoCode>
+      <NaptanCode>lanpdtmj</NaptanCode>
+      <Descriptor>
+        <CommonName>The Rydings</CommonName>
+        <Street>The Dales</Street>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016213</NptgLocalityRef>
+        <Suburb>Langho</Suburb>
+        <Town>Ribble Valley</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>369153</Easting>
+            <Northing>434134</Northing>
+            <Longitude>-2.469846387</Longitude>
+            <Latitude>53.802579983</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>MKD</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <MarkedPoint>
+              <Bearing>
+                <CompassPoint>E</CompassPoint>
+              </Bearing>
+            </MarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-14T19:46:38" ModificationDateTime="2026-12-14T19:46:38" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-14</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-14T19:56:15" ModificationDateTime="2026-12-14T19:54:55" Modification="new" Status="active">
+      <AtcoCode>2500LAA17144</AtcoCode>
+      <Descriptor>
+        <CommonName>Northcote Hotel</CommonName>
+        <Landmark>Northcote Hotel</Landmark>
+        <Street>Northcote Road</Street>
+        <Indicator>opp</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016213</NptgLocalityRef>
+        <Suburb>Langho</Suburb>
+        <Town>Ribble Valley</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>370577</Easting>
+            <Northing>434839</Northing>
+            <Longitude>-2.448293477</Longitude>
+            <Latitude>53.808999084</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>CUS</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <UnmarkedPoint>
+              <Bearing>
+                <CompassPoint>N</CompassPoint>
+              </Bearing>
+            </UnmarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-14T19:56:15" ModificationDateTime="2026-12-14T19:56:15" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-14</StartDate>
+          </DateRange>
+          <Active />
+        </StopValidity>
+      </StopAvailability>
+    </StopPoint>
+    <StopPoint CreationDateTime="2026-12-14T19:58:08" ModificationDateTime="2026-12-14T19:57:20" Modification="new" Status="active">
+      <AtcoCode>2500LAA17145</AtcoCode>
+      <Descriptor>
+        <CommonName>Northcote Hotel</CommonName>
+        <Landmark>Northcote Hotel</Landmark>
+        <Street>Northcote Road</Street>
+        <Indicator>by</Indicator>
+      </Descriptor>
+      <Place>
+        <NptgLocalityRef>E0016213</NptgLocalityRef>
+        <Suburb>Langho</Suburb>
+        <Town>Ribble Valley</Town>
+        <LocalityCentre>false</LocalityCentre>
+        <Location>
+          <Translation>
+            <GridType>UKOS</GridType>
+            <Easting>370606</Easting>
+            <Northing>434843</Northing>
+            <Longitude>-2.447853487</Longitude>
+            <Latitude>53.809036681</Latitude>
+          </Translation>
+        </Location>
+      </Place>
+      <StopClassification>
+        <StopType>BCT</StopType>
+        <OnStreet>
+          <Bus>
+            <BusStopType>CUS</BusStopType>
+            <TimingStatus>OTH</TimingStatus>
+            <UnmarkedPoint>
+              <Bearing>
+                <CompassPoint>S</CompassPoint>
+              </Bearing>
+            </UnmarkedPoint>
+          </Bus>
+        </OnStreet>
+      </StopClassification>
+      <AdministrativeAreaRef>087</AdministrativeAreaRef>
+      <StopAvailability>
+        <StopValidity CreationDateTime="2026-12-14T19:58:08" ModificationDateTime="2026-12-14T19:58:08" Modification="new">
+          <DateRange>
+            <StartDate>2026-12-14</StartDate>
           </DateRange>
           <Active />
         </StopValidity>
