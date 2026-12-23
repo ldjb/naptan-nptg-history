@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-21T10:44:11.606" ModificationDateTime="2026-12-21T10:44:11.606" Modification="new" RevisionNumber="0" FileName="NaPTAN240.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-22T16:46:13.864" ModificationDateTime="2026-12-22T16:46:13.864" Modification="new" RevisionNumber="0" FileName="NaPTAN240.xml" SchemaVersion="2.4" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2007-07-13T12:46:00.000" ModificationDateTime="2018-02-20T14:56:00.000" Modification="delete" RevisionNumber="10" Status="inactive">
 <AtcoCode>240004144ARR</AtcoCode>
@@ -78730,11 +78730,11 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2019-05-29T08:15:00.000" ModificationDateTime="2026-12-02T13:54:42.925" Modification="revise" RevisionNumber="2" Status="active">
+<StopPoint CreationDateTime="2019-05-29T08:15:00.000" ModificationDateTime="2026-12-22T16:43:25.037" Modification="revise" RevisionNumber="6" Status="active">
 <AtcoCode>2400109077</AtcoCode>
 <NaptanCode>kntmpamj</NaptanCode>
 <Descriptor>
-<CommonName xml:lang="en">Perry Court</CommonName>
+<CommonName xml:lang="en">Aldi</CommonName>
 <Landmark xml:lang="en">Perry Court</Landmark>
 <Street xml:lang="en">Ashford Road</Street>
 <Indicator xml:lang="en">opp</Indicator>
@@ -78745,10 +78745,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>601404</Easting>
-<Northing>159938</Northing>
-<Longitude>0.8879096</Longitude>
-<Latitude>51.3029228</Latitude>
+<Easting>601400</Easting>
+<Northing>159982</Northing>
+<Longitude>0.887881</Longitude>
+<Latitude>51.303322</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -78756,14 +78756,14 @@
 <StopType>BCT</StopType>
 <OnStreet>
 <Bus>
-<BusStopType>CUS</BusStopType>
+<BusStopType>MKD</BusStopType>
 <TimingStatus>TIP</TimingStatus>
-<UnmarkedPoint>
+<MarkedPoint>
 <Bearing>
 <CompassPoint>S</CompassPoint>
 <Degrees>180</Degrees>
 </Bearing>
-</UnmarkedPoint>
+</MarkedPoint>
 </Bus>
 </OnStreet>
 </StopClassification>
@@ -184416,13 +184416,13 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2006-06-13T00:00:00.000" ModificationDateTime="2018-03-07T15:56:00.000" Modification="revise" RevisionNumber="8" Status="active">
+<StopPoint CreationDateTime="2006-06-13T00:00:00.000" ModificationDateTime="2026-12-21T17:14:03.561" Modification="revise" RevisionNumber="9" Status="active">
 <AtcoCode>2400A014410A</AtcoCode>
 <NaptanCode>kntapjaj</NaptanCode>
 <Descriptor>
 <CommonName xml:lang="en">Snodland Bypass</CommonName>
 <Landmark xml:lang="en">Roundabout</Landmark>
-<Street xml:lang="en">A228</Street>
+<Street xml:lang="en">Holborough Road</Street>
 <Indicator xml:lang="en">N-bound</Indicator>
 </Descriptor>
 <Place>
@@ -184431,10 +184431,10 @@
 <Location>
 <Translation>
 <GridType>UKOS</GridType>
-<Easting>570429</Easting>
+<Easting>570433</Easting>
 <Northing>162464</Northing>
-<Longitude>0.4452319</Longitude>
-<Latitude>51.3357257</Latitude>
+<Longitude>0.445285</Longitude>
+<Latitude>51.335725</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -384805,12 +384805,13 @@
 </StopClassification>
 <AdministrativeAreaRef>086</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2026-12-04T15:29:43.264" ModificationDateTime="2026-12-04T15:29:43.264" Modification="new" RevisionNumber="0" Status="active">
+<StopPoint CreationDateTime="2026-12-04T15:29:43.264" ModificationDateTime="2026-12-22T16:44:22.842" Modification="revise" RevisionNumber="3" Status="active">
 <AtcoCode>2400109752</AtcoCode>
 <NaptanCode>kntjdjta</NaptanCode>
 <Descriptor>
-<CommonName xml:lang="en">Perry Court</CommonName>
+<CommonName xml:lang="en">Aldi</CommonName>
 <Street xml:lang="en">Ashford Road</Street>
+<Indicator xml:lang="en">adj</Indicator>
 </Descriptor>
 <Place>
 <NptgLocalityRef>E0047300</NptgLocalityRef>
