@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-22T11:36:36.623" ModificationDateTime="2026-12-22T11:36:36.623" Modification="new" RevisionNumber="0" FileName="NaPTAN100_20261222_113641.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-23T10:43:14.905" ModificationDateTime="2026-12-23T10:43:14.905" Modification="new" RevisionNumber="0" FileName="NaPTAN100_20261223_104320.xml" SchemaVersion="2.4" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2006-06-26T00:00:00.000" ModificationDateTime="2008-08-07T00:00:00.000" Modification="revise" RevisionNumber="3" Status="active">
 <AtcoCode>100000000374</AtcoCode>
@@ -127622,14 +127622,14 @@
 </StopAreas>
 <AdministrativeAreaRef>075</AdministrativeAreaRef>
 </StopPoint>
-<StopPoint CreationDateTime="2006-06-26T00:00:00.000" ModificationDateTime="2026-12-22T11:36:20.550" Modification="revise" RevisionNumber="11" Status="active">
+<StopPoint CreationDateTime="2006-06-26T00:00:00.000" ModificationDateTime="2026-12-22T15:15:01.382" Modification="revise" RevisionNumber="22" Status="active">
 <AtcoCode>1000DCCM6342</AtcoCode>
 <NaptanCode>dbsajgta</NaptanCode>
 <Descriptor>
-<CommonName xml:lang="en">New Inn</CommonName>
+<CommonName xml:lang="en">New Inn Temp</CommonName>
 <Landmark xml:lang="en">Bridge Street</Landmark>
 <Street xml:lang="en">Market Street</Street>
-<Indicator xml:lang="en">Adj</Indicator>
+<Indicator xml:lang="en">Opp</Indicator>
 </Descriptor>
 <AlternativeDescriptors>
 <Descriptor CreationDateTime="2006-06-26T00:00:00.000" ModificationDateTime="2010-12-20T00:00:00.000" Modification="revise" RevisionNumber="3" Status="inactive">
@@ -127664,9 +127664,9 @@
 <Translation>
 <GridType>UKOS</GridType>
 <Easting>439323</Easting>
-<Northing>363450</Northing>
-<Longitude>-1.413255</Longitude>
-<Latitude>53.166744</Latitude>
+<Northing>363454</Northing>
+<Longitude>-1.413252</Longitude>
+<Latitude>53.16678</Latitude>
 </Translation>
 </Location>
 </Place>
@@ -367615,6 +367615,78 @@
 <StopAreas>
 <StopAreaRef Modification="new" Status="active">100G00054004</StopAreaRef>
 </StopAreas>
+<AdministrativeAreaRef>075</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-23T09:05:44.320" ModificationDateTime="2026-12-23T09:05:44.320" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>100054005</AtcoCode>
+<NaptanCode>dbsjgmag</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Bus Station Temp</CommonName>
+<Street xml:lang="en">Pinfold Street</Street>
+<Indicator xml:lang="en">Adj</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0045149</NptgLocalityRef>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>442950</Easting>
+<Northing>379459</Northing>
+<Longitude>-1.3568486</Longitude>
+<Latitude>53.3103566</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>SW</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>075</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-23T09:18:04.794" ModificationDateTime="2026-12-23T09:18:04.794" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>100054006</AtcoCode>
+<NaptanCode>dbsjgmaj</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">Bus Station temp</CommonName>
+<Street xml:lang="en">Pinfold Street</Street>
+<Indicator xml:lang="en">Opp</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>E0045149</NptgLocalityRef>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>442918</Easting>
+<Northing>379444</Northing>
+<Longitude>-1.3573280</Longitude>
+<Latitude>53.3102189</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>MKD</BusStopType>
+<TimingStatus>TIP</TimingStatus>
+<MarkedPoint>
+<Bearing>
+<CompassPoint>NE</CompassPoint>
+</Bearing>
+</MarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
 <AdministrativeAreaRef>075</AdministrativeAreaRef>
 </StopPoint>
 </StopPoints>
