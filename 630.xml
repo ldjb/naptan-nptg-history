@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" CreationDateTime="2026-12-07T10:09:54.032" ModificationDateTime="2026-12-07T10:09:54.032" Modification="new" RevisionNumber="0" FileName="NaPTAN630.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.1/NaPTAN.xsd" CreationDateTime="2026-12-24T13:19:07.285" ModificationDateTime="2026-12-24T13:19:07.285" Modification="new" RevisionNumber="0" FileName="NaPTAN630.xml" SchemaVersion="2.1" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2004-09-21T00:00:00.000" ModificationDateTime="2023-02-20T17:00:17.538" Modification="revise" RevisionNumber="5" Status="active">
 <AtcoCode>630020011</AtcoCode>
@@ -114068,6 +114068,44 @@
 <CompassPoint>N</CompassPoint>
 </Bearing>
 </MarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>112</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-24T12:48:20.081" ModificationDateTime="2026-12-24T12:48:20.081" Modification="new" RevisionNumber="0" Status="active">
+<AtcoCode>630045072</AtcoCode>
+<NaptanCode>23634962</NaptanCode>
+<Descriptor>
+<CommonName>Medical Centre</CommonName>
+<Landmark>Medical Centre</Landmark>
+<Street>Robert Street</Street>
+<Indicator>at</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>ES003493</NptgLocalityRef>
+<Town>Stonehaven</Town>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>387222</Easting>
+<Northing>786150</Northing>
+<Longitude>-2.211782</Longitude>
+<Latitude>56.966383</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>N</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
 </Bus>
 </OnStreet>
 </StopClassification>
