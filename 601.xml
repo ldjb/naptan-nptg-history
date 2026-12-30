@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-01T10:44:43.393" ModificationDateTime="2026-12-01T10:44:43.393" Modification="new" RevisionNumber="0" FileName="NaPTAN601.xml" SchemaVersion="2.4" LocationSystem="WGS84">
+<NaPTAN xmlns="http://www.naptan.org.uk/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.naptan.org.uk/ http://www.naptan.org.uk/schema/2.4/NaPTAN.xsd" xml:lang="en" CreationDateTime="2026-12-29T14:26:17.190" ModificationDateTime="2026-12-29T14:26:17.190" Modification="new" RevisionNumber="0" FileName="NaPTAN601.xml" SchemaVersion="2.4" LocationSystem="WGS84">
 <StopPoints>
 <StopPoint CreationDateTime="2013-09-19T00:00:00.000" ModificationDateTime="2021-07-07T15:23:46.000" Modification="revise" RevisionNumber="1" Status="active">
 <AtcoCode>60101</AtcoCode>
@@ -93802,6 +93802,52 @@
 </OnStreet>
 </StopClassification>
 <AdministrativeAreaRef>142</AdministrativeAreaRef>
+</StopPoint>
+<StopPoint CreationDateTime="2026-12-29T14:25:02.815" ModificationDateTime="2026-12-29T14:25:50.206" Modification="revise" RevisionNumber="1" Status="active">
+<AtcoCode>60101488</AtcoCode>
+<NaptanCode>94729797</NaptanCode>
+<Descriptor>
+<CommonName xml:lang="en">North Harris Health Hub</CommonName>
+<ShortCommonName xml:lang="en">Health Hub</ShortCommonName>
+<Street xml:lang="en">Car Park</Street>
+<Indicator xml:lang="en">at</Indicator>
+</Descriptor>
+<Place>
+<NptgLocalityRef>ES003610</NptgLocalityRef>
+<Town>Tarbert</Town>
+<Location>
+<Translation>
+<GridType>UKOS</GridType>
+<Easting>115190</Easting>
+<Northing>900115</Northing>
+<Longitude>-6.8088911</Longitude>
+<Latitude>57.8991725</Latitude>
+</Translation>
+</Location>
+</Place>
+<StopClassification>
+<StopType>BCT</StopType>
+<OnStreet>
+<Bus>
+<BusStopType>CUS</BusStopType>
+<TimingStatus>OTH</TimingStatus>
+<UnmarkedPoint>
+<Bearing>
+<CompassPoint>NW</CompassPoint>
+</Bearing>
+</UnmarkedPoint>
+</Bus>
+</OnStreet>
+</StopClassification>
+<AdministrativeAreaRef>142</AdministrativeAreaRef>
+<StopAvailability>
+<StopValidity Modification="new" Status="active">
+<DateRange>
+<StartDate>2026-12-30</StartDate>
+</DateRange>
+<Active />
+</StopValidity>
+</StopAvailability>
 </StopPoint>
 </StopPoints>
 <StopAreas>
